@@ -4,7 +4,7 @@
 
 - work on swift fundamentals
 - enter required links below
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/01_intro.md#homework-week01)
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/01_intro.md#homework-week01)
 
 **Week 01 Homework Links**
 
