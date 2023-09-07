@@ -20,3 +20,5 @@
 - Clarissa Pace -- [week 1 demo](https://github.com/cp3636/molab-2023/tree/main/Week%201/MyPlayground.playground)
 - Victoria Liu -- [Week 01 Demo](https://github.com/vliuv/molab-2023/tree/main/week01/MyPlayground.playground)
 - Ahmed Db -- [Week 01 Demo](https://github.com/Ahmed54123/molab-2023/tree/208910f4537e5e72b10e3a5d23558ebe195bdd69/WK1/AhmedsPlayground.playground)
+
+- Adam JOnah -- [Week 1 demo](https://github.com/adamjonah/molab-2023/tree/main/week%201/MyPlayground.playground)
