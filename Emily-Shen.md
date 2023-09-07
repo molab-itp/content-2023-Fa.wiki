@@ -1,0 +1,2 @@
+An app experience I enjoy:
+I really love the Spotify app experience. Not only is it highly functional, it also creates a positive emotional experience by providing enjoyment in an unobtrusive manner (through music). I enjoy how minimal the app is with its interface and interactions and is overall a very cohesive experience. While I don't know what type of app I want to develop for my final project yet, I would love to build a useful, low-commitment app with a clean interface. 
