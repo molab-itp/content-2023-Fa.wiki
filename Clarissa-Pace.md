@@ -1,1 +1,1 @@
-I enjoy the mobile app flappy bird
+I like “whatstickers” because I like sending stickers to Victoria!!
