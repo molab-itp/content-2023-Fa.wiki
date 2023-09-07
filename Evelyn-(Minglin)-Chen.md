@@ -1,9 +1,9 @@
 My favorite mobile app is Instagram because it is a visual content-based social media but now is kind of addicting of thread because it is new.
 
-Currently, I am trying to explore some new Apps and study their interface design.
+Currently, I am trying to explore some new Apps and study their interface design. (Maybe some WEB3 or DAO things)
 
 
-The project that I did last semester was kind of rough because it was a code out prototype on which I collaborated with my classmates in DAUS( SPS NYU) 
+The project that I did last semester was kind of rough because it was a code-out prototype on which I collaborated with my classmates in DAUS( SPS NYU) 
 
 I called it Bridge
 www.behance.net/gallery/170868777/Bridge-App__ (Case Study)
