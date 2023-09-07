@@ -1,6 +1,6 @@
-[My Portfolio](drewbrown.media)
+[My Portfolio](https://www.drewbrown.media)
 
-[Linkedin](linkedin.com/in/andrewicus)
+[Linkedin](https://www.linkedin.com/in/andrewicus)
 
 In this class, I am interested in learning Swift and exploring the relationship between design and development. 
 
