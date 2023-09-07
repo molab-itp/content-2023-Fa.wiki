@@ -14,5 +14,5 @@
 - Drew Brown -- [week01 demo](https://github.com/andrewicus2/molab-2023/tree/main/week01/class1-playground.playground)
 - June Bee -- [Week01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
 - Kathryn -- [Week 01 demo](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01)
-- Kaitlyn Zou-- [Week 01 demo](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground)
+- Kaitlyn Zou -- [Week 01 demo](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground)
 - Sophia Edwards -- [Week 01](https://github.com/sedwcreates/molab-2023/tree/main/Week01/MoAppDev_C1.playground)
