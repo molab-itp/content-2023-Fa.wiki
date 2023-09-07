@@ -12,5 +12,5 @@
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo week01-nickname)
 - Kennon -- (https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground)
 - Drew Brown -- [Week 01 demo](https://github.com/andrewicus2/molab-2023/tree/main/week01/class1-playground.playground)
-- June Bee/junebee66 -- [Homewokr1](https://github.com/junebee66/molab-2023/tree/main/Week01)
+- June Bee/junebee66 -- [Week1Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
 - Kathryn -- [Week 01](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01)
