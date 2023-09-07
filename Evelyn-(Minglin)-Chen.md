@@ -11,6 +11,7 @@ www.behance.net/gallery/170868777/Bridge-App__ (Case Study)
 Prototype 
 Completed in HTML/ CSS/ JS
 https://minlync.github.io/Bridge/landing.html
-
+This prototype is responsive and designed based on mobile app 
+But probably gonna improve the update it into 3.0 ( if i have time)
 
 
