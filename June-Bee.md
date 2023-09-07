@@ -1,5 +1,7 @@
-June's Homework Page
+# June's Homework Page
+``
+***
 
-Project Idea:
+### Project Idea:
 Mobile Integration for VR (Vision Pro)
 No Code for Vision OS
