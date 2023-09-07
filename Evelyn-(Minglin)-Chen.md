@@ -3,3 +3,14 @@ My favorite mobile app is Instagram because it is a visual content-based social 
 Currently, I am trying to explore some new Apps and study their interface design.
 
 
+The project that I did last semester was kind of rough because it was a code out prototype on which I collaborated with my classmates in DAUS( SPS NYU) 
+
+I called it Bridge
+www.behance.net/gallery/170868777/Bridge-App__ (Case Study)
+
+Prototype 
+Completed in HTML/ CSS/ JS
+https://minlync.github.io/Bridge/landing.html
+
+
+
