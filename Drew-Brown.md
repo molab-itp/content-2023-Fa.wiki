@@ -4,5 +4,7 @@ My current favorite mobile app is the web browser, Arc. While primarily a deskto
 
 Contact Info:
 arb837@nyu.edu
+
 [drewbrown.media](https://www.drewbrown.media)
+
 [in/andrewicus](https://www.linkedin.com/in/andrewicus)
