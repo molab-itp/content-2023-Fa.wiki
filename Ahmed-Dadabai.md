@@ -1,0 +1,1 @@
+I want to work on an augmented reality app for the final, maybe something like pokemon GO or a finder game. My favorite app is subway surfers because I play it while I'm doing other things such as watching movies to stay focused
