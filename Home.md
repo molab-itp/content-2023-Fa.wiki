@@ -16,3 +16,4 @@
 - Kathryn -- [Week 01 demo](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01)
 - Kaitlyn Zou -- [Week 01 demo](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground)
 - Sophia Edwards -- [Week 01](https://github.com/sedwcreates/molab-2023/tree/main/Week01/MoAppDev_C1.playground)
+- Nora -- [Week 01 demo](https://github.com/Norahoo/molab-2023)
