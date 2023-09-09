@@ -24,4 +24,4 @@
 - Adam Jonah -- [Week 1 demo](https://github.com/adamjonah/molab-2023/tree/main/week%201/MyPlayground.playground)
 - Merabella-- [Week 01 Demo](https://github.com/lala-mermer/molab-2023/tree/main/Week%201)
 - Evelyn Chen-- [Week 01 Demo](https://github.com/Minlync/molab-2023/tree/main/week1)
-- Emily Shen -- [Week 01 Demo] (https://github.com/emikee/molab-2023/tree/main/week%2001/Molab.swiftpm)
+- Emily Shen -- [Week 01 Demo](https://github.com/emikee/molab-2023/tree/main/week%2001/Molab.swiftpm)
