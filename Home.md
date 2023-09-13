@@ -11,7 +11,7 @@
 - JHT -- [Week 01 demo](https://github.com/jht1493/molab-2023/tree/main/Week01/MyPlayground.playground)
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo week01-nickname)
 - Kennon --  ([WEEK 1 PLAYGROND!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground) )
-- Drew Brown -- [week01 demo](https://github.com/andrewicus2/molab-2023/tree/main/week01/class1-playground.playground)
+- Drew Brown -- [Simple Text Art!](https://github.com/andrewicus2/molab-2023/tree/7e3ad2cc173aa1b76ddbe8166c6f9207bdd34b96/week01/week01-drew-brown.playground)
 - June Bee -- [Week 01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
 - Kathryn -- [Week 01 demo](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01)
 - Kaitlyn Zou -- [Week 01 demo](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground)
