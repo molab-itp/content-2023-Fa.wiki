@@ -1,5 +1,15 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 02 Homework
+
+- use swift fundamentals to create an image
+- enter required links below
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/02_swift.md#homework-week02)
+
+**Week 02 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week02)
+
 ## Week 01 Homework
 
 - work on swift fundamentals
@@ -10,7 +20,7 @@
 
 - JHT -- [Week 01 demo](https://github.com/jht1493/molab-2023/tree/main/Week01/MyPlayground.playground)
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo week01-nickname)
-- Kennon --  ([WEEK 1 PLAYGROND!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground) )
+- Kennon -- ([WEEK 1 PLAYGROND!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground) )
 - Drew Brown -- [Simple Text Art!](https://github.com/andrewicus2/molab-2023/tree/7e3ad2cc173aa1b76ddbe8166c6f9207bdd34b96/week01/week01-drew-brown.playground)
 - June Bee -- [Week 01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
 - Kathryn -- [Week 01 demo](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01)
