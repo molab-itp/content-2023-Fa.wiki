@@ -1,8 +1,8 @@
 # 01 Homework
 ## 1.1 Swift Fundamentals
 I watched the Swift 100 days to day 2 and starting to look through Swift look book for most what I need and build the text art.<br>
+(this week has been a bit chaotic with my course registration, but I'll start spending more time int the following weeks).</br>
 ⏰: 4hours in total<br>
-(this week has been a bit chaotic with my course registration, but I'll start spending more time int the following weeks).
 
 
 ## 1.2 Text Art Playground
