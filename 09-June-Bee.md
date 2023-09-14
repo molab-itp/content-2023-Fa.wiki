@@ -6,7 +6,8 @@ I watched the Swift 100 days to day 2 and starting to look through Swift look bo
 
 ## 1.2 Text Art Playground
 Uploaded to class wiki 
-
+[Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
+```
 func drawTree(height: Int) -> [String] {
     var tree = [String]()
 
@@ -63,8 +64,7 @@ drawForest(numTrees: 5, treeHeight: 6) // Adjust the numb
 
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
-
-[Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
+```
  <br>
  <br>
 ![](https://github.com/junebee66/molab-2023/blob/main/Week01/images/forest-rabbit-demo.png)
