@@ -3,7 +3,7 @@ Sophia's Assignments :)
 ⭐️For my final I'm interested in making an app that observes color values and allows users to create diaries based on the colors they store in the app. My favorite mobile app at the moment is Pinterest.
 
 ## Swift Tutorial Progress
-**Week 01**
+**Week 01:**
 I have a little bit of experience with a couple other coding languages, so the foundations of variables, functions, for loops, and conditional statements were similar. The nuances were different and I had errors that came up as I was working, but for the most part I was able to figure them out.
 ![](https://drive.google.com/file/d/1cnW40mxpxbDUQrBW2MajwxVk62sg5KHe/view?usp=sharing)
 
