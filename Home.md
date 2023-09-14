@@ -25,7 +25,7 @@
 - June Bee -- [Week 01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
 - Kathryn -- [Week 01 Fundamentals](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/MyPlayground.playground)  |  [Week 01 Text Art](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/TextArt.playground)
 - Kaitlyn Zou -- [Text Art](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground/Pages/TextArt.xcplaygroundpage)
-- Sophia Edwards -- [Week 01](https://github.com/sedwcreates/molab-2023/tree/main/Week01/MoAppDev_C1.playground)
+- Sophia Edwards -- [Week 01](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
 - Nora -- [Week 01 demo](https://github.com/Norahoo/molab-2023)
 - Clarissa Pace -- [week 1 demo](https://github.com/cp3636/molab-2023/tree/main/Week%201)
 - Victoria Liu -- [Week 01 Demo](https://github.com/vliuv/molab-2023/tree/main/week01/MyPlayground.playground)
