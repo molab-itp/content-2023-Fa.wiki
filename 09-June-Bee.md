@@ -64,7 +64,6 @@ drawForest(numTrees: 5, treeHeight: 6) // Adjust the numb
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
 
-`
 [Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
  <br>
  <br>
