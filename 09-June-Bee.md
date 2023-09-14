@@ -7,7 +7,7 @@ I watched the Swift 100 days to day 2 and starting to look through Swift look bo
 ## 1.2 Text Art Playground
 Uploaded to class wiki 
 
-`func drawTree(height: Int) -> [String] {
+func drawTree(height: Int) -> [String] {
     var tree = [String]()
 
     for i in 1...height {
