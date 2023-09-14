@@ -4,9 +4,6 @@ I watched the Swift 100 days to day 2 and starting to look through Swift look bo
 >⏰ : 4hr in total<br>
 
 <br>
-<br>
-<br>
-
 
 ## 1.2 Text Art Playground
 Uploaded to class wiki 
