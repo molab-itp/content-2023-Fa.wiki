@@ -69,7 +69,7 @@ drawForest(numTrees: 5, treeHeight: 6) // Adjust the numb
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
 print ("🌱🌱🌱🌱🌱🐇🌱🌱🌷🌱🌱🌱🌱🌱🌷🌱🌱🌱🌱🐿️🌱🦔🌱🌱🌷🌱🌱🌱🌷🌱🌱")
 ```
-# Others
+# 00Others
 ### 💛 Favorite App
 This might be weird but my favorite app on my phone is my "Bank of America" app. It is the only app that I feel like the UI really makes sense and actually makes complicated tasks a lot easier.
 ### ⭐️ Project Idea: </br>
