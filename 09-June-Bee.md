@@ -3,10 +3,11 @@
 ***
 
 
+
 ### 1.2 Text Art Playground
 ***
 
-uploaded to class wiki
+uploaded to class wiki [Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
 ![](https://github.com/junebee66/molab-2023/blob/main/Week01/images/forest-rabbit-demo.png)
 
 ### ⭐️ Project Idea: </br>
