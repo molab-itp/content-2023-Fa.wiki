@@ -1,1 +1,1 @@
-My favorite app is opentable
+My favorite app is Opentable
