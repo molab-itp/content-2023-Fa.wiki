@@ -23,7 +23,7 @@
 - Kennon -- ([WEEK 1 PLAYGROND!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground) )
 - Drew Brown -- [Simple Text Art!](https://github.com/andrewicus2/molab-2023/tree/7e3ad2cc173aa1b76ddbe8166c6f9207bdd34b96/week01/week01-drew-brown.playground)
 - June Bee -- [Week 01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
-- Kathryn -- [Week 01 Fundamentals](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/MyPlayground.playground)|[Week 01 Text Art](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/TextArt.playground)
+- Kathryn -- [Week 01 Fundamentals](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/MyPlayground.playground) |[Week 01 Text Art](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/TextArt.playground)
 - Kaitlyn Zou -- [Week 01 demo](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground)
 - Sophia Edwards -- [Week 01](https://github.com/sedwcreates/molab-2023/tree/main/Week01/MoAppDev_C1.playground)
 - Nora -- [Week 01 demo](https://github.com/Norahoo/molab-2023)
