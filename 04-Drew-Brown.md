@@ -12,9 +12,39 @@ Some topics the course covered:
 While I now have been exposed to all of these topics I need to start working on actual projects to figure out how they are practically used.
 
 ## 1.2 Text Art Playground
-demonstrate use of variables, for-loops, and functions
+* demonstrate use of variables, for-loops, and functions
+* store the playground in your classwork repo and update
 
-store the playground in your classwork repo and update
+[Fun Text Art!](https://github.com/andrewicus2/molab-2023/tree/main/week01/week01-drew-brown.playground)
+
+This project is very simple and uses hard coded 2D arrays and a dictionary to draw two pixel art compositions. The most difficult issue I ran into was that Swift returns an optional when searching a dictionary and it took my a good while to figure out the proper way to unwrap and utilize that value (besides just forcing it with `!`). My future goals for this project would be to allow users to either uplaod images or turn on their camera for a live text art visualization. This would require obtaining a pixel array (which I have no idea how to do in Swift). 
+
+While this project was very simple, it was fun to work on! I am enjoying learning Swift but it will take time and more practice before I am comfortable with the syntax. I look forward to learning how to get user input into my Swift projects.
+
+**OUTPUT**
+
+Smiley Face!\
+Consists of 81 cells\
+&nbsp;  &nbsp;  ░░░░░░░░░░░░░░  \
+░░░░░░░░░░░░░░░░░░\
+░░░░▓▓░░░░░░▓▓░░░░\
+░░░░▓▓░░░░░░▓▓░░░░\
+░░░░░░░░░░░░░░░░░░\
+░░░░░░░░░░░░░░░░░░\
+░░░░▓▓░░░░░░▓▓░░░░\
+░░░░░░▓▓▓▓▓▓░░░░░░\
+&nbsp;  &nbsp;  ░░░░░░░░░░░░░░  
+
+
+Fun Pattern!\
+Consists of 49 cells\
+▓▓▒▒░░▓▓░░▒▒▓▓\
+░░▓▓▒▒░░▒▒▓▓░░\
+▓▓▒▒░░▓▓░░▒▒▓▓\
+░░▓▓▒▒░░▒▒▓▓░░\
+▓▓▒▒░░▓▓░░▒▒▓▓\
+░░▓▓▒▒░░▒▒▓▓░░\
+▓▓▒▒░░▓▓░░▒▒▓▓
 
 # 01 Class Post
 
