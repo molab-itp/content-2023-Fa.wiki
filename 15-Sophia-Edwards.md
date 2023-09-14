@@ -10,3 +10,5 @@ I have a little bit of experience with a couple other coding languages, so the f
 ## Week 01 Assignment Errors
 [playground](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
 ![](https://drive.google.com/file/d/1c9w2QO3k8nSIvyN37-gcAglrjjzanPK2/view?usp=drive_link)
+* Spacing is off in the console, so image is broken
+* Multi-line string didn't like the use of \ as a part of the ASCII art image. It wanted something to be inserted after like a variable
