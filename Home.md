@@ -13,6 +13,7 @@
 - Kennon Cummings -- [WEEK 2](https://github.com/kgcummings/molab-2023/tree/main/WEEK%202/Week2HW.playground)
 - Kathryn -- [Week 02](https://github.com/kathrynannelee/molab-2023/tree/main/Week-02)
 - Clarissa -- [Week 2](https://github.com/cp3636/molab-2023/tree/main/Week%202/MyPlayground.playground)
+- Nora -- [Week 2](https://github.com/Norahoo/molab-2023/tree/main/week2)
 
 ## Week 01 Homework
 
