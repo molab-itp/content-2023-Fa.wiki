@@ -4,7 +4,7 @@ Sophia's Assignments :)
 
 ## Swift Tutorial Progress
 **Week 01:**
-I have a little bit of experience with a couple other coding languages, so the foundations of variables, functions, for loops, and conditional statements were similar. The nuances were different and I had errors that came up as I was working, but for the most part I was able to figure them out.
+I have a little bit of experience with a couple other coding languages, so the foundations of variables, functions, for loops, and conditional statements were similar. The nuances were different and I had errors that came up as I was working, but for the most part I was able to figure them out. I completed days 1, 2, 5 and a portion of 7 in about 2.5 hours. 
 ![](https://drive.google.com/file/d/1cnW40mxpxbDUQrBW2MajwxVk62sg5KHe/view?usp=sharing)
 
 ## Week 01 Assignment Errors
