@@ -15,3 +15,10 @@ This prototype is responsive and designed based on mobile app
 But probably gonna improve the update it into 3.0 ( if i have time)
 
 
+________________ Sep 16 updated 
+
+The different syntax of for loop is very hard. I had practice for 1 hour but got very low sore 
+I will do it again 
+https://www.hackingwithswift.com/review/sixty/for-loops
+this test is very useful to memory the syntax 
+
