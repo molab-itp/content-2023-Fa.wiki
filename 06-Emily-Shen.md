@@ -2,6 +2,7 @@
 ## Homework
 I spent around 4 hours going through the first 6 days of the 100 days of Swift challenge and found the convention very similar to Python and JS so I didn't have any trouble understanding the logic. I did struggle with remembering some of the conventions and function names though and had to refer back to the lessons several time to remember. I found it much easier to just read through the lessons rather than watching the video because I had a pretty good understanding of the general structure already. 
 I created a relatively simple text art, producing a pattern with different symbols. I tried using a few functions such as stride and repeating that the lessons hadn't covered, but I found extremely helpful. 
+![Text Art](https://github.com/emikee/molab-2023/blob/main/week%2001/text-art-img.png?raw=true)
 
 ## An app experience I enjoy
 I really love the Spotify app experience. Not only is it highly functional, it also creates a positive emotional experience by providing enjoyment in an unobtrusive manner (through music). I enjoy how minimal the app is with its interface and interactions and is overall a very cohesive experience. While I don't know what type of app I want to develop for my final project yet, I would love to build a useful, low-commitment app with a clean interface. 
