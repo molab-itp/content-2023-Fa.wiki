@@ -2,6 +2,7 @@
 ## Homework
 I spent around 4 hours going through the first 6 days of the 100 days of Swift challenge and found the convention very similar to Python and JS so I didn't have any trouble understanding the logic. I did struggle with remembering some of the conventions and function names though and had to refer back to the lessons several time to remember. I found it much easier to just read through the lessons rather than watching the video because I had a pretty good understanding of the general structure already. 
 I created a relatively simple text art, producing a pattern with different symbols. I tried using a few functions such as stride and repeating that the lessons hadn't covered, but I found extremely helpful. 
+
 ![Text Art](https://github.com/emikee/molab-2023/blob/main/week%2001/text-art-img.png?raw=true)
 
 ## An app experience I enjoy
