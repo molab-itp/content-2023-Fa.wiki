@@ -8,3 +8,5 @@ I spent around 4 hours going through the first 6 days of the 100 days of Swift c
 I created a relatively simple text art, producing a pattern with different symbols. I tried using a few functions such as stride and repeating that the lessons hadn't covered, but I found extremely helpful. I ran into an issue with the stride function where I tried to run the for loop in reverse order but it didn't produce any output at all. It turns out that instead of using stride(from: 0, to: 8, by: -1), I had to flip it around to stride(from: 8, to: 0, by: -1)
 
 ![Text Art](https://github.com/emikee/molab-2023/blob/main/week%2001/text-art-img.png?raw=true)
+
+# Week 02
