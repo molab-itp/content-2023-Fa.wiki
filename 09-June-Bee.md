@@ -77,7 +77,7 @@ This might be weird but my favorite app on my phone is my "Bank of America" app.
 * No Code for Vision OS <br>
 
 # 02 Homework
-## 2.0 QUESTION
+## 2.0 Question
 ⚠️ Is anyone also experincing problems with downloading the IOS 17.0 Simulator? I see a lot of people talking about it on the Apple's forum since yesterday. It seems like Apple hasn't done anything about it, but it is preventing me from seeing the UI images I coded in the playground (I couldn't run it...) If anyone has a solution, please let me know! my email is jmb10035@nyu.edu
 
 [🔵Apple Forum](https://developer.apple.com/forums/thread/737648)
