@@ -86,3 +86,5 @@ I found the SOLUTION!!! You can just follow the answer in this Stackoverflow pos
 [💡 iOS 17.0 Simulator (21A328) Failed with HTTP status 400: bad request](https://stackoverflow.com/questions/77133646/ios-17-0-simulator-21a328-failed-with-http-status-400-bad-request)
 
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/img/Screenshot%202023-09-20%20at%2012.25.43%20PM.png)
+
+##2.1 Swift Graphics with Vision OS
