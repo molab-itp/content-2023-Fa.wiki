@@ -91,3 +91,4 @@ I found the SOLUTION!!! You can just follow the answer in this Stackoverflow pos
 This is the directions I went on for this assignment → 2D graphics > 2D graphics animation > 3D viewer > 3D in different colors > Generative 3D
 
 I might be a little off topic for this assignment because I went into the rabbit hole of 3D. I was interested in how the 3D geometry rendering ability of swift is capable of since I will be doing the AR and VR integration for the final project.
+[![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3DSpheres.mov)
