@@ -77,4 +77,4 @@ This might be weird but my favorite app on my phone is my "Bank of America" app.
 * No Code for Vision OS <br>
 
 # 02 Homework
-⚠️ question: Is anyone also experincing problems with downloading the IOS 17.0 Simulator? I see a lot of people talking about it on the Apple's forum since yesterday. [iOS 17.0 Simulator (21A328) Failed with HTTP status 400: bad request](https://stackoverflow.com/questions/77133646/ios-17-0-simulator-21a328-failed-with-http-status-400-bad-request)
+⚠️ QUESTION: Is anyone also experincing problems with downloading the IOS 17.0 Simulator? I see a lot of people talking about it on the Apple's forum since yesterday. [iOS 17.0 Simulator (21A328) Failed with HTTP status 400: bad request](https://stackoverflow.com/questions/77133646/ios-17-0-simulator-21a328-failed-with-http-status-400-bad-request)
