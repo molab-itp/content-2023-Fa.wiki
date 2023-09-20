@@ -80,7 +80,8 @@ This might be weird but my favorite app on my phone is my "Bank of America" app.
 ## 2.0 Question
 ⚠️ Is anyone also experincing problems with downloading the IOS 17.0 Simulator? I see a lot of people talking about it on the Apple's forum since yesterday. It seems like Apple hasn't done anything about it, but it is preventing me from seeing the UI images I coded in the playground (I couldn't run it...) If anyone has a solution, please let me know! my email is jmb10035@nyu.edu
 
-[🔵Apple Forum](https://developer.apple.com/forums/thread/737648)
+[🔵Apple Forum](https://developer.apple.com/forums/thread/737648) <br>
+I found the SOLUTION!!! You can just follow the answer in this Stackoverflow post:
 [🔵iOS 17.0 Simulator (21A328) Failed with HTTP status 400: bad request](https://stackoverflow.com/questions/77133646/ios-17-0-simulator-21a328-failed-with-http-status-400-bad-request)
 
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/img/Screenshot%202023-09-20%20at%2012.25.43%20PM.png)
