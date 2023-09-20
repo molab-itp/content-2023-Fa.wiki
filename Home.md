@@ -14,6 +14,7 @@
 - Kathryn -- [Week 02](https://github.com/kathrynannelee/molab-2023/tree/main/Week-02)
 - Clarissa -- [Week 2](https://github.com/cp3636/molab-2023/tree/main/Week%202/MyPlayground.playground)
 - Nora -- [Week 2](https://github.com/Norahoo/molab-2023/tree/main/week2)
+- Erika -- [Week 02](https://github.com/erikaen/molab-2023/tree/main/Week%2002/Week%2002.playground)
 
 ## Week 01 Homework
 
