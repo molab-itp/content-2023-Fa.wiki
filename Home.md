@@ -16,7 +16,7 @@
 - Nora -- [Week 2](https://github.com/Norahoo/molab-2023/tree/main/week2)
 - Erika -- [Week 02](https://github.com/erikaen/molab-2023/tree/main/Week%2002/Week%2002.playground)
 - Victoria -- [Week 02](https://github.com/vliuv/molab-2023/tree/main/week02/MyPlayground.playground)
-- Emily --[Week 02](https://github.com/emikee/molab-2023/tree/main/week%2002/ascii-art.playground)
+- Emily Shen --[Week 02](https://github.com/emikee/molab-2023/tree/main/week%2002/ascii-art.playground)
 
 ## Week 01 Homework
 
