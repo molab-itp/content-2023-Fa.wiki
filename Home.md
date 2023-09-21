@@ -15,6 +15,7 @@
 - Clarissa -- [Week 2](https://github.com/cp3636/molab-2023/tree/main/Week%202/MyPlayground.playground)
 - Nora -- [Week 2](https://github.com/Norahoo/molab-2023/tree/main/week2)
 - Erika -- [Week 02](https://github.com/erikaen/molab-2023/tree/main/Week%2002/Week%2002.playground)
+- Victoria -- [Week 02](https://github.com/vliuv/molab-2023/tree/main/week02/MyPlayground.playground)
 
 ## Week 01 Homework
 
@@ -34,7 +35,7 @@
 - Sophia Edwards -- [Week 01 Assignment](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
 - Nora -- [Week 01 demo](https://github.com/Norahoo/molab-2023)
 - Clarissa Pace -- [week 1 demo](https://github.com/cp3636/molab-2023/tree/main/Week%201)
-- Victoria Liu -- [Week 01 Demo](https://github.com/vliuv/molab-2023/tree/main/week01/MyPlayground.playground)
+- Victoria Liu -- [Week 01](https://github.com/vliuv/molab-2023/tree/main/week01/MyPlayground.playground)
 - Ahmed Db -- [Week 01 Demo](https://github.com/Ahmed54123/molab-2023/tree/208910f4537e5e72b10e3a5d23558ebe195bdd69/WK1/AhmedsPlayground.playground)
 - Erika Xiang -- [Week 01](https://github.com/erikaen/molab-2023/tree/main/Week%2001/MyPlayground.playground)
 - Adam Jonah -- [Week 1 demo](https://github.com/adamjonah/molab-2023/tree/main/week%201/MyPlayground.playground)
