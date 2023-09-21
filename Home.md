@@ -2,7 +2,7 @@
 
 ## Week 03 Homework
 
-- use swift fundamentals to create an image
+- use swift fundamentals to create a random image
 - enter required links below
 - [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/03_swiftui.md#homework-week03)
 
