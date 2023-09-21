@@ -1,5 +1,15 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 03 Homework
+
+- use swift fundamentals to create an image
+- enter required links below
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/03_swiftui.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week02)
+
 ## Week 02 Homework
 
 - use swift fundamentals to create an image
@@ -34,7 +44,7 @@
 - Kennon -- ([WEEK 1 PLAYGROND!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%201/Week1.playground) )
 - Drew Brown -- [Simple Text Art!](https://github.com/andrewicus2/molab-2023/tree/7e3ad2cc173aa1b76ddbe8166c6f9207bdd34b96/week01/week01-drew-brown.playground)
 - June Bee -- [Week 01 Demo](https://github.com/junebee66/molab-2023/tree/main/Week01)
-- Kathryn -- [Week 01 Fundamentals](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/MyPlayground.playground)  |  [Week 01 Text Art](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/TextArt.playground)
+- Kathryn -- [Week 01 Fundamentals](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/MyPlayground.playground) | [Week 01 Text Art](https://github.com/kathrynannelee/molab-2023/tree/main/Week-01/TextArt.playground)
 - Kaitlyn Zou -- [Text Art](https://github.com/zoukaitlyn/molab-2023/tree/main/Week01/MyPlayground.playground/Pages/TextArt.xcplaygroundpage)
 - Sophia Edwards -- [Week 01 Assignment](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
 - Nora -- [Week 01 demo](https://github.com/Norahoo/molab-2023)
