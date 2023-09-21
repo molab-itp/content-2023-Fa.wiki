@@ -1,3 +1,15 @@
+# 02 Homework
+## 2.1 Swift Fundamentals
+This week, I continued with the LinkedIn learning course. I made it through Chapter 6, which was on classes, functions, and structs.
+
+## 2.2 UI Render
+I played around with various different UI Render playgrounds. These are my main questions:
+* Why is the syntax so lengthy? It seems like things could be simplified
+* How can you edit more font styling options?
+* How can you draw more complex shapes? (Like a rectangle with rounded corners)
+* Is this drawing canvas used frequently used in apps?
+
+
 # 01 Homework
 ## 1.1 Swift Fundamentals
 I used the LinkedIn learning course titled "Swift 5 Essential Training." I have spent around 5 hours on the course and have progressed through 5 out of the 7 total topics. 
