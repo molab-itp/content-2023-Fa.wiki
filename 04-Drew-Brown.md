@@ -9,6 +9,7 @@ I played around with various different UI Render playgrounds. These are my main 
 * How can you draw more complex shapes? (Like a rectangle with rounded corners)
 * Is this drawing canvas used frequently used in apps?
 * What's the difference between CGImage and UIImage?
+* How can you render gifs?
 
 
 # 01 Homework
