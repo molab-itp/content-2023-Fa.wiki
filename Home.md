@@ -30,6 +30,7 @@
 - June Bee -- [Week 02](https://github.com/junebee66/molab-2023/tree/main/Week02)
 - Kaitlyn -- [Week 02](https://github.com/zoukaitlyn/molab-2023/tree/main/Week02/MyPlayground.playground/Pages)
 - Drew Brown -- [Week 02 Playgrounds](https://github.com/andrewicus2/molab-2023/tree/main/week02)
+- Evelyn CHen-- [Week 02](https://github.com/Minlync/molab-2023/tree/main/week2)
 
 ## Week 01 Homework
 
