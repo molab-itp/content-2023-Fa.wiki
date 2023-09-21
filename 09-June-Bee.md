@@ -95,6 +95,7 @@ This is the directions I went on for this assignment <br>
 
 I might be a little off topic for this assignment because I went into the rabbit hole of 3D. I was interested in how the 3D geometry rendering ability of swift is capable of since I will be doing the AR and VR integration for the final project.
 
+![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/graphic.png)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3DSpheres_1.gif)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3dSpheresFloating_1.gif)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3DModelColor_1.gif)
