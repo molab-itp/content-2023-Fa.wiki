@@ -94,7 +94,7 @@ This is the directions I went on for this assignment <br>
 → 2D graphics > 2D graphics animation > 3D viewer > 3D in different colors > Generative 3D
 
 I might be a little off topic for this assignment because I went into the rabbit hole of 3D. I was interested in how the 3D geometry rendering ability of swift is capable of since I will be doing the AR and VR integration for the final project.
-For people who are interested, I used ![SceneKit](https://developer.apple.com/documentation/scenekit/) for this project
+For people who are interested, I used[SceneKit](https://developer.apple.com/documentation/scenekit/) for this project
 
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/graphic.png)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3DSpheres_1.gif)
