@@ -75,6 +75,8 @@ This might be weird but my favorite app on my phone is my "Bank of America" app.
 ### ⭐️ Project Idea: </br>
 * Mobile Integration for VR (Vision Pro) 
 * No Code for Vision OS <br>
+<br>
+<br>
 
 # 02 Homework
 ## 2.0 Question
