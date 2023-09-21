@@ -100,5 +100,8 @@ I might be a little off topic for this assignment because I went into the rabbit
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3dSpheresFloating_1.gif)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3DModelColor_1.gif)
 ![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3dModelMaterial_1.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week02/sources/3dBoxesFloating.gif)
 
 I’m planning on dive deeper into the AR kit and vision OS data transfer compatibility with IOS for future homework assignments.
+
+
