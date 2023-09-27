@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 04 Homework
+
+- create your own multi-screen SwiftUI app that incorporates time and/or audio playback.
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Week 04 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week04)
+
 ## Week 03 Homework
 
 - use swift fundamentals to create a random image
