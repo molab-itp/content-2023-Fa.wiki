@@ -10,6 +10,7 @@
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week03)
 - Adam Jonah -- [Week 3](https://github.com/adamjonah/molab-2023/tree/main/week3/)
+- Kathryn -- [Week 03](https://github.com/kathrynannelee/molab-2023/tree/main/Week-03)
 
 
 ## Week 02 Homework
