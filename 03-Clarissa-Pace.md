@@ -2,6 +2,9 @@ I am interested in learning Swift and understanding the fundamentals of app deve
 
 My favourite app is “whatstickers” because I like sending stickers to Victoria!!
 
+### 100 Days of Swift
+I was able to get through the 14 days, but I had a hard time with some of the checkpoints. I am going through them again and try to understand them. I also didn't fully understand closures and structs, but hopefully going back to the videos will help.
+
 ### Homework 1
 I had a hard time with text art and figuring out how to render it in swift. I spent more time looking through examples in github and I submitted my updated assignment. 
 
