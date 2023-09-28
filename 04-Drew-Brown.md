@@ -8,6 +8,10 @@ For the assignment, this week, I tried to emulate the example code given to us i
 I had some trouble with things not working how I expected in Swift. For example, in the `Broken Image` view in my project, I can't figure out why the image won't update. Does SwiftUI only draw the screen once? How do you update something or play animations?
 
 
+<img width="297" alt="Screenshot 2023-09-28 at 9 02 41 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/44dac8fa-2c52-45f0-8148-4e53148de722">
+<img width="297" alt="Screenshot 2023-09-28 at 9 02 51 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/724fc451-5e7d-4fbb-b816-3d3f1cb278ee">
+
+
 
 
 # 02 Homework
