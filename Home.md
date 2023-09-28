@@ -18,6 +18,7 @@
 **Week 03 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week03)
+- Nora -- [Week3](https://github.com/Norahoo/molab-2023/tree/main/week3)
 - Adam Jonah -- [Week 3](https://github.com/adamjonah/molab-2023/tree/main/week3/)
 - Kathryn -- [Week 03](https://github.com/kathrynannelee/molab-2023/tree/main/Week-03)
 - Victoria -- [Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
@@ -29,6 +30,8 @@
 - June -- [Week 03](https://github.com/junebee66/molab-2023/tree/main/Week03/arHW01)
 - Evelyn -- [Week 03](https://github.com/Minlync/molab-2023/tree/main/week3)
 - Drew -- [Squiggles](https://github.com/andrewicus2/molab-2023/tree/43cb49693d6109e28f875eb9e884bdf35f98bacc/week03)
+
+
 ## Week 02 Homework
 
 - use swift fundamentals to create an image
