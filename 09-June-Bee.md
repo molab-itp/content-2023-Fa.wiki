@@ -106,7 +106,14 @@ I might be a little off topic for this assignment because I went into the rabbit
 I’m planning on dive deeper into the AR kit and vision OS data transfer compatibility with IOS for future homework assignments.
 
 # 03 Homework
-## 3.1 Swift ARKit Exploration
-## 3.2 Placing 3D Objects
+## 3.1 Swift ARKit Exploration & Problems
+I've been a little buzy this week but was still able to catch up the 100 days of Swift to Day 15. I've been exploring the AR kit on my own too to prepare for my final project. However, I've been having problems to find the Reality Composer Pro on my Xcode > Developer Tool, so I just hard coded most things which is (not gonna lie) a bit tedious.. 
+
+## 3.2 Placing, Animating, Converting 3D Objects
+
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/sources/AR_ball.png)
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/sources/AR_Box.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/sources/AR_Butterfly.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/sources/AR_Draw.gif)
 
 
