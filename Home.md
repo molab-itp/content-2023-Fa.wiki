@@ -21,7 +21,7 @@
 - Adam Jonah -- [Week 3](https://github.com/adamjonah/molab-2023/tree/main/week3/)
 - Kathryn -- [Week 03](https://github.com/kathrynannelee/molab-2023/tree/main/Week-03)
 - Victoria -- [Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
-
+- Clarissa -- [Week 03](https://github.com/cp3636/molab-2023/tree/main/week%203/Week%203)
 ## Week 02 Homework
 
 - use swift fundamentals to create an image
