@@ -8,3 +8,5 @@ It's not the one I use most often, but I've always really liked the Pinterest ap
 # Week 2
 asdf
 
+# Week 3
+[Week 3's Work!](https://github.com/kgcummings/molab-2023/tree/main/Week3Demo)
