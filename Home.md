@@ -25,6 +25,7 @@
 - Kaitlyn -- [Week 03](https://github.com/zoukaitlyn/molab-2023/tree/main/Week03/Week03Randomize.swiftpm)
 - Erika -- [Week 03](https://github.com/erikaen/molab-2023/tree/main/Week%2003%20Demo)
 - Kennon -- [Week 03](https://github.com/kgcummings/molab-2023/tree/main/Week3Demo)
+- Emily S -- [Week 03](https://github.com/emikee/molab-2023/tree/main/week%2003)
 ## Week 02 Homework
 
 - use swift fundamentals to create an image
