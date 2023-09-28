@@ -27,6 +27,7 @@
 - Kennon -- [Week 03](https://github.com/kgcummings/molab-2023/tree/main/Week3Demo)
 - Emily S -- [Week 03](https://github.com/emikee/molab-2023/tree/main/week%2003)
 - June -- [Week 03](https://github.com/junebee66/molab-2023/tree/main/Week03/arHW01)
+- Drew -- [Squiggles](https://github.com/andrewicus2/molab-2023/tree/43cb49693d6109e28f875eb9e884bdf35f98bacc/week03)
 ## Week 02 Homework
 
 - use swift fundamentals to create an image
