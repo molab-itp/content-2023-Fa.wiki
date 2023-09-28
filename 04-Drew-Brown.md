@@ -1,6 +1,11 @@
 # 03 Homework
+## 3.1 Swift Fundamentals
+I am almost done with the LinkedIn Learning course on Swift fundamentals with one chapter left. I followed the [WWDC 2019 Introducing SwiftUI: Building Your First App](https://developer.apple.com/videos/play/wwdc2019/204/) for as long as I could and the [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) up until *Handling User Input*. I found the tutorials useful, but they got very confusing, very fast. Once MapKit was used and the json file was implemented, I got a little lost.
+
 ## 3.2 Swift UI
 For the assignment, this week, I tried to emulate the example code given to us in UIRender-Playgound. It took me a long time to figure out how to get the canvas working in SwiftUI. From what I could tell, it's a relatively new feature(?) I was able to get a little project working that uses random numbers and arrays. I played around with using `TabView` as well.
+
+I had some trouble with things not working how I expected in Swift. For example, in the `Broken Image` view in my project, I can't figure out why the image won't update. Does SwiftUI only draw the screen once? How do you update something or play animations?
 
 
 
