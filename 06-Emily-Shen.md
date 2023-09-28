@@ -10,3 +10,15 @@ I created a relatively simple text art, producing a pattern with different symbo
 ![Text Art](https://github.com/emikee/molab-2023/blob/main/week%2001/text-art-img.png?raw=true)
 
 # Week 02
+## 2.1 Homework
+### a. Swift Fundamentals
+I completed up until day 07 and was starting to experience difficulty with understanding functions, throws, etc. I want to take the time to understand its syntax a little better.
+b. ASCII Art
+I don't think I properly understood the assignment requirements but I used the ASCII code to render ascii art from the web! It was straightforward but I think I'm having difficulty understanding the code. 
+
+# Week 03
+## 3.1 Homework
+### a. Swift Fundamentals
+I continued to work on my Swift Fundamentals until Day 10 with structs, spending around 5 hours on it. Because I didn't understand closures and functions thoroughly, building off of that became difficult for me and it took me a long time to digest a lesson. I will try going back to re-read the lessons to improve my foundations.
+### b. Single View SwiftUI
+I tried to recycle the code from the example and adjusted a few values to understand the code better. I'm having trouble understanding the code syntax and could use some help! I drew a blue plaid pattern with the rect fill manually, but I'd love to get some feedback as to how I can do it through a while or for loop. 
