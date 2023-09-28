@@ -1,3 +1,10 @@
+# 03 Homework
+## 3.2 Swift UI
+For the assignment, this week, I tried to emulate the example code given to us in UIRender-Playgound. It took me a long time to figure out how to get the canvas working in SwiftUI. From what I could tell, it's a relatively new feature(?) I was able to get a little project working that uses random numbers and arrays. I played around with using `TabView` as well.
+
+
+
+
 # 02 Homework
 ## 2.1 Swift Fundamentals
 This week, I continued with the LinkedIn learning course. I made it through Chapter 6, which was on classes, functions, and structs.
