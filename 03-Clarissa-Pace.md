@@ -1,3 +1,19 @@
 I am interested in learning Swift and understanding the fundamentals of app development in iOS.
 
 My favourite app is “whatstickers” because I like sending stickers to Victoria!!
+
+### Homework 1
+I had a hard time with text art and figuring out how to render it in swift. I spent more time looking through examples in github and I submitted my updated assignment. 
+
+[week 1 HW](https://github.com/cp3636/molab-2023/tree/main/Week%201)
+
+
+### Homework 2
+I created a collage of corgis in different seasons using render playground. It was really helpful to know how to adjust image spacing prior because it was similar to p5. 
+
+[Week 2 HW](https://github.com/cp3636/molab-2023/tree/main/Week%202/MyPlayground.playground)
+
+### Homework 3
+Originally I could only print one line of flower emojis, but then I figured out how to randomly print different sets with the help of classmates. It was really helpful to talk it through and actually understand the code.
+
+[Week 03](https://github.com/cp3636/molab-2023/tree/main/week%203/Week%203)
