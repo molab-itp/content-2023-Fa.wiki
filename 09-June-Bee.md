@@ -1,5 +1,4 @@
 # 01 Homework
-⚠️ used this posting format from Drew because it's very clean
 ## 1.1 Swift Fundamentals
 I watched the Swift 100 days to day 2 and starting to look through Swift look book for most what I need and build the text art. This week has been a bit chaotic with my course registration, but I'll start spending more time int the following weeks).<br>
 >⏰ : 4hr in total<br>
@@ -107,4 +106,7 @@ I might be a little off topic for this assignment because I went into the rabbit
 I’m planning on dive deeper into the AR kit and vision OS data transfer compatibility with IOS for future homework assignments.
 
 # 03 Homework
+## 3.1 Swift ARKit Exploration
+## 3.2 Placing 3D Objects
+
 
