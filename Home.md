@@ -23,7 +23,7 @@
 - Kathryn -- [Week 03](https://github.com/kathrynannelee/molab-2023/tree/main/Week-03)
 - Victoria -- [Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
 - Clarissa -- [Week 03](https://github.com/cp3636/molab-2023/tree/main/week%203/Week%203)
-- Kaitlyn -- [Week 03](https://github.com/zoukaitlyn/molab-2023/tree/main/Week03/Week03Randomize.swiftpm)
+- Kaitlyn -- [Week 03](https://github.com/zoukaitlyn/molab-2023/tree/main/Week03/Week03Ramdomize)
 - Erika -- [Week 03](https://github.com/erikaen/molab-2023/tree/main/Week%2003%20Demo)
 - Kennon -- [Week 03](https://github.com/kgcummings/molab-2023/tree/main/Week3Demo)
 - Emily S -- [Week 03](https://github.com/emikee/molab-2023/tree/main/week%2003)
