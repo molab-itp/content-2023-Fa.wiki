@@ -54,6 +54,7 @@
 - Drew Brown -- [Week 02 Playgrounds](https://github.com/andrewicus2/molab-2023/tree/main/week02)
 - Evelyn CHen-- [Week 02](https://github.com/Minlync/molab-2023/tree/main/week2)
 - Merabella-- [Week 02](https://github.com/lala-mermer/molab-2023/tree/main/Week%202/Playground_2.playground)
+- Sophia-- [Week 02](https://github.com/sedwcreates/molab-2023/tree/main/Week%2002/Assignment02.playground/Pages)
 
 ## Week 01 Homework
 
