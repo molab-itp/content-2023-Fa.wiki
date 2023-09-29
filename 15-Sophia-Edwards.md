@@ -22,3 +22,6 @@ Got behind on my Swift UI tutorials.
 [Assignment 02 Playground:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2002)
 I had the most trouble figuring out what I wanted to make within the scope of this assignment. I ended up building upon the UIRenderer Playground John-Henry uploaded. I drew lines over and over on a canvas and played around with the resolution of the lines and how many pixels they took up. I wanted to incorporate emojis into my canvas but really couldn't figure it out. 
 * For loop was producing inconsistent colors, math was off 
+
+[Assignment 03 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
+I got the random color picking code working in my playground which was awesome and pretty rewarding. When I tried to incorporate a button on the mobile app build, that's where things got harrowing. I will return to it later, but I'm very close. I was using a boolean which I wanted to toggle true/false to trigger a control statement that would decide if the globe would be the standard accent color, or a random color from the color array I declared. It does not work with the button, but it does work independently when I run the code 😭🥲
