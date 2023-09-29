@@ -16,3 +16,5 @@ I have a little bit of experience with a couple other coding languages, so the f
 * Multi-line string didn't like the use of \ as a part of the ASCII art image. It wanted something to be inserted after like a variable
 
 [Assignment 02 Playground:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2002)
+I had the most trouble figuring out what I wanted to make within the scope of this assignment. I ended up building upon the UIRenderer Playground John-Henry uploaded. I drew lines over and over on a canvas and played around with the resolution of the lines and how many pixels they took up. I wanted to incorporate emojis into my canvas but really couldn't figure it out. 
+* For loop was producing inconsistent colors, math was off 
