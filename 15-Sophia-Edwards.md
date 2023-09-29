@@ -10,6 +10,8 @@ I have a little bit of experience with a couple other coding languages, so the f
 **Week 02 & 03:**
 Got behind on my Swift UI tutorials. 
 
+**Week 04:**
+
 
 ## Assignment Errors
 [Assignment 01 Playground:](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
