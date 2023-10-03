@@ -1,3 +1,6 @@
+# 04 Homework
+## 4.1 Swift Fundamentals
+This week I completed the LinkedIn Learning course. The last chapter covered enums, protocols, extensions, and error handling.
 # 03 Homework
 ## 3.1 Swift Fundamentals
 I am almost done with the LinkedIn Learning course on Swift fundamentals with one chapter left. I followed the [WWDC 2019 Introducing SwiftUI: Building Your First App](https://developer.apple.com/videos/play/wwdc2019/204/) for as long as I could and the [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) up until *Handling User Input*. I found the tutorials useful, but they got very confusing, very fast. Once MapKit was used and the json file was implemented, I got a little lost.
