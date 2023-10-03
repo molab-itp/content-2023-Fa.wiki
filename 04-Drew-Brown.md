@@ -1,6 +1,7 @@
 # 04 Homework
 ## 4.1 Swift Fundamentals
 This week I completed the LinkedIn Learning course. The last chapter covered enums, protocols, extensions, and error handling.
+
 ![Screenshot 2023-10-03 at 12 59 53 AM](https://github.com/molab-itp/content-2023-Fa/assets/76884812/e5666a56-a169-4f96-8b9f-d75d7a442a2a)
 # 03 Homework
 ## 3.1 Swift Fundamentals
