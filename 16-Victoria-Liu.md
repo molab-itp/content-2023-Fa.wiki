@@ -4,6 +4,12 @@ One of my favorite apps is Top Stickers because I like making stickers to send t
 
 [Week 01](https://github.com/vliuv/molab-2023/tree/main/week01/MyPlayground.playground)<br>
 
+I worked on completing days 1-7 of 100 Days of SwiftUI. For the assignment, I designed some Pac-Man ASCII art and recreated it in Xcode through functions and for loops.
+
 [Week 02](https://github.com/vliuv/molab-2023/tree/main/week02/MyPlayground.playground)<br>
 
+I worked on completing days 8-14 of 100 Days of SwiftUI. I created an image of the sunset emoji made out of small emojis and shapes. But as I kept adding to it, the code may have started to crash due to too many emojis being displayed from my for loops and ray function.
+
 [Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
+
+I revisited the 100 Days of SwiftUI by doing some of the tests to practice concepts that I am still unsure about like closures and optionals. Then I created an app that randomizes a new aquarium each time the app is run, but I wasn't able to figure out how to create a button to refresh the page to generate a new aquarium.
