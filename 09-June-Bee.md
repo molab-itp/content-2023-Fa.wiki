@@ -1,7 +1,8 @@
 # 04 Homework
 ## 4.1 Reality Composer & VisionOS Problems
 I feel like most of my problems every week is with the ios versions and simulator compatibility... <br>
-**Reality Composer Missing** <br>
+<br>
+**🔴 Reality Composer Missing** <br>
 This week I spent a great amount of time going through Apple's documentation and Reddit people's help to try to figure out why is my reality composer not shown in my Xcode. 
 It happened to be that Apple took away all Reality composer/ 3D kit away in Xcode 15. Therefore I took some time to clean my mac and download the older version. I used the following command code (for my own documentation, in case I forgot the command code):<br>
 ``xcrun simctl runtime
@@ -9,7 +10,8 @@ It happened to be that Apple took away all Reality composer/ 3D kit away in Xcod
 ``
 xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 ``
-**VisionPro Missing** <br>
+<br>
+**🔴VisionPro Missing** <br>
 I realized that 
 
 
