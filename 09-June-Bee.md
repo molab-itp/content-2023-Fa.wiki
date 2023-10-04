@@ -1,24 +1,26 @@
-# 01 Homework
-## 1.1 Swift Fundamentals
-I watched the Swift 100 days to day 2 and starting to look through Swift look book for most what I need and build the text art. This week has been a bit chaotic with my course registration, but I'll start spending more time int the following weeks).<br>
->⏰ : 4hr in total<br>
+# 04 Homework
+## 4.1 Reality Composer & VisionOS Problems
+I feel like most of my problems every week is with the ios versions and simulator compatibility. This week I spent a great amount of time going through Apple's documentation and Reddit people's help to try to figure out why is my reality composer not shown in my Xcode. It happened to be that Apple took away all Reality composer/ 3D kit away in Xcode 15. Therefore I took some time to clean my mac and download the older version. I used the following command code (for my own documentation, in case I forgot the command code):
+``xcrun simctl runtime 
+``
+``
+xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
+``
 
 
-## 1.2 Text Art Playground
-Uploaded to class wiki 
-[Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
+# 03 Homework
+## 3.1 Swift ARKit Exploration & Problems
+I've been a little buzy this week but was still able to catch up the 100 days of Swift to Day 15. I've been exploring the AR kit on my own too to prepare for my final project. However, I've been having problems to find the Reality Composer Pro on my Xcode > Developer Tool, so I just hard coded most things which is (not gonna lie) a bit tedious.. 
 
-![](https://github.com/junebee66/molab-2023/blob/main/Week01/images/forest-rabbit-demo.png)
+## 3.2 Placing, Animating, Converting 3D Objects
 
+![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/leaves.gif)
 
-# 01 Class Post
-### 💛 Favorite App
-This might be weird but my favorite app on my phone is my "Bank of America" app. It is the only app that I feel like the UI really makes sense and actually makes complicated tasks a lot easier.
-### ⭐️ Project Idea: </br>
-* Mobile Integration for VR (Vision Pro) 
-* No Code for Vision OS <br>
-<br>
-<br>
+![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Butterfly.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Box.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_ball.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Draw.gif)
+
 
 # 02 Homework
 ## 2.0 Question
@@ -48,27 +50,24 @@ I might be a little off topic for this assignment because I went into the rabbit
 
 I’m planning on dive deeper into the AR kit and vision OS data transfer compatibility with IOS for future homework assignments.
 
-# 03 Homework
-## 3.1 Swift ARKit Exploration & Problems
-I've been a little buzy this week but was still able to catch up the 100 days of Swift to Day 15. I've been exploring the AR kit on my own too to prepare for my final project. However, I've been having problems to find the Reality Composer Pro on my Xcode > Developer Tool, so I just hard coded most things which is (not gonna lie) a bit tedious.. 
+# 01 Homework
+## 1.1 Swift Fundamentals
+I watched the Swift 100 days to day 2 and starting to look through Swift look book for most what I need and build the text art. This week has been a bit chaotic with my course registration, but I'll start spending more time int the following weeks).<br>
+>⏰ : 4hr in total<br>
 
-## 3.2 Placing, Animating, Converting 3D Objects
+## 1.2 Text Art Playground
+Uploaded to class wiki 
+[Forest & Rabbit](https://github.com/junebee66/molab-2023/tree/main/Week01) </br>
 
-![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/leaves.gif)
-
-![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Butterfly.gif)
-![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Box.gif)
-![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_ball.gif)
-![](https://github.com/junebee66/molab-2023/blob/main/Week03/source/AR_Draw.gif)
-
-# 04 Homework
-## 4.1 Reality Composer & VisionOS Problems
-I feel like most of my problems every week is with the ios versions and simulator compatibility. This week I spent a great amount of time going through Apple's documentation and Reddit people's help to try to figure out why is my reality composer not shown in my Xcode. It happened to be that Apple took away all Reality composer/ 3D kit away in Xcode 15. Therefore I took some time to clean my mac and download the older version. I used the following command code (for my own documentation, in case I forgot the command code):
-``xcrun simctl runtime 
-``
-``
-xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
-``
+![](https://github.com/junebee66/molab-2023/blob/main/Week01/images/forest-rabbit-demo.png)
 
 
+# 01 Class Post
+### 💛 Favorite App
+This might be weird but my favorite app on my phone is my "Bank of America" app. It is the only app that I feel like the UI really makes sense and actually makes complicated tasks a lot easier.
+### ⭐️ Project Idea: </br>
+* Mobile Integration for VR (Vision Pro) 
+* No Code for Vision OS <br>
+<br>
+<br>
 
