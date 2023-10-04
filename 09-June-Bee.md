@@ -11,7 +11,8 @@ It happened to be that Apple took away all Reality composer/ 3D kit away in Xcod
 xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 ``
 <br>
-**🔴VisionPro Missing** <br>
+<br>
+**🔴 VisionPro Missing** <br>
 I realized that 
 
 
