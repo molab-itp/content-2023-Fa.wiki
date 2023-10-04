@@ -3,7 +3,7 @@
 I feel like most of my problems every week is with the ios versions and simulator compatibility. This week I spent a great amount of time going through Apple's documentation and Reddit people's help to try to figure out why is my reality composer not shown in my Xcode. 
 <br>
 It happened to be that Apple took away all Reality composer/ 3D kit away in Xcode 15. Therefore I took some time to clean my mac and download the older version. I used the following command code (for my own documentation, in case I forgot the command code):<br>
-``xcrun simctl runtime 
+``xcrun simctl runtime
 `` <br>
 ``
 xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
