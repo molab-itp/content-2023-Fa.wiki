@@ -4,7 +4,7 @@ I feel like most of my problems every week is with the ios versions and simulato
 <br>
 It happened to be that Apple took away all Reality composer/ 3D kit away in Xcode 15. Therefore I took some time to clean my mac and download the older version. I used the following command code (for my own documentation, in case I forgot the command code):<br>
 ``xcrun simctl runtime 
-``
+`` <br>
 ``
 xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 ``
