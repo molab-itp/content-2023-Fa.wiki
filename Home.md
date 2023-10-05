@@ -23,6 +23,7 @@
 - Victoria -- [Week 04](https://github.com/vliuv/molab-2023/tree/main/week04)
 - Kaitlyn -- [Week 04](https://github.com/zoukaitlyn/molab-2023/tree/main/Week04)
 - Erika -- [Week 04](https://github.com/erikaen/molab-2023/tree/main/Week%2004)
+- Nora -- [week4](https://github.com/Norahoo/molab-2023/tree/main/week4/week%204%20audio)
 
 ## Week 03 Homework
 
