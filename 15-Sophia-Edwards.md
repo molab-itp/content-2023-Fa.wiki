@@ -17,7 +17,7 @@ The issue is I sit down to do my homework last minute. I didn't accomplish the a
 * Apple Music API: https://developer.apple.com/documentation/applemusicapi
 * MusicKit: https://developer.apple.com/documentation/musickit
 * Using MusicKit and Apple Music API: https://developer.apple.com/videos/play/wwdc2022/10148/
-
+I'll return to the links above later this weekend.
 
 ## Assignment Errors
 [Assignment 01 Playground:](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
