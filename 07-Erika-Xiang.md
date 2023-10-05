@@ -1,4 +1,4 @@
-**Week 03 - Random Generator**
+# **Week 03 - Random Generator**
 - I love the beginner tutorials they are easy to catch up with. However, I felt the progress went a bit too fast last week since we started using SwiftUI. I am a bit afraid that I could not catch up.
 
 - I learned arrays and randoms which are super helpful for this week's assignment (I got some basic knowledge on arrays and random since I learned some Python).
@@ -13,7 +13,7 @@
  7. I created a 'RectangleData' Struct that represents the properties of each rectangle, such as its position, size, and color. It conforms to the 'Identifiable' and 'Hashable' protocols to make it suitable for use in 'ForEach'.
  8. Color.random() Extension provides a random() method to generate random colors. 
 
-**Week 04 - Audio an Timer**
+# **Week 04 - Audio an Timer**
 I wanted to give my project a unique twist compared to John's demo. In my project, I incorporated tabItems to consolidate everything onto a single page while maintaining a multi-screen feel (or so I believe). While I understand how multiple pages function, I thought for my little kitten ASMR app, it would be more user-friendly to combine everything onto a single page. When users switch tabs, both the displayed image and audio change accordingly. Initially, I faced some confusion regarding the audio playback. Since users switch tabs, I needed to ensure that the audio and timer on each tab would stop and reset. At first, I struggled with this issue, but I eventually discovered that utilizing onAppear() and onChange() solved the problem. From that point on, my project progressed smoothly, and I gained valuable insights along the way!
 
 Here is the helpful resource I found: [onChange() Modifier](https://www.hackingwithswift.com/quick-start/swiftui/how-to-run-some-code-when-state-changes-using-onchange)
