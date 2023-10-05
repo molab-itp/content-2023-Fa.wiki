@@ -6,6 +6,9 @@
 <img width="320" alt="Screenshot 2023-10-05 at 10 07 37 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/4859cd4f-a66a-419f-b8a0-12e65c4b7b08">
 
 # **Week 03 - Random Generator**
+<img width="335" alt="Screenshot 2023-10-05 at 10 09 59 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/51adb12e-d91c-400e-839d-4a7d95ebf27e">
+<img width="329" alt="Screenshot 2023-10-05 at 10 10 02 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/b067c81a-d1d8-4b1c-9db7-f5ac2c7c9176">
+
 - I love the beginner tutorials they are easy to catch up with. However, I felt the progress went a bit too fast last week since we started using SwiftUI. I am a bit afraid that I could not catch up.
 
 - I learned arrays and randoms which are super helpful for this week's assignment (I got some basic knowledge on arrays and random since I learned some Python).
@@ -21,6 +24,9 @@
  8. Color.random() Extension provides a random() method to generate random colors. 
 
 # **Week 04 - Audio and Timer**
+<img width="322" alt="Screenshot 2023-10-05 at 9 04 00 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/fe2f4b0b-58e8-4aab-9e58-d86b959b3310">
+<img width="337" alt="Screenshot 2023-10-05 at 9 04 03 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/9eb43267-87d1-48e1-917e-f29ec37c9325">
+
 I wanted to give my project a unique twist compared to John's demo. In my project, I incorporated tabItems to consolidate everything onto a single page while maintaining a multi-screen feel (or so I believe). While I understand how multiple pages function, I thought for my little kitten ASMR app, it would be more user-friendly to combine everything onto a single page. When users switch tabs, both the displayed image and audio change accordingly. Initially, I faced some confusion regarding the audio playback. Since users switch tabs, I needed to ensure that the audio and timer on each tab would stop and reset. At first, I struggled with this issue, but I eventually discovered that utilizing onAppear() and onChange() solved the problem. From that point on, my project progressed smoothly, and I gained valuable insights along the way!
 
 Here is the helpful resource I found: [onChange() Modifier](https://www.hackingwithswift.com/quick-start/swiftui/how-to-run-some-code-when-state-changes-using-onchange)
