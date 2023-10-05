@@ -14,6 +14,10 @@ xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 <br>
 **🔴 VisionPro Missing** <br>
 I realized that 
+<br>
+
+## 4.2 Music & Time
+I made a little AR space where if you tap on the fox, music will start to play. The texts are also set to when tapping on fox or planets.
 
 
 # 03 Homework
