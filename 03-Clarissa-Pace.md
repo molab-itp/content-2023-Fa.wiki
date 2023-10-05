@@ -22,7 +22,7 @@ Originally I could only print one line of flower emojis, but then I figured out 
 [Week 3 HW](https://github.com/cp3636/molab-2023/tree/main/week%203/Week%203)
 
 
-### Homework 2
+### Homework 4
 I was able to create my nav pages and my audio pages. I didn't have enough time to figure out how to connect the pages, but I think I understand how after looking at the UIAudio3 GitHub examples.
 
 [Week 04](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
