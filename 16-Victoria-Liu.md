@@ -13,3 +13,7 @@ I worked on completing days 8-14 of 100 Days of SwiftUI. I created an image of t
 [Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
 
 I revisited the 100 Days of SwiftUI by doing some of the tests to practice concepts that I am still unsure about like closures and optionals. Then I created an app that randomizes a new aquarium each time the app is run, but I wasn't able to figure out how to create a button to refresh the page to generate a new aquarium.
+
+[Week 04](https://github.com/vliuv/molab-2023/tree/main/week04)
+
+I had some technical difficulties with Xcode this week because it kept crashing and wouldn't play my audio files, especially in the preview mode so sometimes I had to use the simulator. I created an app where you can pick a location from the list and listen to an atmospheric audio of the place. I also have some questions on how to style pages with nav views and lists as well as the automatically generated back buttons.
