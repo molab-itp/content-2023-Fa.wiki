@@ -22,3 +22,7 @@ I will do it again
 https://www.hackingwithswift.com/review/sixty/for-loops
 this test is very useful to memory the syntax 
 
+Oct 4 
+
+So hard to trying to add sound in and still need to figure out how to add the link in the button and to navigate it into next page
+
