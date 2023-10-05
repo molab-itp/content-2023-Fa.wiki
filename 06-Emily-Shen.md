@@ -23,3 +23,13 @@ I continued to work on my Swift Fundamentals until Day 10 with structs, spending
 ### b. Single View SwiftUI
 I tried to recycle the code from the example and adjusted a few values to understand the code better. I'm having trouble understanding the code syntax and could use some help! I drew a blue plaid pattern with the rect fill manually, but I'd love to get some feedback as to how I can do it through a while or for loop. 
 ![](https://github.com/emikee/molab-2023/blob/main/week%2003/Screenshot%202023-09-28%20at%2012.25.00%20AM.png)
+
+# Week 04
+## 4.1 Homework
+### a. Multi-View Swift UI Audio
+I wanted to create a simple UI for a navigation that would lead me to a page where I can play the songs I like and another page where I can play and layer coffee shop audio. I spent most of my time figuring out the navigation and haven't gotten around to adding much content. I originally wanted my navigation links to show up in "List" format so it had better UI but I ended up using the NavigationLink because I couldn't figure out how to set a destination for the List. I played around with modifiers for the navigation links in an attempt to understand how styling works on SwiftUI. 
+![](https://github.com/emikee/molab-2023/blob/main/week%2004/Screenshot%202023-10-05%20at%201.42.22%20AM.png)
+
+I also wanted to use icons in place of the text for the buttons on the music page but I'm not sure how I can adjust the size. 
+![](https://github.com/emikee/molab-2023/blob/main/week%2004/Screenshot%202023-10-05%20at%202.23.36%20AM.png)
+
