@@ -13,11 +13,13 @@ xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 <br>
 <br>
 **🔴 VisionPro Missing** <br>
-I realized that 
+I realized that only Xcode 15 beta8 has VisionOS Simulator. The latest Xcode 15 does not support development on Macbook with Intel Chip.
+
 <br>
 
 ## 4.2 Music & Time
 I made a little AR space where if you tap on the fox, music will start to play. The texts are also set to when tapping on fox or planets.
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/xcode15-m2.png)
 
 
 # 03 Homework
