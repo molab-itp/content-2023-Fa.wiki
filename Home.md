@@ -20,6 +20,7 @@
 
 - Adam Jonah -- [week4](https://github.com/adamjonah/molab-2023/tree/main/week4)
 - Evelyn -- [Week 04](https://github.com/Minlync/molab-2023/tree/main/week4)
+- Victoria -- [Week 04](https://github.com/vliuv/molab-2023/tree/main/week04)
 
 ## Week 03 Homework
 
