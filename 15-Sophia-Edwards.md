@@ -12,6 +12,12 @@ Got behind on my Swift UI tutorials.
 
 **Week 04:**
 The issue is I sit down to do my homework last minute. I didn't accomplish the app I wanted to make but I did gather some leads through swift documentation. The app I originally wanted to make was one where there was on page showing a song from Apple Music where the user could play the track and show the album artwork. The second page would contain the song's lyrics and a brief artist bio. I did not get to that. Instead I customized the PlayAudioView page from the Audio-State-Demo project. 
+* Built-in Music player https://developer.apple.com/documentation/mediaplayer/playing_audio_using_the_built-in_music_player
+* Media Player: https://developer.apple.com/documentation/mediaplayer
+* Apple Music API: https://developer.apple.com/documentation/applemusicapi
+* MusicKit: https://developer.apple.com/documentation/musickit
+* Using MusicKit and Apple Music API: https://developer.apple.com/videos/play/wwdc2022/10148/
+
 
 ## Assignment Errors
 [Assignment 01 Playground:](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
