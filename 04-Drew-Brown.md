@@ -6,6 +6,11 @@ This week I completed the LinkedIn Learning course. The last chapter covered enu
 ![Screenshot 2023-10-03 at 12 59 53 AM](https://github.com/molab-itp/content-2023-Fa/assets/76884812/e5666a56-a169-4f96-8b9f-d75d7a442a2a)
 
 
+I also completed Days 16-19 of 100 days of SwiftUI, which I found very helpful. I really like his tutorial style and I wish I have been following that program from the start. I made the WeSplit app and also made a length conversion app.
+
+## 4.2 App Involving Time
+I followed [this tutorial](https://www.youtube.com/watch?v=NAsQCNpodPI&ab_channel=Indently) to try and understand more about how time works in SwiftUI. I was able to follow along but got stuck when it came to editing the code to work for my laundry timer app. I wanted two default timers that I can easily switch between for timing my laundry. I couldn't get it to work using the code form the tutorial but got a basic version working with the sample code from class.
+
 # 03 Homework
 ## 3.1 Swift Fundamentals
 I am almost done with the LinkedIn Learning course on Swift fundamentals with one chapter left. I followed the [WWDC 2019 Introducing SwiftUI: Building Your First App](https://developer.apple.com/videos/play/wwdc2019/204/) for as long as I could and the [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) up until *Handling User Input*. I found the tutorials useful, but they got very confusing, very fast. Once MapKit was used and the json file was implemented, I got a little lost.
