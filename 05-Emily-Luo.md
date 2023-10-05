@@ -8,3 +8,5 @@ I love listening to music on the go, especially since it's nice to tune out the 
 ## 1.2 Homework
 [Week 1 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%201/100%20Days%20of%20SwiftUI) <br>
 I'm currently working through Days 1-14 of 100 Days of SwiftUI. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
+
+# Week 2
