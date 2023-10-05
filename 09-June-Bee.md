@@ -15,7 +15,7 @@ xcrun simctl runtime add "~/Downloads/visionOS_1_beta_4_Simulator_Runtime.dmg"
 **🔴 VisionPro Missing** <br>
 I realized that only Xcode 15 beta8 has VisionOS Simulator. The latest Xcode 15 does not support development on Macbook with Intel Chip.
 ![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/xcode15-m2.png)
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week04/source/xcode15-m2.png" width="100" height="100">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week04/source/xcode15-m2.png" width="50%">
 <br>
 
 ## 4.2 Music & Time
