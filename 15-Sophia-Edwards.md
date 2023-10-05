@@ -11,7 +11,7 @@ I have a little bit of experience with a couple other coding languages, so the f
 Got behind on my Swift UI tutorials. 
 
 **Week 04:**
-The issue is I sit down to do my homework last minute. I didn't accomplish the app I wanted to make but I did gather some leads through swift documentation. The app I originally wanted to make was one where there was on page showing a song from Apple Music where the user could play the track and show the album artwork. The second page would contain the song's lyrics and a brief artist bio. I did not get to that. Instead I customized the PlayAudioView page from the Audio-State-Demo project. 
+The issue is I sit down to do my homework last minute. I didn't accomplish the app I wanted to make but I did gather some leads through swift documentation. The app I originally wanted to make was one where there was on page showing a song from Apple Music where the user could play the track and show the album artwork. The second page would contain the song's lyrics and a brief artist bio. I did not get to that. Instead I attempted to make a customized version of the PlayAudioView page from the Audio-State-Demo project. 
 * Built-in Music player https://developer.apple.com/documentation/mediaplayer/playing_audio_using_the_built-in_music_player
 * Media Player: https://developer.apple.com/documentation/mediaplayer
 * Apple Music API: https://developer.apple.com/documentation/applemusicapi
@@ -31,3 +31,6 @@ I had the most trouble figuring out what I wanted to make within the scope of th
 
 [Assignment 03 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 I got the random color picking code working in my playground which was awesome and pretty rewarding. When I tried to incorporate a button on the mobile app build, that's where things got harrowing. I will return to it later, but I'm very close. I was using a boolean which I wanted to toggle true/false to trigger a control statement that would decide if the globe would be the standard accent color, or a random color from the color array I declared. It does not work with the button, but it does work independently when I run the code 😭🥲
+
+[Assignment 04 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
+It wouldn't build. I didn't finish debugging because I got too frustrated🥲
