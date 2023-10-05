@@ -22,6 +22,9 @@ I will do it again
 https://www.hackingwithswift.com/review/sixty/for-loops
 this test is very useful to memory the syntax 
 
+________09 24 struggling with syntax test in Swift100days
+
+ 
 Oct 4 
 
 Problem: So hard to trying to add sound in and still need to figure out how to add the link in the button and to navigate it into next page Resolved: I moved out the sound of the assets file and it works now 
