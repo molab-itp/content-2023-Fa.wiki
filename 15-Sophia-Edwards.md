@@ -11,7 +11,7 @@ I have a little bit of experience with a couple other coding languages, so the f
 Got behind on my Swift UI tutorials. 
 
 **Week 04:**
-
+The issue is I sit down to do my homework last minute. I didn't accomplish the app I wanted to make but I did gather some leads through swift documentation. The app I originally wanted to make was one where there was on page showing a song from Apple Music where the user could play the track and show the album artwork. The second page would contain the song's lyrics and a brief artist bio. I did not get to that. Instead I customized the PlayAudioView page from the Audio-State-Demo project. 
 
 ## Assignment Errors
 [Assignment 01 Playground:](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
