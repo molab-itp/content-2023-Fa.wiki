@@ -8,7 +8,7 @@ Days 1-7 of [Swift Fundamentals](https://www.hackingwithswift.com/100/swiftui).
 
 [Week 02](https://github.com/zoukaitlyn/molab-2023/tree/main/Week02/MyPlayground.playground/Pages)
 
-Days 8-9 of [Swift Fundamentals](https://www.hackingwithswift.com/100/swiftui). 
+Days 8-9 of [Swift Fundamentals](https://www.hackingwithswift.com/100/swiftui). Closures are confusing.
 
 [Week 03](https://github.com/zoukaitlyn/molab-2023/tree/main/Week03/Week03Ramdomize)
 
