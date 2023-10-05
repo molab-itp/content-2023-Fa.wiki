@@ -10,3 +10,7 @@ I love listening to music on the go, especially since it's nice to tune out the 
 I'm currently working through Days 1-14 of 100 Days of SwiftUI. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
 
 # Week 2
+
+# Week 3
+
+# Week 4
