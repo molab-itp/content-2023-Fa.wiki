@@ -28,6 +28,7 @@
 - Kathryn -- [Week 04](https://github.com/kathrynannelee/molab-2023/tree/main/Week-04)
 - June -- [Week 04](https://github.com/junebee66/molab-2023/tree/main/Week04/ios14ARTest)
 - Kennon -- [Week 04!](https://github.com/kgcummings/molab-2023/tree/main/WEEK%204)
+- Emily --[Week 04](https://github.com/emikee/molab-2023/tree/main/week%2004/Audio%20App)
 
 ## Week 03 Homework
 
