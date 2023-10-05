@@ -32,4 +32,5 @@ I wanted to create a simple UI for a navigation that would lead me to a page whe
 
 I also wanted to use icons in place of the text for the buttons on the music page but I'm not sure how I can adjust the size. 
 ![](https://github.com/emikee/molab-2023/blob/main/week%2004/Screenshot%202023-10-05%20at%202.23.36%20AM.png)
+Update: I figured it out, but now I want to figure out how to change the background color!
 
