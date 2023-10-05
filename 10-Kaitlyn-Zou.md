@@ -8,3 +8,5 @@ Homework Links
 
 [Week 03](https://github.com/zoukaitlyn/molab-2023/tree/main/Week03/Week03Ramdomize)
 --Confused about forced unwrapping optionals with '!'?
+
+[Week 04](https://github.com/zoukaitlyn/molab-2023/tree/main/Week04)
