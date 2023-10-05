@@ -19,7 +19,13 @@ I realized that only Xcode 15 beta8 has VisionOS Simulator. The latest Xcode 15 
 
 ## 4.2 Music & Time
 I made a little AR space where if you tap on the fox, music will start to play. The texts are also set to when tapping on fox or planets.
-
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/realityProFox.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/FoxHold.gif)
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/PlanetSmall.gif)
+<br>
+<br>
+I also made a little UI stuff in VisionOS.
+![](https://github.com/junebee66/molab-2023/blob/main/Week04/source/VisionProTest.gif)
 
 
 # 03 Homework
