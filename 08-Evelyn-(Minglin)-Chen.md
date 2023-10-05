@@ -31,6 +31,9 @@ Problem: So hard to trying to add sound in and still need to figure out how to a
 
 <img width="1078" alt="Screenshot 2023-10-05 at 10 03 47 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/621ee60f-53d7-496b-84ae-26b4fedc0729">
 
+![doc2 copy](https://github.com/molab-itp/content-2023-Fa/assets/93282772/46e22a3e-67eb-4b10-bc84-9b5ab95e68f5)
+![docu1](https://github.com/molab-itp/content-2023-Fa/assets/93282772/3c3cb678-6fcd-4071-a8ac-3e1db5544925)
+
 
 
 
