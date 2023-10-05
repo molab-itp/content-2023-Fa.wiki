@@ -12,4 +12,8 @@ Week 2 Notes: Continued learning Swift with progress in 100 days of SwiftUI, wor
 
 [Week 03 SwiftUI App](https://github.com/kathrynannelee/molab-2023/tree/main/Week-03/Week03)
 
-Week 3 Notes: Finishing up 14 days of SwiftUI fundamentals and learning/practicing using Xcode projects. Created a random image generator app based on the different seasons, playing with randomness and functions. Experimented with the Landmarks tutorial guide, got stuck adding in outside images. 
+Week 3 Notes: Finishing up 14 days of SwiftUI fundamentals and learning/practicing using Xcode projects. Created a random image generator app based on the different seasons, playing with randomness and functions. Experimented with the Landmarks tutorial guide, but got stuck adding in outside images. 
+
+[Week 04 SwiftUI Multi-View](https://github.com/kathrynannelee/molab-2023/tree/main/Week-04)
+
+Week 4 Notes: Continued learning with the SwiftUI Landmarks tutorial, struggled with getting MapView to work but otherwise making progress in the tutorial and learning more about creating SwiftUI Apps. Created a timer-based game for homework, based on an escape room. Planning to improve the app with adding more properties to a list in NavigationView.
