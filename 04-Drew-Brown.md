@@ -7,6 +7,9 @@ This week I completed the LinkedIn Learning course. The last chapter covered enu
 
 
 I also completed Days 16-19 of 100 days of SwiftUI, which I found very helpful. I really like his tutorial style and I wish I have been following that program from the start. I made the WeSplit app and also made a length conversion app.
+![simulator_screenshot_888A04E1-1ECB-4115-9B8D-8B0DB6AD29D8](https://github.com/molab-itp/content-2023-Fa/assets/76884812/298f34ef-1ead-
+4886-9b3e-832ff8bd80f6)
+![simulator_screenshot_6920C978-B461-4C9E-8F5D-4F08C50DAAE0](https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19)
 
 ## 4.2 App Involving Time
 I followed [this tutorial](https://www.youtube.com/watch?v=NAsQCNpodPI&ab_channel=Indently) to try and understand more about how time works in SwiftUI. I was able to follow along but got stuck when it came to editing the code to work for my laundry timer app. I wanted two default timers that I can easily switch between for timing my laundry. I couldn't get it to work using the code form the tutorial but got a basic version working with the sample code from class.
