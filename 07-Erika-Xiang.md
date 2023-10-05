@@ -1,7 +1,7 @@
-**# Week 01 - ASCII Text Art**
+# **Week 01 - ASCII Text Art**
 <img width="189" alt="Screenshot 2023-10-05 at 10 05 35 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/ada8b80b-0bd6-4f7c-a098-4ea7992308e5">
 
-**# Week 02 - Image Art**
+# **Week 02 - Image Art**
 <img width="343" alt="Screenshot 2023-10-05 at 10 07 31 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/d3bf4a2f-1a67-4120-be7d-12516b6cd90c">
 <img width="320" alt="Screenshot 2023-10-05 at 10 07 37 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/4859cd4f-a66a-419f-b8a0-12e65c4b7b08">
 
