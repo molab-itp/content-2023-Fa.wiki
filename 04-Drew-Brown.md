@@ -8,7 +8,7 @@ This week I completed the LinkedIn Learning course. The last chapter covered enu
 
 I also completed Days 16-19 of 100 days of SwiftUI, which I found very helpful. I really like his tutorial style and I wish I have been following that program from the start. I made the WeSplit app and also made a length conversion app.
 
-<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/6a689da1-febf-459f-8c5e-76eab5e8bb28' style = 'border-radius: 50px' width='200'>
+<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/6a689da1-febf-459f-8c5e-76eab5e8bb28' style = 'border-radius: 50px;' width='200'>
 <img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
 
 
