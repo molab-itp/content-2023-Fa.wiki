@@ -24,10 +24,10 @@ this test is very useful to memory the syntax
 
 Oct 4 
 
-So hard to trying to add sound in and still need to figure out how to add the link in the button and to navigate it into next page
-I moved out the sound of the assets file and it works now 
+Problem: So hard to trying to add sound in and still need to figure out how to add the link in the button and to navigate it into next page resolved: I moved out the sound of the assets file and it works now 
 
 <img width="1078" alt="Screenshot 2023-10-05 at 10 03 47 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/621ee60f-53d7-496b-84ae-26b4fedc0729">
+
 
 
 
