@@ -20,3 +20,14 @@ Things to do:  refine the code so that the pause button would only appear after 
 Next i want to figure out how to allow users to add in their own text into an array of sentences.
 I also want to figure out how to make a custom font in my app
 
+
+10/6/23
+notes as i work on homework... trying to create an app where new question appears once a day and users can write their own answers.. they can view an array of all their previous answers, they can also get a "streak" of every day in a row that they answer a question the streak updates... and they can click on a button for help writing an answer...
+
+<img width="339" alt="Screenshot 2023-10-06 at 7 53 04 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/21322474/c5c5e97a-c96c-4bc1-b716-266c492fcdcc">
+
+<img width="346" alt="Screenshot 2023-10-06 at 7 53 09 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/21322474/2e301879-0ad3-451a-8cf0-80ac0da08029">
+
+here are progress pictures... my next step is to set up the functionality for heart emoji to display streak and users answers... and the lip button to give them a robot answer..
+
+
