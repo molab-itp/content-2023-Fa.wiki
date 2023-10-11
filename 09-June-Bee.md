@@ -3,8 +3,8 @@
 I have to admit that this week has been one of the busiest so far in this semester, so I didn't do as much swift cosding as I wish to have. I've been having trouble to write buttons that execute certain interactions in the 3D space with ARKit documentation.
 
 ## 5.1 Changing models and animation with clicks
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week05/source/halfScreen.gif" width="50%">
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week05/source/girlShow.gif" width="50%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week05/source/halfScreen.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week05/source/girlShow.gif" width="30%">
 
 # 04 Homework
 ## 4.1 Reality Composer & VisionOS Problems
