@@ -8,11 +8,13 @@ I did my best to create a multi-page app in the older version of Xcode. I found 
 2. Projects list
 3. iPhone Setting Recreation **This is where I ran into an issue of passing a var between views**
 
-My Goal was to allow users to edit the Device Name and have that change displayed in the About page. I was able to pass the binding into Device Name but not back out into About page.
-
 <img width="250" alt="About Me" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f9ea8fec-551a-4931-978e-bf718939862e">
 <img width="250" alt="Projects" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/1569312d-6683-4200-b1a7-7c6e9dda908c">
 <img width="250" alt="Settings Recreation" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/d6a9d7b3-10c5-4e1b-9bd6-00704bc563a8">
+
+My Goal was to allow users to edit the Device Name and have that change displayed in the About page. I was able to pass the binding into Device Name but not back out into About page.
+
+
 <img width="250" alt="General" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/2cb8d0b8-8a1c-47df-8c68-b9e63b776aa0">
 <img width="250" alt="About" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/977f041c-026b-4ae9-9bf5-839080d8c3d9">
 <img width="250" alt="Edit Device Name" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/06eff461-6c1f-4eba-bda9-626623f267f4">
