@@ -13,6 +13,7 @@
 - Victoria -- [Week 05](https://github.com/vliuv/molab-2023/tree/main/week05)
 - Kaitlyn -- [Week 05](https://github.com/zoukaitlyn/molab-2023/tree/main/Week05/Week05Timer5)
 - Kennon -- [Week 05](https://github.com/kgcummings/molab-2023/tree/main/Week%205.playground)
+- Drew -- [Week 05](https://github.com/andrewicus2/molab-2023/tree/main/week05)
 
 ## Week 04 Homework
 
