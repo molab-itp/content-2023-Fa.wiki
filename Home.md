@@ -77,6 +77,9 @@
 - Evelyn -- [Week 03](https://github.com/Minlync/molab-2023/tree/main/week3)
 - Drew -- [Squiggles](https://github.com/andrewicus2/molab-2023/tree/43cb49693d6109e28f875eb9e884bdf35f98bacc/week03)
 - Sophia -- [Random Color Picker](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
+- Merabella -- [Week 03](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%203)
+
+
 
 ## Week 02 Homework
 
