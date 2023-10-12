@@ -14,3 +14,6 @@ I made a randomly generated garden, complete with randomized plants but also ran
 
 # Week 4
 My biggest issue right now is time management... This week's assignment was fairly intuitive to me-- my only real issue was fixing design choices. Originally I had a navigation title going on, but apparently there's no easy way to change the style of it, so I quickly replaced it with normal text. 
+
+# Week 5
+I spent my homework-renewing time by working on my 100 days of Swift days a little more! I got super stuck on checkpoint 4-- but eventually I think I figured it out...? Planning to get checkpoint 5 finished by classtime, but no promises!! I finally really understand the value of closures (they're pockets for pockets-- stand-ins for functions, something that already could be classified as a stand-in if you think about it!!), which made me realize why people use them so often-- the fact that they're so easily modified too makes them a lot less daunting and a lot more friendly-sounding... While I kinda wish I'd worked on a general project for this week of re-practicing, I feel like going back to the basics and truly hammering in knowledge was the key, as I now feel a lot more confident in coding actions I only half-understood before!
