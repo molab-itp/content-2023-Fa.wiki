@@ -26,6 +26,7 @@
 - Drew -- [Week 05](https://github.com/andrewicus2/molab-2023/tree/main/week05)
 - Erika (I am sick not gonna be in the class today ;;) -- [Week 05](https://github.com/erikaen/molab-2023/tree/main/Week%2005%20Storage%20and%20App)
 - Emily -- [Week 05](https://github.com/emikee/molab-2023/tree/main/week%2005)
+- Evelyn -- [Week 05](https://github.com/Minlync/molab-2023/tree/main/Week5%20Audio%20Player%20SwiftUi)
 
 
 ## Week 04 Homework
