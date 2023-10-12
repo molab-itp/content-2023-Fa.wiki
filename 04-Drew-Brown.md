@@ -8,9 +8,14 @@ I did my best to create a multi-page app in the older version of Xcode. I found 
 2. Projects list
 3. iPhone Setting Recreation **This is where I ran into an issue of passing a var between views**
 
-<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
-<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
-<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 27 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/06eff461-6c1f-4eba-bda9-626623f267f4">
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 19 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/977f041c-026b-4ae9-9bf5-839080d8c3d9">
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 17 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/2cb8d0b8-8a1c-47df-8c68-b9e63b776aa0">
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/d6a9d7b3-10c5-4e1b-9bd6-00704bc563a8">
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 12 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/1569312d-6683-4200-b1a7-7c6e9dda908c">
+<img width="250" alt="Screen Shot 2023-10-11 at 7 37 09 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f9ea8fec-551a-4931-978e-bf718939862e">
+
+
 
 # 04 Homework
 ## 4.1 Swift Fundamentals
