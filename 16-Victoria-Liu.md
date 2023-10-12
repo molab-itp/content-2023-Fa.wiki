@@ -10,10 +10,14 @@ I worked on completing days 1-7 of 100 Days of SwiftUI. For the assignment, I de
 
 I worked on completing days 8-14 of 100 Days of SwiftUI. I created an image of the sunset emoji made out of small emojis and shapes. But as I kept adding to it, the code may have started to crash due to too many emojis being displayed from my for loops and ray function.
 
-[Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)
+[Week 03](https://github.com/vliuv/molab-2023/tree/main/week03)<br>
 
 I revisited the 100 Days of SwiftUI by doing some of the tests to practice concepts that I am still unsure about like closures and optionals. Then I created an app that randomizes a new aquarium each time the app is run, but I wasn't able to figure out how to create a button to refresh the page to generate a new aquarium.
 
-[Week 04](https://github.com/vliuv/molab-2023/tree/main/week04)
+[Week 04](https://github.com/vliuv/molab-2023/tree/main/week04)<br>
 
 I had some technical difficulties with Xcode this week because it kept crashing and wouldn't play my audio files, especially in the preview mode so sometimes I had to use the simulator. I created an app where you can pick a location from the list and listen to an atmospheric audio of the place. I also have some questions on how to style pages with nav views and lists as well as the automatically generated back buttons.
+
+[Week 05](https://github.com/vliuv/molab-2023/tree/main/week05)<br>
+
+This week I decided to take the nav app we started in class and then change it to incorporate two of the demos listed. The first one I added was the Heart Shapes one, but I modified it and added some more shapes to create a blooming flower instead of a beating heart. Then I decided to deconstruct some of the Image Edit Demo and figure out how the code works by isolating it to only use the SF symbols, and then display multiple of the symbols in a grid instead of the overlapping images like the demo. I didn't run into many big issues with things not working, etc., but understanding all the moving parts of the Image Edit Demo was a challenge.
