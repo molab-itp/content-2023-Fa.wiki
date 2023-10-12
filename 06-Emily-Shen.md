@@ -34,3 +34,13 @@ I also wanted to use icons in place of the text for the buttons on the music pag
 ![](https://github.com/emikee/molab-2023/blob/main/week%2004/Screenshot%202023-10-05%20at%202.23.36%20AM.png)
 Update: I figured it out, but now I want to figure out how to change the background color!
 
+# Week 05
+## 5.1 Homework
+### a. Continuing to work on the navigation / music
+I styled the UI for the music app from last time. I haven't gotten around to adding anything to the study break page but I was able to figure out how to change the button colors and add icons for the buttons. ![](https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-05%20at%2010.51.06%20AM.png) https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-05%20at%2011.05.46%20AM.png
+
+I also added a spinning animation to the disc when it plays :)
+https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-05%20at%2011.08.23%20AM.png
+
+I want to figure out how to change the font to a custom one but it doesn't seem to be working
+https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-11%20at%2011.12.30%20PM.png
