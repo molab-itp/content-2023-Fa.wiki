@@ -17,3 +17,5 @@ Week 3 Notes: Finishing up 14 days of SwiftUI fundamentals and learning/practici
 [Week 04 SwiftUI Multi-View](https://github.com/kathrynannelee/molab-2023/tree/main/Week-04)
 
 Week 4 Notes: Continued learning with the SwiftUI Landmarks tutorial, struggled with getting MapView to work but otherwise making progress in the tutorial and learning more about creating SwiftUI Apps. Created a timer-based game for homework, based on an escape room. Planning to improve the app with adding more properties to a list in NavigationView.
+
+[Week 05](https://github.com/kathrynannelee/molab-2023/tree/main/Week-05) 
