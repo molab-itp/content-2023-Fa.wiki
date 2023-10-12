@@ -1,3 +1,17 @@
+# 05 Homework
+## 5.1 100 Days of SwiftUI
+This week I made it up to Day 21 in 100 Days. I was planning to do more, but my MacBook broke down. The Genius Bar was unable to fix it and so it has been shipped off for repair! In the meantime, I tried using a Bobst Loaner (wouldn't let me install Xcode) and then a laptop from the ER (had an old version of Xcode - 11.7).
+
+## 5.2 Homework
+I did my best to create a multi-page app in the older version of Xcode. I found a lot of the syntax to be different and the error handling was much less helpful. Despite this, I was still able to put together a working, multi-page app. The app has three pages:
+1. About Me
+2. Projects list
+3. iPhone Setting Recreation **This is where I ran into an issue of passing a var between views**
+
+<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
+<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
+<img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
+
 # 04 Homework
 ## 4.1 Swift Fundamentals
 This week I completed the LinkedIn Learning course. The last chapter covered enums, protocols, extensions, and error handling.
