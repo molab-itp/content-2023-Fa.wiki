@@ -30,3 +30,10 @@
 I wanted to give my project a unique twist compared to John's demo. In my project, I incorporated tabItems to consolidate everything onto a single page while maintaining a multi-screen feel (or so I believe). While I understand how multiple pages function, I thought for my little kitten ASMR app, it would be more user-friendly to combine everything onto a single page. When users switch tabs, both the displayed image and audio change accordingly. Initially, I faced some confusion regarding the audio playback. Since users switch tabs, I needed to ensure that the audio and timer on each tab would stop and reset. At first, I struggled with this issue, but I eventually discovered that utilizing onAppear() and onChange() solved the problem. From that point on, my project progressed smoothly, and I gained valuable insights along the way!
 
 Here is the helpful resource I found: [onChange() Modifier](https://www.hackingwithswift.com/quick-start/swiftui/how-to-run-some-code-when-state-changes-using-onchange)
+
+# **Week 05 - Storage and App**
+For this week's assignment, I add a "Favorites" tabItem to the page so that users could save the kitten as fav and go back to it anytime on the "Favorites". I also added a counter so that it counts the number of fav kitten ASMR the user has. 
+![1851697112216_ pic](https://github.com/molab-itp/content-2023-Fa/assets/53731774/4b2df611-3f17-47de-92ac-34834c514ec2)
+![1861697112229_ pic](https://github.com/molab-itp/content-2023-Fa/assets/53731774/f998daa1-110b-4a2f-b447-0d8e45f67001)
+![1871697112250_ pic](https://github.com/molab-itp/content-2023-Fa/assets/53731774/4ff8e00a-2d9c-42a6-b196-ed50b1a430ce)
+
