@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 06 Homework
+
+- incorporate one of the class demos into your navigation app, or ...
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/06_data.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week06)
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app, or ...
