@@ -9,6 +9,7 @@
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week06)
 - Clarissa -- [Week 06](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%206)
+- Victoria -- [Week 06](https://github.com/vliuv/molab-2023-victoria/tree/main/week06)
 
 ## Week 05 Homework
 
