@@ -3,7 +3,13 @@
 
 ## Simple LiDAR implementation with ARKit
 I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made Collision
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/halfScreen.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/collision.gif" width="100%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/depth-map.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/differences.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/export.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/pointcloud.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/scan-with-texture.gif" width="30%">
+
 
 # 05 Homework
 ## 5.1 Unsure about functions format to write in ARKit
