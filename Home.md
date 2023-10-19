@@ -21,11 +21,12 @@
 - Victoria -- [Week 06](https://github.com/vliuv/molab-2023-victoria/tree/main/week06)
 - Kathryn -- [Week 06](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-06)
 - Kaitlyn -- [Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
+- June -- [Week 05](https://github.com/junebee66/molab-2023/tree/main/Week06)
 - Drew -- [Week 06](https://github.com/andrewicus2/molab-2023-drew/tree/main/week06)
 - Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
 - Kennon [Week 06](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%206)
-- Adam [Week 06](https://github.com/adamjonah/molab-2023/tree/main/week6/tutto)
 - Evelyn [Week 06](https://github.com/Minlync/molab-2023-evelyn/tree/main/week6/project2-flag)
+
 
 ## Week 05 Homework
 
