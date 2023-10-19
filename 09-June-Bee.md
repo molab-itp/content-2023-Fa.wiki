@@ -2,7 +2,7 @@
 ## 5.1 fdf
 
 ## Simple LiDAR implementation with ARKit
-I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made Collision
+I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made a collision test, depth map viewer, obj exporter, scan with texture, and a point cloud code sketch.
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/collision.gif" width="100%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/depth-map.gif" width="23%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/differences.gif" width="23%">
