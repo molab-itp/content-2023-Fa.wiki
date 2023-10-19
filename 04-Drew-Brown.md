@@ -1,3 +1,13 @@
+# 06 Homework
+## 6.1 100 Days of SwiftUI
+This week I made it up to Day 29 in 100 Days. I built an app called "Better Rest" that uses Apple's Create ML to predict what time a user should go to bed based on desired wake up time, amount of sleep, and cups of coffee. The ML model was trained using a provided data set of 10,000 combinations. I was surprised at how easy it was to get this set up. I think it could be interesting to use it on a final project.
+
+## 6.2 Homework
+For the homework this week, I went back to my Guess the Flag app. I added App Storage to store a high score, previous attempt score, and whether or not the user has played the game before. In the future, I want to use animations to animate the color of the score (based on whether you get the question right or wrong) and add json to store historical score information.
+<img width="250" alt="Screenshot 2023-10-19 at 9 04 13 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/d4c30deb-3d98-4264-854a-bf5793522acd">
+<img width="250" alt="Screenshot 2023-10-19 at 9 04 21 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/dc85ad31-48dc-485d-8005-22510563a78c">
+
+
 # 05 Homework
 ## 5.1 100 Days of SwiftUI
 This week I made it up to Day 21 in 100 Days. I was planning to do more, but my MacBook broke down. The Genius Bar was unable to fix it and so it has been shipped off for repair! In the meantime, I tried using a Bobst Loaner (wouldn't let me install Xcode) and then a laptop from the ER (had an old version of Xcode - 11.7).
