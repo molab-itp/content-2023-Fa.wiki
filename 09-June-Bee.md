@@ -1,5 +1,4 @@
 # 06 Homework
-## 5.1 fdf
 
 ## Simple LiDAR implementation with ARKit
 I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made a collision test, depth map viewer, obj exporter, scan with texture, and a point cloud code sketch.
