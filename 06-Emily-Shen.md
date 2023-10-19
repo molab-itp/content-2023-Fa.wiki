@@ -44,3 +44,9 @@ I also added a spinning animation to the disc when it plays :)
 
 I want to figure out how to change the font to a custom one but it doesn't seem to be working
 ![](https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-11%20at%2011.12.30%20PM.png)
+
+# Week 06
+## 5.1 Homework
+### a. Continuing to work on the app
+Troubleshooting: For some reason the preview no longer works when I duplicate my week 5 file and open the copy as week 6? Could use some help. Currently working off of my week 5 file. 
+Copied code from ImageEditDemo and replaced it with my own variables and content. Moving forward, I would like to let users be able to add their own songs & make a playlist for studying. 
