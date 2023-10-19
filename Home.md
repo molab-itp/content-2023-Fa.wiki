@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 07 Homework
+
+- create an app to access or manipulate photos ...
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/07_photo.md#homework-week07)
+
+**Week 07 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week07)
+
 ## Week 06 Homework
 
 - incorporate one of the class demos into your navigation app, or ...
@@ -14,7 +23,6 @@
 - Kaitlyn -- [Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
 - Drew -- [Week 06](https://github.com/andrewicus2/molab-2023-drew/tree/main/week06)
 - Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
-
 
 ## Week 05 Homework
 
@@ -36,8 +44,6 @@
 - Evelyn -- [Week 05](https://github.com/Minlync/molab-2023-evelyn/tree/main/week5)
 - Clarissa -- [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
 - Merabella -- [Week 04/5](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%205)
-
-
 
 ## Week 04 Homework
 
@@ -85,8 +91,6 @@
 - Drew -- [Squiggles](https://github.com/andrewicus2/molab-2023/tree/43cb49693d6109e28f875eb9e884bdf35f98bacc/week03)
 - Sophia -- [Random Color Picker](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 - Merabella -- [Week 03](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%203)
-
-
 
 ## Week 02 Homework
 
