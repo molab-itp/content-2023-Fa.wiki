@@ -8,6 +8,7 @@
 **Week 06 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week06)
+- Clarissa -- [Week 06](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%206)
 
 ## Week 05 Homework
 
