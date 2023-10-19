@@ -32,3 +32,10 @@ I was able to create my nav pages and my audio pages. I didn't have enough time 
 My homework 5 is an updated version of homework 4. I found the examples this week very helpful in storing data. I still get a little confused with formatting using Hstack and Zstack. I think practicing more will be helpful!
 
 [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
+
+
+### Homework 5
+I was trying to figure out how to save data making a flower picking app. I wanted to make a drop down, so you could pick what flower you wanted, but I only got as far as randomizing what flower you receive. I hope to work more on it and figure out saving JSON data.
+
+
+[Week 06](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%206)
