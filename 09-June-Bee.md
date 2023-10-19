@@ -1,8 +1,8 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
 # 06 Homework
-## LiDar Sample Code from Apple
-[Sample Code](https://developer.apple.com/documentation/avfoundation/additional_data_capture/capturing_depth_using_the_lidar_camera)
+## 6.1 LiDar Sample Code from Apple
+[🍀 Sample Code](https://developer.apple.com/documentation/avfoundation/additional_data_capture/capturing_depth_using_the_lidar_camera)
 
 ## Simple LiDAR implementation with ARKit
 I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made a collision test, depth map viewer, obj exporter, scan with texture, and a point cloud code sketch.
