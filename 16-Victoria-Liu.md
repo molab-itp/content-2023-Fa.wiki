@@ -21,3 +21,7 @@ I had some technical difficulties with Xcode this week because it kept crashing 
 [Week 05](https://github.com/vliuv/molab-2023/tree/main/week05)<br>
 
 This week I decided to take the nav app we started in class and then change it to incorporate two of the demos listed. The first one I added was the Heart Shapes one, but I modified it and added some more shapes to create a blooming flower instead of a beating heart. Then I decided to deconstruct some of the Image Edit Demo and figure out how the code works by isolating it to only use the SF symbols, and then display multiple of the symbols in a grid instead of the overlapping images like the demo. I didn't run into many big issues with things not working, etc., but understanding all the moving parts of the Image Edit Demo was a challenge.
+
+[Week 06](https://github.com/vliuv/molab-2023-victoria/tree/main/week06)
+
+This week I ran into issues with trying to understand the JSON code to apply it to last week's homework. I ended up figuring out the Apple documentation and combined it with the chips demo to create a simple grocery list app first just to understand how to use the JSON code with some user inputs. I had trouble figuring out how to delete stuff so I went to office hours. Once I had the grocery list app completely working, I used what I learned and applied it to last week's demo which was a bit more complicated. But since I had learned some stuff by making a simpler JSON version first, it was much easier modify my week 5 app the second time around.
