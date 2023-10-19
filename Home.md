@@ -31,7 +31,7 @@
 - Kaitlyn -- [Week 05](https://github.com/zoukaitlyn/molab-2023/tree/main/Week05/Week05Timer5)
 - Kennon -- [Week 05](https://github.com/kgcummings/molab-2023/tree/main/Week%205.playground)
 - Drew -- [Week 05](https://github.com/andrewicus2/molab-2023/tree/main/week05)
-- Erika (I am sick not gonna be in the class today ;;) -- [Week 05](https://github.com/erikaen/molab-2023/tree/main/Week%2005%20Storage%20and%20App)
+- Erika -- [Week 05](https://github.com/erikaen/molab-2023/tree/main/Week%2005%20Storage%20and%20App)
 - Emily -- [Week 05](https://github.com/emikee/molab-2023/tree/main/week%2005)
 - Evelyn -- [Week 05](https://github.com/Minlync/molab-2023-evelyn/tree/main/week5)
 - Clarissa -- [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
