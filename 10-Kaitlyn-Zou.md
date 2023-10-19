@@ -22,3 +22,7 @@ This week I created a countdown timer. There are 2 options/tabs-- 5 seconds and 
 [Week 05](https://github.com/zoukaitlyn/molab-2023/tree/main/Week05/Week05Timer5)
 
 This week I incorporated a few of the class demos to my assignment from week 04. I switched to using audio downloads instead of URLs and had some trouble adding folders to Xcode. I ended up cloning and starting from the audio demo which seemed to fix the preview issue. I also added a custom font, storage, and experimented with a TextField element.
+
+[Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
+
+This week I mostly worked through the Hacking with Swift tutorial series(https://www.hackingwithswift.com/quick-start/swiftui/swiftui-tutorial-building-a-complete-project). This series was super helpful in explaining @State, private, @EnvironmentalObject, @ObservableObject, and general SwiftUI elements and styling. I also tried creating a project with my own json file, however I had some issues getting Xcode to read the file. 
