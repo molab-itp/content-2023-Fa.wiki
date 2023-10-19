@@ -1,3 +1,10 @@
+# 06 Homework
+## 5.1 fdf
+
+## Simple LiDAR implementation with ARKit
+I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made Collision
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/halfScreen.gif" width="30%">
+
 # 05 Homework
 ## 5.1 Unsure about functions format to write in ARKit
 I have to admit that this week has been one of the busiest so far in this semester, so I didn't do as much swift cosding as I wish to have. I've been having trouble to write buttons that execute certain interactions in the 3D space with ARKit documentation.
