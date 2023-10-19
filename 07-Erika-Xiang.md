@@ -37,3 +37,11 @@ For this week's assignment, I add a "Favorites" tabItem to the page so that user
 ![1861697112229_ pic](https://github.com/molab-itp/content-2023-Fa/assets/53731774/f998daa1-110b-4a2f-b447-0d8e45f67001)
 ![1871697112250_ pic](https://github.com/molab-itp/content-2023-Fa/assets/53731774/4ff8e00a-2d9c-42a6-b196-ed50b1a430ce)
 
+# **Week 06 - Data and App**
+This week I worked on my previous app a little bit more. I added UiImage so that users could upload images from library. And I also added edit button to the playlist of kitten's ASMR so users could manage their sounds a bit easier. 
+Useful Resource I found for uploading the images from library: [ImagePicker Controller](//ImagePicker Controller: https://www.hackingwithswift.com/read/10/4/importing-photos-with-uiimagepickercontroller)
+<img width="215" alt="Screenshot 2023-10-19 at 6 55 46 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/c721ca44-0b87-4f86-af13-fe6e334e7c8f">
+<img width="209" alt="Screenshot 2023-10-19 at 6 56 09 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/3a9adf1e-f5ce-4795-919e-78c6c9a4cc9b">
+<img width="205" alt="Screenshot 2023-10-19 at 6 56 27 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/db874e58-dbe8-495d-b681-f171c89c4278">
+<img width="206" alt="Screenshot 2023-10-19 at 6 56 39 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/5c736417-f889-4ab6-9268-6d58b2ca30da">
+
