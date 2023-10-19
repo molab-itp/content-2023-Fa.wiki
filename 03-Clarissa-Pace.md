@@ -34,7 +34,7 @@ My homework 5 is an updated version of homework 4. I found the examples this wee
 [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
 
 
-### Homework 5
+### Homework 6
 I was trying to figure out how to save data making a flower picking app. I wanted to make a drop down, so you could pick what flower you wanted, but I only got as far as randomizing what flower you receive. I hope to work more on it and figure out saving JSON data.
 
 
