@@ -1,4 +1,5 @@
-**🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑
+**🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
+
 # 06 Homework
 
 ## Simple LiDAR implementation with ARKit
