@@ -11,6 +11,8 @@
 - Clarissa -- [Week 06](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%206)
 - Victoria -- [Week 06](https://github.com/vliuv/molab-2023-victoria/tree/main/week06)
 - Kathryn -- [Week 06](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-06)
+- Kaitlyn -- [Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
+
 
 ## Week 05 Homework
 
