@@ -13,6 +13,7 @@
 - Kathryn -- [Week 06](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-06)
 - Kaitlyn -- [Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
 - Drew -- [Week 06](https://github.com/andrewicus2/molab-2023-drew/tree/main/week06)
+- Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
 
 
 ## Week 05 Homework
