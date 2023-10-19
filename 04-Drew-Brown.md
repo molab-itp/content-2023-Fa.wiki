@@ -4,6 +4,8 @@ This week I made it up to Day 29 in 100 Days. I built an app called "Better Rest
 
 ## 6.2 Homework
 For the homework this week, I went back to my Guess the Flag app. I added App Storage to store a high score, previous attempt score, and whether or not the user has played the game before. In the future, I want to use animations to animate the color of the score (based on whether you get the question right or wrong) and add json to store historical score information.
+
+
 <img width="250" alt="Screenshot 2023-10-19 at 9 04 13 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/d4c30deb-3d98-4264-854a-bf5793522acd">
 <img width="250" alt="Screenshot 2023-10-19 at 9 04 21 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/dc85ad31-48dc-485d-8005-22510563a78c">
 
