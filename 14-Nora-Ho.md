@@ -3,4 +3,5 @@ This week, I tried to mimic Apple Music to design the audio project, and this is
  However, I found some problems like navigation and so forth.
 
 
-## hi
+## week7
+learning Face Picker
