@@ -5,7 +5,7 @@
 I recently found this ai database called [Pollinations.ai](https://pollinations.ai/), and this week I tried writing it into my app.
 
 ## Changing box texture with AI generated image
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/ai_art.gif" width="100%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week07/source/ai_art.gif" width="100%">
 
 
 
