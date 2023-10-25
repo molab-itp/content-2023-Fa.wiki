@@ -1,5 +1,12 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
+#07 Homework
+## 7.1 External API Call
+I recently found this ai database called [Pollinations.ai](https://pollinations.ai/), and this week I tried writing it into my app.
+
+## Changing box texture with AI generated image
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week06/source/collision.gif" width="100%">
+
 # 06 Homework
 ## 6.1 LiDar Sample Code from Apple
 [🍀 Sample Code](https://developer.apple.com/documentation/avfoundation/additional_data_capture/capturing_depth_using_the_lidar_camera)
