@@ -3,6 +3,7 @@
 #07 Homework
 ## 7.1 External API Call
 I recently found this ai database called [Pollinations.ai](https://pollinations.ai/), and this week I tried writing it into my app.
+However, I've been having problems with passing UIimage as regular image to the AR space.
 
 ## Changing box texture with AI generated image
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week07/source/ai_art.gif" width="100%">
