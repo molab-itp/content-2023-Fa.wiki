@@ -43,6 +43,11 @@ Also, this week met a problem because I manually updated code in Github so it ca
 
 WEEK6
 
-This week, I learned a Uiview control function in Swift UI and made a  guess flag game.
+This week, I learned ViewController and made a  guess flag game also learned how to customize my fonts into the Xcode.
+I coded out the functional frame first and used Figma to adjust the UI.
+<img width="1403" alt="Screenshot 2023-10-26 at 11 10 36 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/cac4a46c-9058-4332-aa0b-d8e80e59f35f">
 
+
+
+<img width="1408" alt="Screenshot 2023-10-26 at 11 10 59 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/8ccb6387-d8fb-4f36-b9b3-5fb52985b12c">
 
