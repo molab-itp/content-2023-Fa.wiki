@@ -3,7 +3,7 @@
 ## Week 08 Homework
 
 - create a video manipulation app ...
-- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/08_photo.md#homework-week08)
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/08_video.md#homework-week08)
 
 **Week 08 Homework Links**
 
