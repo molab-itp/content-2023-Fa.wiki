@@ -48,8 +48,7 @@ Built using code from [this tutorial](https://www.hackingwithswift.com/quick-sta
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/caaedc6d-d95a-44ab-b372-ebc04acdf279">
 
 ### Next Steps
-* Use user's ca
-mera to live capture photos
+* Use user's camera to live capture photos
 * Add a processing animation [Like this](https://github.com/molab-itp/content-2023-Fa/assets/76884812/df986bca-4787-465c-bf95-9866f1df0d89)
 * Refine Vision model
 
