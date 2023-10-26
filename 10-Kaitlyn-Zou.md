@@ -29,5 +29,5 @@ This week I mostly worked through the [Hacking with Swift tutorial series](https
 
 [Week 07](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week07/Week07Data)
 
-This week I continued my project from last week with json. I was able to pull data from my json file and display it in a navigation stack. I had a bit of issues using fill() with custom colors. I also experimented with image slideshows using this [demo code](https://github.com/Mahdimm/Image-Slider-SwiftUI)
+This week I continued my project from last week with reading json. I was able to pull data from a colors json file and display it in a navigation stack. I had a bit of issues using fill() with custom colors. I also experimented with image slideshows using this [demo code](https://github.com/Mahdimm/Image-Slider-SwiftUI)
 
