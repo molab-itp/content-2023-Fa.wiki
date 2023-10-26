@@ -20,3 +20,8 @@ I spent my homework-renewing time by working on my 100 days of Swift days a litt
 
 # Week 6
 I decided to try and add a feature to my week 4 soundboard where I can add custom buttons! I still haven't gotten to what I wanted to do, and I already got all mixed up... I ended up successfully putting the SystemImages into the links to different pages, making my soundboard a lot smoother to run. Originally, I was having some confusion on how to use the 'image customizer' prompt to integrate its features into my program, but then I ended up getting all of my files messed up! By committing the new button changes to Github, somehow I'd also deleted all of week 5? Which took a lot of research to figure out how to restore week 5 without losing the information for my now-updated week 4. I ended up getting it figured out (separating week 4 and week 6's work also makes it easier to show progress!), but now I feel a little behind...
+
+# Week 7
+I think my little task went well!! I ended up changing the slideshow into an adjustable dance party-- I had a lot of fun animating the frames for the dancing cat haha. I swapped out the slides buttons with speed-up and slow-down buttons, and tried to decorate the background a little more. The speed # does change by tapping the buttons, but I guess the actual speed doesn't change in real time? I would assume the .onRecieve function would make the variable a little more fluid, but I guess not...? 
+
+I do have an idea for my final project! I think I wanna make a personality test. I was initially inspired by the recent popularity of the Taiwan Design Expo's elemental personality test, but also by the fact that we've started to learn 'branching paths' by adding in links to other pages. 
