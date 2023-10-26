@@ -24,6 +24,7 @@
 - Kennon -- [Week 07](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%207)
 - Erika -- [Week 07](https://github.com/erikaen/molab-2023/tree/main/Week%2007%20Files)
 - Drew -- [SeeFood](https://github.com/andrewicus2/molab-2023-drew/tree/main/week07)
+- Nora -- [week 7](https://github.com/Norahoo/molab-2023/tree/main/week%207/Photopicker)
 
 ## Week 06 Homework
 
