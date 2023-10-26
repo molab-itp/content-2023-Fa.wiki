@@ -26,3 +26,7 @@ This week I incorporated a few of the class demos to my assignment from week 04.
 [Week 06](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week06)
 
 This week I mostly worked through the [Hacking with Swift tutorial series](https://www.hackingwithswift.com/quick-start/swiftui/swiftui-tutorial-building-a-complete-project). This series was super helpful in explaining @State, private, @EnvironmentalObject, @ObservableObject, and general SwiftUI elements and styling. I also tried creating a project with my own json file, however I had some issues getting Xcode to read the file. 
+
+[Week 07](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week07/Week07Data)
+This week I continued my project from last week with json. I was able to pull data from my json file and display it in a navigation stack. I had a bit of issues using fill() with custom colors. I also experimented with image slideshows using this [demo code](https://github.com/Mahdimm/Image-Slider-SwiftUI)
+
