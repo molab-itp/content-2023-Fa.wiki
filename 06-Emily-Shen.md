@@ -46,7 +46,13 @@ I want to figure out how to change the font to a custom one but it doesn't seem 
 ![](https://github.com/emikee/molab-2023/blob/main/week%2005/Documentation/Screenshot%202023-10-11%20at%2011.12.30%20PM.png)
 
 # Week 06
-## 5.1 Homework
+## 6.1 Homework
 ### a. Continuing to work on the app
 Troubleshooting: For some reason the preview no longer works when I duplicate my week 5 file and open the copy as week 6? Could use some help. Currently working off of my week 5 file. 
 Copied code from ImageEditDemo and replaced it with my own variables and content. Moving forward, I would like to let users be able to add their own songs & make a playlist for studying. 
+
+# Week 07
+## 6.1 Homework
+### a. Continuing to work on app
+I was able to get multiple audio clips to start playing simultaneously! Now that the basic functionality is down, I want to give users control over the individual volumes of each of the audio files as well and add a better looking user interface. 
+![](https://github.com/emikee/molab-2023-emily/blob/main/week%2007/Screenshot%202023-10-26%20at%209.15.29%20AM.png)
