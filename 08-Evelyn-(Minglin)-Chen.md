@@ -1,39 +1,48 @@
-My favorite mobile app is Instagram because it is a visual content-based social media but now is kind of addicting of thread because it is new.
+### Final Project Idea
 
-Currently, I am trying to explore some new Apps and study their interface design. (Maybe some WEB3 or DAO things)
-
-
-The project that I did last semester was kind of rough because it was a code-out prototype on which I collaborated with my classmates in DAUS( SPS NYU) 
-
-I called it Bridge
-www.behance.net/gallery/170868777/Bridge-App__ (Case Study)
-
-Prototype 
-Completed in HTML/ CSS/ JS
-https://minlync.github.io/Bridge/landing.html
-This prototype is responsive and designed based on mobile app 
-But probably gonna improve the update it into 3.0 ( if i have time)
+My final project idea will be to make an online food order application for the brand "CHILI CHILL" in which I designed their logo and the entire brand visual identity. and i will use my prototype and wireframe to develop this App.
+https://www.figma.com/file/fSC5ngukxD8O4epXwisYf0/Chillll?type=design&node-id=28-64&mode=design&t=uDmtRlGycuHEKnVo-0
 
 
-________________ Sep 16 updated 
+Functions:
 
-The different syntax of for loop is very hard. I had practice for 1 hour but got very low sore 
-I will do it again 
+
+
+
+week1 to week2 
+
+I spent my time following Swift for 100 days to practice my syntax and some fundamental knowledge for my Swift coding skills. 
 https://www.hackingwithswift.com/review/sixty/for-loops
-this test is very useful to memory the syntax 
-
-________09 24 struggling with syntax test in Swift100days
+this test is very useful to memory syntax 
+<img width="606" alt="Screenshot 2023-10-26 at 10 03 51 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/4d985e1a-bd32-4269-9be0-3d60be9102f8">
 
 ![doc2 copy](https://github.com/molab-itp/content-2023-Fa/assets/93282772/46e22a3e-67eb-4b10-bc84-9b5ab95e68f5)
 ![docu1](https://github.com/molab-itp/content-2023-Fa/assets/93282772/3c3cb678-6fcd-4071-a8ac-3e1db5544925)
+Week3
+<img width="293" alt="Screenshot 2023-10-26 at 10 04 48 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/a32efe59-16bd-47b0-87d5-48355818ffe5">
+Still continued to study Swift's fundamental knowledge and learn the Closure 
 
- 
-Oct 4 
-
-Problem: So hard to trying to add sound in and still need to figure out how to add the link in the button and to navigate it into next page Resolved: I moved out the sound of the assets file and it works now 
-
-<img width="1078" alt="Screenshot 2023-10-05 at 10 03 47 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/621ee60f-53d7-496b-84ae-26b4fedc0729">
+Wee4
+Followed the Swift Ui 100days learned the picker for loop function and blended it into my 
+<img width="1375" alt="Screenshot 2023-10-26 at 10 06 17 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/d7a044ff-9a01-4493-85b1-446a975aa883">
+and learned how to add icons and images and customize the layout.
 
 
+WEEK5
+This week, learned how to add an audio function and made a music player. I used Figma to do some UI design first and followed YouTube to develop this audio App. Also, practiced more navigation link issues which I had last week. Last week, when I tried to create a navigation view and link, I found it could not navigate the destination to which I really wanted to navigate.  
+Soon, I found out that this function overlapped with the button function so I removed the function and still kept those styles. Problem solved.
+Another problem that I discovered is that when I used the navigation link, the IOS(Apple) will automatically create a back button at the top of the canvas. So, to solve this problem
+and learned to add this line of code.navigationBarBackButtonHidden(true) /*to hide go back button*/
+So, can remove the < back button which the navigation view automatically created on the page, and make the entire user interface more concise.
+Also, this week met a problem because I manually updated code in Github so it caused my entire repository messed up and caused too many conflicts and I removed and created an entirely new repository.
+![cover](https://github.com/molab-itp/content-2023-Fa/assets/93282772/80701d2c-c39b-489a-998a-39ec87878888)
+
+<img width="1409" alt="Screenshot 2023-10-26 at 10 13 22 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/e1bcec3f-63ea-485d-8ceb-d60b5e4ed08a">
+
+
+
+WEEK6
+
+This week, I learned a Uiview control function in Swift UI and made a  guess flag game.
 
 
