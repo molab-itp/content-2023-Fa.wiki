@@ -13,6 +13,7 @@
 - Kathryn -- [Week 07](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-07)
 - June -- [Week 07](https://github.com/junebee66/molab-2023/tree/main/Week07/ios14ARTest)
 - Kennon -- [Week 07](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%207)
+- Erika -- [Week 07](https://github.com/erikaen/molab-2023/tree/main/Week%2007%20Files)
 
 ## Week 06 Homework
 
