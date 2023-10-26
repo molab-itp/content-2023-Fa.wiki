@@ -44,3 +44,5 @@ I was trying to figure out how to save data making a flower picking app. I wante
 
 ### Homework 7
 I wanted to figure out the audioDJ, but it wouldn't work in my sketch. I looked at the examples from class, however i kept getting errors when trying to implement it into my project. I'm going to go to office hours to figure this out because I am kind of confused about the issues. 
+
+[Week 07](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%207)
