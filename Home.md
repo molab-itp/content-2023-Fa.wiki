@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
+## Week 08 Homework
+
+- create a video manipulation app ...
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/08_photo.md#homework-week08)
+
+**Week 08 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week08)
+
 ## Week 07 Homework
 
 - create an app to access or manipulate photos ...
@@ -34,7 +43,6 @@
 - Kennon [Week 06](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%206)
 - Evelyn [Week 06](https://github.com/Minlync/molab-2023-evelyn/tree/main/week6/project2-flag)
 - Emily [Week 06](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
-
 
 ## Week 05 Homework
 
