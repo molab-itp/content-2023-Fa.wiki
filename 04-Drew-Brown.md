@@ -12,9 +12,11 @@ I trained a CoreML Vision model using 200 images pulled from Google Images. It t
 ### V1 - Identifying a pre-loaded image
 
 Pre-Loaded Image:
+
 <img width="250" alt="HotDog1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/ec19397a-c84c-4334-b5c8-d155df7af016">
 
 ML Running on device:
+
 <img width="250" alt="V1 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/633b8bb1-1c21-4ebe-9189-510516795970">
 
 ### V2 - Identifying from an image randomly chosen from an array
