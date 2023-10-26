@@ -1,3 +1,17 @@
+# 07 Homework
+## 7.1 100 Days of SwiftUI
+This week I made it to up to Day 33 in 100 Days. I built an app called Word Scramble that loads a json file from the app bundle to randomly select a word to display. The user then has to create as many words as they can using the letters from that root word. We used a `UITextChecker` to implement spell check into the responses.
+
+[Word Scramble Repo](https://github.com/andrewicus2/molab-2023-drew/tree/main/week07/WordScramble)
+
+## 7.2 Homework
+For the homework this week, I wanted to build an from HBO's Silicon Valley called SeeFood. The app was supposed to be "Shazam for Food" but only was able to detect either "Hot Dog" or "Not Hot Dog." More information [here](https://silicon-valley.fandom.com/wiki/SeeFood).
+
+I trained a CoreML Vision model using 200 images pulled from Google Images. It took a while to figure out how to integrate the Vision model into XCode. I tried a bunch of different tutorials only to find out that Vision ML models only run correctly on actual devices and not in the simulator. So, running it on my phone worked!
+
+![Movie Recording](https://github.com/molab-itp/content-2023-Fa/assets/76884812/633b8bb1-1c21-4ebe-9189-510516795970)
+
+
 # 06 Homework
 ## 6.1 100 Days of SwiftUI
 This week I made it up to Day 29 in 100 Days. I built an app called "Better Rest" that uses Apple's Create ML to predict what time a user should go to bed based on desired wake up time, amount of sleep, and cups of coffee. The ML model was trained using a provided data set of 10,000 combinations. I was surprised at how easy it was to get this set up. I think it could be interesting to use it on a final project.
