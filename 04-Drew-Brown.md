@@ -10,11 +10,11 @@ For the homework this week, I wanted to build an from HBO's Silicon Valley calle
 I trained a CoreML Vision model using 200 images pulled from Google Images. It took a while to figure out how to integrate the Vision model into XCode. I tried a bunch of different tutorials only to find out that Vision ML models only run correctly on actual devices and not in the simulator. So, running it on my phone worked!
 
 ### V1 - Identifying a pre-loaded image
+[Main Tutorial Used](https://www.youtube.com/watch?v=6_k0kXhRajo)
 
 Pre-Loaded Image:
 
 
-[Main Tutorial Used](https://www.youtube.com/watch?v=6_k0kXhRajo)
 
 
 <img width="250" alt="HotDog1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/ec19397a-c84c-4334-b5c8-d155df7af016">
@@ -34,6 +34,18 @@ Built using code from [this tutorial](https://www.hackingwithswift.com/quick-sta
 
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0d6c1af2-8683-4658-b108-a3c7aa8d41be">
 
+### Final - UI Elements copied from show
+
+**Show Screenshots** <br>
+<img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/1cf96df5-219b-47a1-876c-e4f491afe49a">
+<img width="400" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/749073ba-be8b-40aa-b80a-a607cdb470dd">
+<img width="400" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/b681853d-16d4-44d0-a1c2-e05ea0dc1e2c">
+<br>
+
+**My Version** <br>
+<img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/12ad6e23-d5f3-40e3-b2a2-82de8213887e">
+<img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04009ca2-c7dc-4b48-ae06-8b79a6549184">
+<img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/caaedc6d-d95a-44ab-b372-ebc04acdf279">
 
 # 06 Homework
 ## 6.1 100 Days of SwiftUI
