@@ -8,6 +8,7 @@
 **Week 07 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week07)
+- Kaitlyn -- [Week 07](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week07/Week07Data)
 
 ## Week 06 Homework
 
