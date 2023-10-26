@@ -30,4 +30,7 @@ notes as i work on homework... trying to create an app where new question appear
 
 here are progress pictures... my next step is to set up the functionality for heart emoji to display streak and users answers... and the lip button to give them a robot answer..
 
+week 7:  i worked on apple sign in and authentication
+<img width="250" alt="Screenshot 2023-10-26 at 9 39 52 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/21322474/0006a395-6c49-47dc-8817-9e6657ba9ba7">
+
 
