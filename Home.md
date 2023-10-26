@@ -12,6 +12,7 @@
 - Victoria -- [Week 07](https://github.com/vliuv/molab-2023-victoria/tree/main/week07)
 - Kathryn -- [Week 07](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-07)
 - June -- [Week 07](https://github.com/junebee66/molab-2023/tree/main/Week07/ios14ARTest)
+- Kennon -- [Week 07](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%207)
 
 ## Week 06 Homework
 
