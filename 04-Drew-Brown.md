@@ -13,9 +13,15 @@ I trained a CoreML Vision model using 200 images pulled from Google Images. It t
 
 Pre-Loaded Image:
 
+
+[Main Tutorial Used](https://www.youtube.com/watch?v=6_k0kXhRajo)
+
+
 <img width="250" alt="HotDog1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/ec19397a-c84c-4334-b5c8-d155df7af016">
 
+
 ML Running on device:
+
 
 <img width="250" alt="V1 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/633b8bb1-1c21-4ebe-9189-510516795970">
 
@@ -23,6 +29,9 @@ ML Running on device:
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/da04f74e-c19b-4999-ae4b-82910e1a273b">
 
 ### V3 - Allowing user to upload images
+Built using code from [this tutorial](https://www.hackingwithswift.com/quick-start/swiftui/how-to-let-users-select-pictures-using-photospicker)
+
+
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0d6c1af2-8683-4658-b108-a3c7aa8d41be">
 
 
