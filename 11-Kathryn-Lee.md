@@ -21,3 +21,11 @@ Week 4 Notes: Continued learning with the SwiftUI Landmarks tutorial, struggled 
 [Week 05 Navigation + Storage App](https://github.com/kathrynannelee/molab-2023/tree/main/Week-05) 
 
 Week 5 Notes: For this week, I continued working on learning from the various SwiftUI tutorials and demos in addition to working on improving my multi-navigational escape room app for homework. I changed the appearance of my navigation bar and added storage functionality (from last week's demo) for users to have a better experience with the app.
+
+[Week 06 Improved Escape Room Functionality](https://github.com/kathrynannelee/molab-2023/tree/main/Week-06) 
+
+Week 6 Notes: This week, I continued learning from the various SwiftUI tutorials and demos in addition to working on improving my multi-navigational escape room app for homework. I added an automatic score counter that corresponds with the user's actions rather than previously when users had to manually count points.
+
+[Week 07 Image Manipulation](https://github.com/kathrynannelee/molab-2023/tree/main/Week-07) 
+
+Week 7 Notes: With the new set of demos, I explored the different options for how to access and manipulate photos and settled on choosing different filters. I decided to work with the pixelated filter and play around with potentially having users guess what image is pixelated before the image clears. This version is still in the prototyping phase, but I was able to change the code and learn how the filters and image manipulation works. 
