@@ -47,6 +47,12 @@ Built using code from [this tutorial](https://www.hackingwithswift.com/quick-sta
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04009ca2-c7dc-4b48-ae06-8b79a6549184">
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/caaedc6d-d95a-44ab-b372-ebc04acdf279">
 
+### Next Steps
+* Use user's ca
+mera to live capture photos
+* Add a processing animation [Like this](https://github.com/molab-itp/content-2023-Fa/assets/76884812/df986bca-4787-465c-bf95-9866f1df0d89)
+* Refine Vision model
+
 # 06 Homework
 ## 6.1 100 Days of SwiftUI
 This week I made it up to Day 29 in 100 Days. I built an app called "Better Rest" that uses Apple's Create ML to predict what time a user should go to bed based on desired wake up time, amount of sleep, and cups of coffee. The ML model was trained using a provided data set of 10,000 combinations. I was surprised at how easy it was to get this set up. I think it could be interesting to use it on a final project.
