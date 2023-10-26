@@ -9,8 +9,13 @@ For the homework this week, I wanted to build an from HBO's Silicon Valley calle
 
 I trained a CoreML Vision model using 200 images pulled from Google Images. It took a while to figure out how to integrate the Vision model into XCode. I tried a bunch of different tutorials only to find out that Vision ML models only run correctly on actual devices and not in the simulator. So, running it on my phone worked!
 
+### V1 - Identifying a pre-loaded image
 <img width="250" alt="V1 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/633b8bb1-1c21-4ebe-9189-510516795970">
+
+### V2 - Identifying from an image randomly chosen from an array
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/da04f74e-c19b-4999-ae4b-82910e1a273b">
+
+### V3 - Allowing user to upload images
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0d6c1af2-8683-4658-b108-a3c7aa8d41be">
 
 
