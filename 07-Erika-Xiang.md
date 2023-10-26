@@ -45,3 +45,8 @@ Useful Resource I found for uploading the images from library: [ImagePicker Cont
 <img width="205" alt="Screenshot 2023-10-19 at 6 56 27 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/db874e58-dbe8-495d-b681-f171c89c4278">
 <img width="206" alt="Screenshot 2023-10-19 at 6 56 39 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/5c736417-f889-4ab6-9268-6d58b2ca30da">
 
+# **Week 07 - Files and App**
+This week I worked on the Kitten ASMR app more. I added a new function of slideshow, so it automatically scroll through the kitten images. 
+<img width="289" alt="Screenshot 2023-10-26 at 9 04 48 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/7b0b623d-1573-4fd9-a295-00e54ffac47b">
+<img width="290" alt="Screenshot 2023-10-26 at 9 04 51 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/699236e1-8a83-4bfb-95a3-c6de45c36765">
+For my final project, I am thinking of building an app for my product line that I am running. It is going to be a shopping app that shows the customers the products and it could be shown in AR(I might do more research on the AR function).
