@@ -12,19 +12,9 @@ I didn't really do the text art until the week2, because I was confused about wh
 This week, the content is getting more complex. Overall I spent 5 hours learning the new knowledge and doing the checkpoints.
 ### Text Art
 I started by looking into creating animals(or creatures), and this is a dragon. Usually, the text art needs to be done with a lot of rules, to make the art with rules. All the symbols would be arranged regular way. That is the fun of text art or ASCII art.
-      ___====-_  _-====___
-              _--^^^#####//      \#####^^^--_
-           _-^##########// (    ) \##########^-_
-          -############//  |\^^/|  \############-
-        _/############//   (@::@)   \############\_
-       /#############((     \\//     ))#############\
-      -###############\\    (oo)    //###############-
-     -#################\\  / " " \  //#################-
-    -###################\\  (   )  //###################-
- _#/|##########/\######(   \  |===|  /   )######/\##########|\#_
- |/ |#/#/#//\/  \#/#/#\/ \   |  =  |   / \#/#/#\/\#/#/#/#/| \
- W  |/  |   /  |   / |  |  | |  =  | |  |  |  |   |  |   |  |  |
-================================================================
+     
+<img width="494" alt="截屏2023-10-28 下午3 09 59" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/4557ac9a-8473-4f73-a03b-ad3d6c6f1c49">
+
 ### UI Rendered Image
 
 
