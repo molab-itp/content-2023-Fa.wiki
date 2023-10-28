@@ -52,10 +52,13 @@ I coded out the functional frame first and used Figma to adjust the UI.
 <img width="1408" alt="Screenshot 2023-10-26 at 11 10 59 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/8ccb6387-d8fb-4f36-b9b3-5fb52985b12c">
 
 WEEK 7 and WEEK 8
-Continued working on my CHILI CHILL project and added a navigation tab menu on the home page, coded out the frame, and added some pictures based on my Figma. Learned how to added icons by SF Symbols
+Continued working on my CHILI CHILL project and added a navigation tab menu on the home page, coded out the frame, and added some pictures based on my Figma. Learned how to add icons by SF Symbols
 <img width="1230" alt="Screenshot 2023-10-27 at 10 42 09 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/dc799abc-6bbc-4e33-830e-bbcca28b8814">
 I used for loop  function to loop the images and text 
 let imageNames = ["image1", "image2", "image3"]
     let silider2 = ["Overloaded  Beef Burger", "6thSense  Chicken Nuggets", "nothing special  chicken wings"]
 
 
+**and I have also learned the difference between ZStack, VStack, and Hstack.**
+ZStack.A ZStack is a container view in SwiftUI that allows you to overlay multiple views on top of each other along the z-axis. In other words, it's used to create a stack of views, with each view appearing on top of the previous one, much like arranging elements in layers. This can be useful for creating complex layouts or overlays in your SwiftUI application.
+ 
