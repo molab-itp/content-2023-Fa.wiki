@@ -20,20 +20,21 @@ This task is to import UIKit and URL string to make images. It also includes the
 
 ![mm](https://github.com/molab-itp/content-2023-Fa/assets/144298362/2c7c897d-ff5f-46d0-8d7d-5844d759f229)
 
+## Week3 
+ 
 
 
 
 
 
-# Homework week 4
+
+## Week 4
 This week, I tried to mimic Apple Music to design the audio project, and this is the resource I found! (https://github.com/eyhdev/SwiftUI-Play-Audio-With-AVAudio-Player)
  However, I found some problems like navigation and so forth.
 
-
+## week5
+## week6
 ## week7
 learning Face Picker
 
 
-# Week1
-100 Days of SwiftUI 1-5
-Text Art
