@@ -97,5 +97,33 @@ so the user flow will be** login page -> start your chill -> homepage -> image c
 
 ![Screen Recording 2023-10-28 at 12 17 47 AM (1)](https://github.com/molab-itp/content-2023-Fa/assets/93282772/547d1230-0e1f-420e-9a44-bdae65e4adbe)
 
+and also i use another for loop for my "SNACKS" section, so i don't need to manually add these image and text 
+ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 10) {
+                        ForEach(0..<silider2.count) { index in
+                            VStack {
+                                Image(silider2[index])
+                                    .resizable()
+                                    .frame(width: 130, height: 130)
+                                
+                                Text(silider2[index])
+                                    .frame(width: 150)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                        }
+                    }
+                }
+                .padding(.top, -25)
+                .padding(20)
 
+**Here,**
+ Text(silider2[index]) /*it can display the text based on the image's name. So, I only need to add the correct image's name. The Swift can loop these names for me. and I added this code
+  .fixedSize(horizontal: false, vertical: true)
+because I made these texts too long, so I wanted to separate them into two lines.
+so, the vertical true will separate this text into two lines. The Syntax is so different than JS, and I can adjust the text font size in order to make sure the UI design is visually appealing 
+
+                                    .frame(width: 150)
+                                    .fixedSize(horizontal: false, vertical: true)
+
+<img width="1209" alt="Screenshot 2023-10-28 at 12 32 18 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/5fcb1686-e308-44a3-92e6-008d12c56355">
 
