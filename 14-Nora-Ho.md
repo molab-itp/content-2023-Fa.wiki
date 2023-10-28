@@ -14,8 +14,9 @@ This week, the content is getting more complex. Overall I spent 5 hours learning
 I started by looking into creating animals(or creatures), and this is a dragon. Usually, the text art needs to be done with a lot of rules, to make the art with rules. All the symbols would be arranged regular way. That is the fun of text art or ASCII art.
      
 <img width="494" alt="截屏2023-10-28 下午3 09 59" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/4557ac9a-8473-4f73-a03b-ad3d6c6f1c49">
-
 ### UI Rendered Image
+![image](https://github.com/molab-itp/content-2023-Fa/assets/144298362/73052c56-bede-4986-a717-de509524c721)
+
 
 
 
