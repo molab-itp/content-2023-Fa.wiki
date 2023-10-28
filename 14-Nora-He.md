@@ -21,7 +21,12 @@ This task is to import UIKit and URL string to make images. It also includes the
 ![mm](https://github.com/molab-itp/content-2023-Fa/assets/144298362/2c7c897d-ff5f-46d0-8d7d-5844d759f229)
 
 ## Week3 
- 
+###Multi-pages/Array symbols
+I use symbols from SF symbols to choose the symbols I like. I downloaded the SF symbol package from Documentation. 
+
+<img width="184" alt="截屏2023-10-06 下午10 59 34" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/14168a8b-2836-46eb-8edc-76f5ddb0167e">
+<img width="195" alt="截屏2023-10-06 下午11 01 07" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/54aea3b4-95e2-4ac9-ac08-d57067d18b9e">
+
 
 
 
