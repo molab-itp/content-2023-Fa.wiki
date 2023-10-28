@@ -14,6 +14,7 @@ This week, the content is getting more complex. Overall I spent 5 hours learning
 I started by looking into creating animals(or creatures), and this is a dragon. Usually, the text art needs to be done with a lot of rules, to make the art with rules. All the symbols would be arranged regular way. That is the fun of text art or ASCII art.
      
 <img width="494" alt="截屏2023-10-28 下午3 09 59" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/4557ac9a-8473-4f73-a03b-ad3d6c6f1c49">
+
 ### UI Rendered Image
 This task is to import UIKit and URL string to make images. It also includes the cropping and defining the size of the image. When I see the sample in class, which is how 4 images are integrated into one image. I was thinking about imitating the famous artwork by Andy Warhol to create a four-box-grid for Marilyn Monroe. This is a 1024*1024 image.
 
