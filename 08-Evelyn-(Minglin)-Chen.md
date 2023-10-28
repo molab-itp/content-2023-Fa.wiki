@@ -51,7 +51,7 @@ I coded out the functional frame first and used Figma to adjust the UI.
 
 <img width="1408" alt="Screenshot 2023-10-26 at 11 10 59 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/8ccb6387-d8fb-4f36-b9b3-5fb52985b12c">
 
-WEEK 7 and WEEK 8
+WEEK 7 and WEEK 8 (October 28) 
 Continued working on my CHILI CHILL project and added a navigation tab menu on the home page, coded out the frame, and added some pictures based on my Figma. Learned how to add icons by SF Symbols
 <img width="1230" alt="Screenshot 2023-10-27 at 10 42 09 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/dc799abc-6bbc-4e33-830e-bbcca28b8814">
 I used for loop  function to loop the images and text 
@@ -62,3 +62,36 @@ let imageNames = ["image1", "image2", "image3"]
 **and I have also learned the difference between ZStack, VStack, and Hstack.**
 ZStack.A ZStack is a container view in SwiftUI that allows you to overlay multiple views on top of each other along the z-axis. In other words, it's used to create a stack of views, with each view appearing on top of the previous one, much like arranging elements in layers. This can be useful for creating complex layouts or overlays in your SwiftUI application.
  
+
+After I added the Horizontal carousel, I learned VStack is for vertical view and it is a default in Swift, and HStack is for Horizontal carousel. and if i wanted to remove the control bar i needed to add 
+**showsIndicators: false)** after the ScrollView code
+
+so the completed code is 
+**crollView(.horizontal, showsIndicators: false) {**
+
+and i want to create a navigation view and navigation link for my for loop function " let imageNames = ["image1", "image2", "image3"]"
+so I need to add a line of code
+ NavigationLink(destination: destinationForImage(at: index)) {
+inside of ScrollView and also make another function inside of the body this significant code is for the for loop function (images) and make sure when I click the function it can navigate me in the right direction.
+case 0, case 1, case 2 represent and indicates with** [imageNames array]**
+and the return will go to the right destination. 
+
+    func destinationForImage(at index: Int) -> some View {
+        switch index {
+        case 0:
+            return burgerdetails()
+        case 1:
+            return destination()
+        case 2:
+            return destination2()
+        default:
+            return AnyView(EmptyView())
+        }
+    }
+}
+
+
+And I linked these pages together, 
+so the user flow will be** login page -> start your chill -> homepage -> image card -> detail page** 
+<img width="1240" alt="Screenshot 2023-10-28 at 12 04 20 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/d55bd471-b8f1-4343-8311-d7f06a7cccf4">
+<img width="755" alt="Screenshot 2023-10-28 at 12 05 43 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/0db14c87-11e4-4562-a5cb-5a16fcca69bc">
