@@ -95,5 +95,6 @@ And I linked these pages together,
 so the user flow will be** login page -> start your chill -> homepage -> image card -> detail page** 
 <img width="1240" alt="Screenshot 2023-10-28 at 12 04 20 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/d55bd471-b8f1-4343-8311-d7f06a7cccf4">
 
+![Screen Recording 2023-10-28 at 12 17 47 AM](https://github.com/molab-itp/content-2023-Fa/assets/93282772/8e08c096-6768-4f51-8dd8-3b51f393c3b6)
 
-![Screen Recording 2023-10-28 at 12 17 47 AM](https://github.com/molab-itp/content-2023-Fa/assets/93282772/464e8fa4-8656-41b3-aefd-65cd501554be)
+
