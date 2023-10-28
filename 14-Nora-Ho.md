@@ -15,7 +15,10 @@ I started by looking into creating animals(or creatures), and this is a dragon. 
      
 <img width="494" alt="截屏2023-10-28 下午3 09 59" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/4557ac9a-8473-4f73-a03b-ad3d6c6f1c49">
 ### UI Rendered Image
-![image](https://github.com/molab-itp/content-2023-Fa/assets/144298362/73052c56-bede-4986-a717-de509524c721)
+This task is to import UIKit and URL string to make images. It also includes the cropping and defining the size of the image. When I see the sample in class, which is how 4 images are integrated into one image. I was thinking about imitating the famous artwork by Andy Warhol to create a four-box-grid for Marilyn Monroe. This is a 1024*1024 image.
+
+![mm](https://github.com/molab-itp/content-2023-Fa/assets/144298362/2c7c897d-ff5f-46d0-8d7d-5844d759f229)
+
 
 
 
