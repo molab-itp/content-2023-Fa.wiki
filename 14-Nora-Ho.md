@@ -7,6 +7,28 @@ I spent 15-30 minutes every day on learning one segment. Since it is the first w
 ### Text Art:
 I didn't really do the text art until the week2, because I was confused about what is text art. And then I know this is how to use for-loops to create images based on symbols
 
+## Week2
+### 100 Days of Swift 6-13
+This week, the content is getting more complex. Overall I spent 5 hours learning the new knowledge and doing the checkpoints.
+### Text Art
+I started by looking into creating animals(or creatures), and this is a dragon. Usually, the text art needs to be done with a lot of rules, to make the art with rules. All the symbols would be arranged regular way. That is the fun of text art or ASCII art.
+      ___====-_  _-====___
+              _--^^^#####//      \#####^^^--_
+           _-^##########// (    ) \##########^-_
+          -############//  |\^^/|  \############-
+        _/############//   (@::@)   \############\_
+       /#############((     \\//     ))#############\
+      -###############\\    (oo)    //###############-
+     -#################\\  / " " \  //#################-
+    -###################\\  (   )  //###################-
+ _#/|##########/\######(   \  |===|  /   )######/\##########|\#_
+ |/ |#/#/#//\/  \#/#/#\/ \   |  =  |   / \#/#/#\/\#/#/#/#/| \
+ W  |/  |   /  |   / |  |  | |  =  | |  |  |  |   |  |   |  |  |
+================================================================
+### UI Rendered Image
+
+
+
 
 # Homework week 4
 This week, I tried to mimic Apple Music to design the audio project, and this is the resource I found! (https://github.com/eyhdev/SwiftUI-Play-Audio-With-AVAudio-Player)
