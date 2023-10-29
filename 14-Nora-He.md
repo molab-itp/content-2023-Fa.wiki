@@ -1,4 +1,4 @@
-# Interests&Me
+![](![Simulator Screenshot - iPhone 15 Pro - 2023-10-06 at 22 32 47](https://github.com/molab-itp/content-2023-Fa/assets/144298362/123b334f-876b-4144-b3f4-a7be1f29b181))# Interests&Me
 Hi! I am Nora, currently a sophomore at Gallatin, which means my major is undecided ´༥`. But I am looking forward to learning something between technology and art or both of them. Before this class, I took one course _Intro to Programming_ at UC Davis, and I learned some basic skills about using Python and how to solve some data problems with it. However, I want to turn to the design and creative aspects of coding. So IOS development is a great start for me! 
 
 ## Week1
@@ -37,15 +37,12 @@ This week, I tried to mimic Apple Music to design the audio project, and this is
 However, I was stuck by two problems, one is that the music can not be continuous when there are multi screens. For example, if I open another new page, the music will stop. I guess I need to utilize a stronger control order for the music. I found some problems like navigation and so forth. Another problem is that I have to figure out what I can do with the list of audio materials because it currently can only play one song.
 
 For the visual design part, the structure is based on Apple Music, with the record cover in the middle of the page, and there is a timer to present the time. (The song is from one of my favourite movies-Fargo)
-
+![3](https://github.com/molab-itp/content-2023-Fa/assets/144298362/fe190a06-e4b3-4131-87aa-31d0beb83066)
 
 Also, I used the navigation link in the ContentView for users to navigate through their destination.
-![Simulator Screenshot - iPhone 15 Pro - 2023-10-06 at 22 32 47](https://github.com/molab-itp/content-2023-Fa/assets/144298362/123b334f-876b-4144-b3f4-a7be1f29b181)
-
+![Simulator Screenshot - iPhone 15 Pro - 2023-10-06 at 22 32 47](https://github.com/molab-itp/content-2023-Fa/assets/144298362/2f75220a-d86e-4f1a-aefd-5a18abd531fb)
 
 ## week5
-
-
 ## week6
 ## week7
 learning Face Picker
