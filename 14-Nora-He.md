@@ -1,4 +1,4 @@
-![](![Simulator Screenshot - iPhone 15 Pro - 2023-10-06 at 22 32 47](https://github.com/molab-itp/content-2023-Fa/assets/144298362/123b334f-876b-4144-b3f4-a7be1f29b181))# Interests&Me
+# Interests&Me
 Hi! I am Nora, currently a sophomore at Gallatin, which means my major is undecided ´༥`. But I am looking forward to learning something between technology and art or both of them. Before this class, I took one course _Intro to Programming_ at UC Davis, and I learned some basic skills about using Python and how to solve some data problems with it. However, I want to turn to the design and creative aspects of coding. So IOS development is a great start for me! 
 
 ## Week1
