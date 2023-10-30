@@ -26,7 +26,7 @@
 - Drew -- [SeeFood](https://github.com/andrewicus2/molab-2023-drew/tree/main/week07)
 - Nora -- [week 7](https://github.com/Norahoo/molab-2023/tree/main/week%207/Photopicker)
 - Emily -- [week 7](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
-- Evelyn -- [Week 07]https://github.com/Minlync/molab-2023-evelyn/tree/main/week7
+- Evelyn -- [Week 07](https://github.com/Minlync/molab-2023-evelyn/tree/main/week7)
 
 ## Week 06 Homework
 
