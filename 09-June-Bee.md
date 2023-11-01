@@ -20,7 +20,8 @@ However, I've been having problems with passing UIimage as regular image to the 
 
 # 06 Homework
 ## 6.1 LiDar Sample Code from Apple
-[🍀 Sample Code](https://developer.apple.com/documentation/avfoundation/additional_data_capture/capturing_depth_using_the_lidar_camera)
+This is the 
+[🍀 Sample Code](https://developer.apple.com/documentation/avfoundation/additional_data_capture/capturing_depth_using_the_lidar_camera) I used to start this project.
 
 ## Simple LiDAR implementation with ARKit
 I followed Apple's tutorial to make some examples of Lidar usage with ARKit. I made a collision test, depth map viewer, obj exporter, scan with texture, and a point cloud code sketch.
