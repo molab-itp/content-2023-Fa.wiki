@@ -1,8 +1,8 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
 # 08 Homework
-## 8.1 Accessing data in AR Space
-This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. 
+## 8.1 Accessing data in AR Space & Problems with updating.
+This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. I watched this [YouTube tutorial](https://youtu.be/xVG1FdBT-5k?si=eMp4VuE0LhYg0PPD) to find a work around. However, I couldn't find a better way to update the AR sphere texture other than updating (reconstructing) the entire AR view. 
 
 ## Create AI 3D model in AR Scene
 I planned to have the user be able to generate their own 3D assets through ai and place it in the AR space to reenvisioned and re-write stories that way.
