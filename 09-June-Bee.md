@@ -1,6 +1,6 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
-#08 Homework
+# 08 Homework
 ## 8.1 Accessing data in AR Space
 This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. 
 
@@ -8,7 +8,7 @@ This week I finally was able to access the image texture node in AR space and pa
 I planned to have the user be able to generate their own 3D assets through ai and place it in the AR space to reenvisioned and re-write stories that way.
 
 
-#07 Homework
+# 07 Homework
 ## 7.1 External API Call
 I recently found this ai database called [Pollinations.ai](https://pollinations.ai/), and this week I tried writing it into my app.
 However, I've been having problems with passing UIimage as regular image to the AR space.
