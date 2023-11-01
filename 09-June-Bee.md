@@ -7,6 +7,11 @@ This week I finally was able to access the image texture node in AR space and pa
 ## Create AI 3D model in AR Scene
 I planned to have the user be able to generate their own 3D assets through ai and place it in the AR space to reenvisioned and re-write stories that way.
 
+**Next Steps**
+- depth map to 3D model
+- spawning function
+- Geography data to see the created assets
+- export / sync the creation in AR with their VisionOS Space
 
 # 07 Homework
 ## 7.1 External API Call
