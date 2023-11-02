@@ -6,8 +6,8 @@ This week I finally was able to access the image texture node in AR space and pa
 
 ## Create AI 3D model in AR Scene
 I planned to have the user be able to generate their own 3D assets through ai and place it in the AR space to reenvisioned and re-write stories that way.
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/sand.gif" width="100%">
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/fish.gif" width="100%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/sand.gif" width="50%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/fish.gif" width="50%">
 
 **Next Steps**
 - depth map to 3D model
