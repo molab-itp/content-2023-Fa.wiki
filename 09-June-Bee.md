@@ -9,7 +9,7 @@ I planned to have the user be able to generate their own 3D assets through ai an
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/sand.gif" width="30%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/fish.gif" width="30%">
 
-**Next Steps**
+**🟡 Next Steps**
 - depth map to 3D model
 - spawning function
 - Geography data to see the created assets
