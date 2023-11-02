@@ -51,3 +51,6 @@ Food Truck was another app more complex in its navigation and allowed me to expl
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/9756f20f-17e6-4569-a8b6-a39d7bef837d" width ="30%">
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/eda68b23-d3e8-42e6-8ea7-26a0a6afec0d" width ="30%">
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/3e90a819-fc4b-470f-9d57-97fd43212138" width ="30%">
+
+***
+Exploring these apps and editing the code to see how the changes reflect in the app helped me more deeply understand how Swift can be used in different apps building off of a basic template.
