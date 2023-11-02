@@ -50,3 +50,7 @@ This week I worked on the Kitten ASMR app more. I added a new function of slides
 <img width="289" alt="Screenshot 2023-10-26 at 9 04 48 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/7b0b623d-1573-4fd9-a295-00e54ffac47b">
 <img width="290" alt="Screenshot 2023-10-26 at 9 04 51 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/699236e1-8a83-4bfb-95a3-c6de45c36765">
 For my final project, I am thinking of building an app for my product line that I am running. It is going to be a shopping app that shows the customers the products and it could be shown in AR(I might do more research on the AR function).
+
+# **Week 08 - Filters and Camera**
+I attempted to concentrate on capturing pictures within the app and showcasing them in a frame using UIImagePickerController, but unfortunately, I encountered difficulties with handling the captures. I'm determined to resolve this issue by next week. Additionally, I experimented with incorporating filter options using CIImage, but it seems there's an issue with the arrays I arranged. I was attempting a different approach than the demo, which caused the filters not to transition smoothly from one to another.
+<img width="1014" alt="Screenshot 2023-11-02 at 8 57 39 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/cc1681e2-0346-40a2-80cb-901748dd2d13">
