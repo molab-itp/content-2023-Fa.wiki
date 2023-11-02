@@ -28,4 +28,11 @@ Week 6 Notes: This week, I continued learning from the various SwiftUI tutorials
 
 [Week 07 Image Manipulation](https://github.com/kathrynannelee/molab-2023/tree/main/Week-07) 
 
-Week 7 Notes: With the new set of demos, I explored the different options for how to access and manipulate photos and settled on choosing different filters. I decided to work with the pixelated filter and play around with potentially having users guess what image is pixelated before the image clears. This version is still in the prototyping phase, but I was able to change the code and learn how the filters and image manipulation works. 
+Week 7 Notes: With the new set of demos, I explored the different options for how to access and manipulate photos and settled on choosing different filters. I decided to work with the pixelated filter and play around with potentially having users guess what image is pixelated before the image clears. This version is still in the prototyping phase, but I was able to change the code and learn how the filters and image manipulation work. 
+
+[Week 08 Final Project Research + Tutorials](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-08)
+
+Week 8 Notes:
+This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
+![IMG_4388](https://github.com/molab-itp/content-2023-Fa/assets/101229536/705bfc27-745f-4071-bda6-420152710b85)
+
