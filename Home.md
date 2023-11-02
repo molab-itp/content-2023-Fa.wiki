@@ -27,6 +27,7 @@
 - Drew -- [Week 08](https://github.com/andrewicus2/molab-2023-drew/tree/main/week08)
 - Clarissa -- [Week 08](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%208)
 - Kaitlyn --[Week 08](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week08/Week08Data)
+- Emily --[Week 08](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
 
 
 ## Week 07 Homework
