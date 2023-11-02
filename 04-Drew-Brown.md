@@ -7,6 +7,10 @@ This week, I made it up to Day 37 in 100 Days, building a project called iExpens
 ## 8.2 Object Detection
 I followed two tutorials to make an object detection app using a prebuilt ML Vision Model from Apple. The tutorials were pretty technical and difficult to follow. I understand what each function does but not exactly how the code accomplishes that. 
 
+[Tutorial 1 - Camera Feed](https://www.neuralception.com/detection-app-tutorial-camera-feed/) <br>
+[Tutorial 2 - Implementing ML](https://www.neuralception.com/detection-app-tutorial-detector/) <br>
+[YOLOv3](https://developer.apple.com/machine-learning/models/) <br>
+
 <img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/baf80cfe-0aaa-4d60-9202-ff256bd02db0">
 
 # 07 Homework
