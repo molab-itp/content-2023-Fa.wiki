@@ -46,3 +46,9 @@ I was trying to figure out how to save data making a flower picking app. I wante
 I wanted to figure out the audioDJ, but it wouldn't work in my sketch. I looked at the examples from class, however i kept getting errors when trying to implement it into my project. I'm going to go to office hours to figure this out because I am kind of confused about the issues. 
 
 [Week 07](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%207)
+
+
+
+
+### Homework 8
+I had some issues with naming in the different swift files because I had to make sure my buttons aligned with what I said they were doing. Also, I wanted to edit the buttons themselves and at first I only knew how to get a colored shape on top of each button. I cloned the FilterTheWorld app and didn't download the zip files instead so I kept getting issues with my homework uploaded on my GitHub. I got help in class to fix these issues! Thanks!
