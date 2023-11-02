@@ -23,6 +23,7 @@
 - Nora -- [Week 08](https://github.com/Norahoo/molab-2023/tree/main/week8/live%20face%20tracking)
 - Victoria -- [Week 08](https://github.com/vliuv/molab-2023-victoria/tree/main/week08)
 - Kennon -- [Week 08](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%208.playground)
+- Erika -- [Week 08](https://github.com/erikaen/molab-2023/tree/main/Week%2008%20Filters)
 
 ## Week 07 Homework
 
