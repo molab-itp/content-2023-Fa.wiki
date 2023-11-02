@@ -4,6 +4,11 @@ This week, I made it up to Day 37 in 100 Days, building a project called iExpens
 
 <img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/7d45e45c-a60a-4b0e-9527-3d374fcaa0e4">
 
+## 8.2 Object Detection
+I followed two tutorials to make an object detection app using a prebuilt ML Vision Model from Apple. The tutorials were pretty technical and difficult to follow. I understand what each function does but not exactly how the code accomplishes that. 
+
+<img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/baf80cfe-0aaa-4d60-9202-ff256bd02db0">
+
 # 07 Homework
 ## 7.1 100 Days of SwiftUI
 This week I made it to up to Day 33 in 100 Days. I built an app called Word Scramble that loads a json file from the app bundle to randomly select a word to display. The user then has to create as many words as they can using the letters from that root word. We used a `UITextChecker` to implement spell check into the responses.
