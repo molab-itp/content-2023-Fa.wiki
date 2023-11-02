@@ -2,7 +2,7 @@
 
 # 08 Homework
 ## 8.1 Accessing data in AR Space & Problems with updating.
-This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. I watched this [YouTube tutorial](https://youtu.be/xVG1FdBT-5k?si=eMp4VuE0LhYg0PPD) to find a work around. However, I couldn't find a better way to update the AR sphere texture other than updating (reconstructing) the entire AR view. Another problem was that I couldn't update the second image generation and make the prompt input box be as wide as the screen.
+This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. I watched this [YouTube tutorial](https://youtu.be/xVG1FdBT-5k?si=eMp4VuE0LhYg0PPD) to find a work around. However, I couldn't find a better way to update the AR sphere texture other than updating (reconstructing) the entire AR view. Another problem was that I couldn't update the second image generation and make the prompt input box be as wide as the screen. <br>
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/sand.gif" width="30%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week08/source/fish.gif" width="30%">
 
@@ -10,7 +10,7 @@ This week I finally was able to access the image texture node in AR space and pa
 I planned to have the user be able to generate their own 3D assets through ai and place it in the AR space to re-envisioned and re-write stories that way. 
 I have written a website to convert 2D image into 3D model with depth map [here](https://github.com/junebee66/DepthMap-To-3DModel/tree/main). I will try to write it in swift language next week.
 <br>
-<img src="https://github.com/junebee66/DepthMap-To-3DModel/blob/main/source/popcorn.gif" width="30%">
+<img src="https://github.com/junebee66/DepthMap-To-3DModel/blob/main/source/popcorn.gif" width="100%">
 
 
 **🟡 Next Steps**
