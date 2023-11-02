@@ -35,7 +35,7 @@ Week 7 Notes: With the new set of demos, I explored the different options for ho
 Week 8 Notes:
 This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
 
-I focused on Fruta for its ability to save data and interact with multiple Apple devices, as well as the use of animations and multiple pop-ups.
+I focused on [Fruta](https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app) for its ability to save data and interact with multiple Apple devices, as well as the use of animations and multiple pop-ups.
 
 ***
 
