@@ -25,6 +25,7 @@
 - Kennon -- [Week 08](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%208.playground)
 - Erika -- [Week 08](https://github.com/erikaen/molab-2023/tree/main/Week%2008%20Filters)
 - Drew -- [Week 08](https://github.com/andrewicus2/molab-2023-drew/tree/main/week08)
+- Clarissa -- [Week 08](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%208)
 
 ## Week 07 Homework
 
