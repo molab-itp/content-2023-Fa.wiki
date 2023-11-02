@@ -43,3 +43,11 @@ I focused on Fruta for its ability to save data and interact with multiple Apple
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/3bb1331b-153c-426a-9375-95425995ccf6" width ="30%">
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/66ea6dd8-58de-4111-93aa-ae1f454d319f" width ="30%">
 
+***
+Food Truck was another app more complex in its navigation and allowed me to explore another use of SwiftUI's multi-navigation feature and customization
+
+***
+
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/9756f20f-17e6-4569-a8b6-a39d7bef837d" width ="30%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/eda68b23-d3e8-42e6-8ea7-26a0a6afec0d" width ="30%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/3e90a819-fc4b-470f-9d57-97fd43212138" width ="30%">
