@@ -127,3 +127,15 @@ so, the vertical true will separate this text into two lines. The Syntax is so d
 
 <img width="1209" alt="Screenshot 2023-10-28 at 12 32 18 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/5fcb1686-e308-44a3-92e6-008d12c56355">
 
+
+Nov.1
+Updated the item details page.
+**There are some problems that need to be solved in the future.**
+1. Don't know how to change from's default background color, so it still is grey. Tried to add 
+ .background(Color.white) . at the end of the Form section But it failed. 
+2. I don't know how to link the destination in each Tagbar in the navigation bar. Tried to set an individual function at the end of the body code and make it return but failed.
+3. trying to figure out how to blend the JSON data into Menu page 
+
+4. need add a new banner in the home page and link it into my random function page (for fun)
+
+<img width="1161" alt="Screenshot 2023-11-01 at 11 38 05 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/e372bf5d-0be2-4272-9052-f9d3a3e96b68">
