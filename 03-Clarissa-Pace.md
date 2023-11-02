@@ -53,4 +53,10 @@ I wanted to figure out the audioDJ, but it wouldn't work in my sketch. I looked 
 ### Homework 8
 I had some issues with naming in the different swift files because I had to make sure my buttons aligned with what I said they were doing. Also, I wanted to edit the buttons themselves and at first I only knew how to get a colored shape on top of each button. I cloned the FilterTheWorld app and didn't download the zip files instead so I kept getting issues with my homework uploaded on my GitHub. I got help in class to fix these issues! Thanks!
 
+Reference code: 
+https://medium.com/@xyclos/how-to-invert-image-colors-in-swift-a301275efdd7
+https://developer.apple.com/documentation/coreimage/cifilter/3228292-colorinvertfilter
+https://developer.apple.com/library/archive/documentation/GraphicsImaging/Reference/CoreImageFilterReference/index.html
+
 [Week 08](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%208)
+
