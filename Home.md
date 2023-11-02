@@ -21,6 +21,7 @@
 - Evelyn -- [Week 08](https://github.com/Minlync/molab-2023-evelyn/tree/main/week8/CHILI%20CHILL-APP)
 - Kathryn -- [Week 08](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-08)
 - Nora -- [Week 08](https://github.com/Norahoo/molab-2023/tree/main/week8/live%20face%20tracking)
+- Victoria -- [Week 08](https://github.com/vliuv/molab-2023-victoria/tree/main/week08)
 
 ## Week 07 Homework
 
