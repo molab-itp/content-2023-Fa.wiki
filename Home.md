@@ -2,7 +2,7 @@
 
 ## Week 09 Homework
 
-- create a video manipulation app ...
+- options ...
 - [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/09_multi.md#homework-week09)
 
 **Week 09 Homework Links**
