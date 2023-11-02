@@ -52,7 +52,13 @@ Troubleshooting: For some reason the preview no longer works when I duplicate my
 Copied code from ImageEditDemo and replaced it with my own variables and content. Moving forward, I would like to let users be able to add their own songs & make a playlist for studying. 
 
 # Week 07
-## 6.1 Homework
+## 7.1 Homework
 ### a. Continuing to work on app
 I was able to get multiple audio clips to start playing simultaneously! Now that the basic functionality is down, I want to give users control over the individual volumes of each of the audio files as well and add a better looking user interface. 
 ![](https://github.com/emikee/molab-2023-emily/blob/main/week%2007/Screenshot%202023-10-26%20at%209.15.29%20AM.png)
+
+# Week 08
+## 7.2 Homework
+### a. Study / Relax App
+I started implementing the UI and implemented a nice slider interaction. I'm trying to figure out why the corners of the rectangle round when I press on it. I can't find the reference in the code! I also want the audio to play automatically on load or even better, play for the first time when the volume > 0 and pause when the volume = 0. At the moment, I need to have a button or else it will initiate the play function every time the volume changes. ![](https://github.com/emikee/molab-2023-emily/blob/main/week%2005/Documentation/Screenshot%202023-11-02%20at%209.10.53%20AM.png)
+
