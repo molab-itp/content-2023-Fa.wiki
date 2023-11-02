@@ -34,5 +34,5 @@ Week 7 Notes: With the new set of demos, I explored the different options for ho
 
 Week 8 Notes:
 This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
-<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/705bfc27-745f-4071-bda6-420152710b85" width ="50%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/705bfc27-745f-4071-bda6-420152710b85" width ="30%">
 
