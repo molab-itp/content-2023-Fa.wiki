@@ -34,5 +34,9 @@ Week 7 Notes: With the new set of demos, I explored the different options for ho
 
 Week 8 Notes:
 This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
+
+I focused on Fruta for its ability to save data and interact with multiple Apple devices, as well as the use of animations and multiple pop-ups.
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/705bfc27-745f-4071-bda6-420152710b85" width ="30%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/3bb1331b-153c-426a-9375-95425995ccf6" width ="30%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/66ea6dd8-58de-4111-93aa-ae1f454d319f" width ="30%">
 
