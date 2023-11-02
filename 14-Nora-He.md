@@ -47,4 +47,13 @@ Also, I used the navigation link in the ContentView for users to navigate throug
 ## week7
 learning Face Picker
 
+## week8
+<img width="427" alt="截屏2023-11-02 上午5 20 13" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/3ef3dd9f-ba63-4da4-a512-bf29105f2ecc">
+
+The contents became more and more complicated. Inspired by FaceMesh and ins filter. I began to look into live facial tracking. Since this is too complicated, I haven't built well completely.
+![OIP lMV3kejO2xLG3I0Ys3y89wHaNK](https://github.com/molab-itp/content-2023-Fa/assets/144298362/90604281-d1bc-472e-9f32-b5f5573abb33)
+
+![OIP vAlxPEFQVsMz3JmJlD0CjAHaEK](https://github.com/molab-itp/content-2023-Fa/assets/144298362/92985052-0bdc-48d1-a10c-8a81d2c64f35)
+
+My plan next week is to look into motion tracking to design some trivia filters on Instagram and interactive games.
 
