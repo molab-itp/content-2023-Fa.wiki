@@ -18,6 +18,7 @@
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week08)
 - June -- [Week 07](https://github.com/junebee66/molab-2023/tree/main/Week08/ios14ARTest)
+- Evelyn -- [Week 08](https://github.com/Minlync/molab-2023-evelyn/tree/main/week8/CHILI%20CHILL-APP)
 
 ## Week 07 Homework
 
