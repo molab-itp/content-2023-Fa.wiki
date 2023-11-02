@@ -44,7 +44,7 @@ I focused on [Fruta](https://developer.apple.com/documentation/swiftui/food_truc
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/101229536/66ea6dd8-58de-4111-93aa-ae1f454d319f" width ="30%">
 
 ***
-Food Truck was another app more complex in its navigation and allowed me to explore another use of SwiftUI's multi-navigation feature and customization
+[Food Truck](https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app) was another app more complex in its navigation and allowed me to explore another use of SwiftUI's multi-navigation feature and customization
 
 ***
 
