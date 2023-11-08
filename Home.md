@@ -113,7 +113,7 @@
 - Emily --[Week 04](https://github.com/emikee/molab-2023/tree/main/week%2004/Audio%20App)
 - Drew --[Laundry Timer](https://github.com/andrewicus2/molab-2023/tree/main/week04)
 - Merabella - my repo would not update!
-- Emily -- [Week 4](https://github.com/emilyqluo/molab-2023/blob/main/Week%204/Time/Time/TimeApp.swift)
+- Emily L -- [Week 4](https://github.com/emilyqluo/molab-2023/blob/main/Week%204/Time/Time/TimeApp.swift)
 
 ## Week 03 Homework
 
