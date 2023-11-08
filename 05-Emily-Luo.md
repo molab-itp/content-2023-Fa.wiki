@@ -17,5 +17,8 @@ I'm also currently working through Days 1-14 of 100 Days of SwiftUI. I got throu
 This week I created an Xcode playground that makes an 1024x1024 image by playing around with the arrangement of different space-related emojis. I chose a galaxy emoji for the background, and implemented the rocket ship, astronaut, shooting star, and Saturn emojis to be randomly placed across the canvas. I'm pretty satisfied with the result, but I do think it needs a bit of troubleshooting since it takes so long to actually generate the image. 
 
 # Week 3
+## Homework
+[Week 3 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%203/Random%20Elements%20App/ContentView.swift) <br>
+For the Week 3 assignment I created a single view SwiftUI app that produces an image that is composed of random shapes of various colors including red, green, blue, orange, purple, and yellow. This one took me a while to figure out, since the file configuration was a bit confusing but it eventually worked out.
 
 # Week 4
