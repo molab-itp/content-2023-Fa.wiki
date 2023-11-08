@@ -24,3 +24,7 @@ For the Week 3 assignment I created a single view SwiftUI app that produces an i
 I worked through days 11-14 of the SwiftUI tutorial. I'm feeling a bit lost, but I think I just need to put my skills to use by writing some code. 
 
 # Week 4
+[Week 4 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%204/Time/Time/TimeApp.swift) <br>
+For Week 4 I created a multi-screen SwiftUI app that shows you different clocks from time zones across the world. I need to work on the styling to make the app a bit more aesthetically pleasing, but this definitely gets the point across.
+
+# Week 5
