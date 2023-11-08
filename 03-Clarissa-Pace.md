@@ -60,3 +60,13 @@ Reference code:
 
 [Week 08](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%208)
 
+
+
+
+### Homework 9
+I did the tutorial to get started with Cloud Firestore. The tutorial was pretty straight forward and I got up to updating cards. I'm not sure what I did, but my app keeps failing to build after I began Removing cards. I am currently trying to comment out stuff I did that might've caused the errors. Also, I keep getting the error within Firebase, "An attribute list cannot appear here" expanded from 'macro ABBL_CONST_INIT' and am not sure how to fix this. Probably the reason why it won't run anymore.
+
+
+<img width="248" alt="Screenshot 2023-11-08 at 6 09 35 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/98909098/17a3894c-048a-44da-a83f-bb5a7b51f7dd">
+
+
