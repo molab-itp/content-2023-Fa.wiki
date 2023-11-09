@@ -18,7 +18,7 @@ I followed the Firebase Getting Started tutorial. This ended up being very outda
 For my final project, I followed a YouTube tutorial for building a basic chat app using Firebase. It is only one way so is not really usable. I could see it being transformed into a simple twitter clone potentially.
 
 <img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/2295714a-5614-4537-8bae-21945c5078b9">
-
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/816d0b4f-559f-4615-b3b5-df184d99fb7f">
 
 
 # 08 Homework
