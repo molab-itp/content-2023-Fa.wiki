@@ -58,4 +58,6 @@ Exploring these apps and editing the code to see how the changes reflect in the 
 [Week 09 Firebase + MoLobby + Final Project Proposal Draft](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-09)
 
 Week 9 Notes:
-This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
+This week, I explored the Firebase tutorials, like this one from [Kodeco to create a chat app](https://www.kodeco.com/22067733-firebase-tutorial-real-time-chat). However, I was running into issues with the app building and running on my phone, but only a black screen when I open the app. Despite the issues testing the Firebase app, I was able to familiarize myself with the Firebase console. I also made a branch to MoLobby app to customize the app experience and see how Firebase works in a functional app.
+
+In regards to my final project proposal, I would like to work on an app related to food, maybe compiling a personal collection of favorite foods and/or restaurants.
