@@ -69,4 +69,6 @@ I did the tutorial to get started with Cloud Firestore. The tutorial was pretty 
 
 <img width="248" alt="Screenshot 2023-11-08 at 6 09 35 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/98909098/17a3894c-048a-44da-a83f-bb5a7b51f7dd">
 
+[Week 09](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%209)
+
 
