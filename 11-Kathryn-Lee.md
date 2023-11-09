@@ -54,3 +54,8 @@ I focused on [Fruta](https://developer.apple.com/documentation/swiftui/food_truc
 
 ***
 Exploring these apps and editing the code to see how the changes reflect in the app helped me more deeply understand how Swift can be used in different apps building off of a basic template.
+
+[Week 09 Firebase + MoLobby + Final Project Proposal Draft](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-09)
+
+Week 9 Notes:
+This week, I focused on exploring tutorials and demos to seriously begin brainstorming final project ideas.
