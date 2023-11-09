@@ -2,7 +2,7 @@
 
 # 09 Homework
 ## 9.1 Google Firebase & Video Background
-This week I went to Professor's office hour to setup my firebase database app and also wrote a little pipeline to set a video in the background. <br>
+This week I went to Professor's office hour to setup my firebase database app and also wrote a little pipeline to set a video in the background. However, I do receive an email saying that google api key is exposed on github. <br>
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/flower.gif" width="30%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/avatar.gif" width="30%">
 
