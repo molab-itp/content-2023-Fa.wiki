@@ -66,6 +66,7 @@
 - Nora -- [week 7](https://github.com/Norahoo/molab-2023/tree/main/week%207/Photopicker)
 - Emily -- [week 7](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
 - Evelyn -- [Week 07](https://github.com/Minlync/molab-2023-evelyn/tree/main/week7)
+- Clarissa -- [Week 07](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%207)
 
 ## Week 06 Homework
 
