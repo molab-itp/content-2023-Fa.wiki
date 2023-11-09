@@ -58,7 +58,11 @@ I was able to get multiple audio clips to start playing simultaneously! Now that
 ![](https://github.com/emikee/molab-2023-emily/blob/main/week%2007/Screenshot%202023-10-26%20at%209.15.29%20AM.png)
 
 # Week 08
-## 7.2 Homework
+## 8.1 Homework
 ### a. Study / Relax App
 I started implementing the UI and implemented a nice slider interaction. I'm trying to figure out why the corners of the rectangle round when I press on it. I can't find the reference in the code! I also want the audio to play automatically on load or even better, play for the first time when the volume > 0 and pause when the volume = 0. At the moment, I need to have a button or else it will initiate the play function every time the volume changes. ![](https://github.com/emikee/molab-2023-emily/blob/main/week%2005/Documentation/Screenshot%202023-11-02%20at%209.10.53%20AM.png)
 
+# Week 09
+## 8.1 Homework
+### a. Study / Relax App
+I got the audio to load on appear and play whenever the volume is > 0. I also cleaned up the folder so it's a lot easier to navigate now! In addition to all of this, I also worked on importing in some new sound files to populate the app with new experiences that add to the coffee shop ambience. 
