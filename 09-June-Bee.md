@@ -3,12 +3,12 @@
 # 09 Homework
 ## 9.1 Google Firebase & Video Background
 This week I went to Professor's office hour to setup my firebase database app and also wrote a little pipeline to set a video in the background. <br>
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/mushroom.gif" width="30%">
-<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/particle.gif" width="30%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/flower.gif" width="30%">
 <img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/avatar.gif" width="30%">
 
 ## Sharing App Setup 
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/mushroom.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/particle.gif" width="30%">
 
 # 08 Homework
 ## 8.1 Accessing data in AR Space & Problems with updating.
