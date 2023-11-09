@@ -22,7 +22,7 @@
 - Erika -- [Week 09](https://github.com/erikaen/molab-2023/tree/main/Week%2009%20Firebase)
 - Clarissa -- [Week 09](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%209)
 - Kennon -- [Week 09](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%209%20-%20FIREBASEW)
-- June -- [Week 07](https://github.com/junebee66/molab-2023/tree/main/Week09/ThreeTubes)
+- June -- [Week 09](https://github.com/junebee66/molab-2023/tree/main/Week09/ThreeTubes)
 
 ## Week 08 Homework
 
@@ -32,7 +32,7 @@
 **Week 08 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week08)
-- June -- [Week 07](https://github.com/junebee66/molab-2023/tree/main/Week08/ios14ARTest)
+- June -- [Week 08](https://github.com/junebee66/molab-2023/tree/main/Week08/ios14ARTest)
 - Evelyn -- [Week 08](https://github.com/Minlync/molab-2023-evelyn/tree/main/week8/CHILI%20CHILL-APP)
 - Kathryn -- [Week 08](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-08)
 - Nora -- [Week 08](https://github.com/Norahoo/molab-2023/tree/main/week8/live%20face%20tracking)
