@@ -66,12 +66,10 @@ My final ideas:
   d. Users could select background music and customize products' colors.
   e. Including Home, Gallery, Product Details, and About Page.
   f. More ideas...
+![IMG_9400](https://github.com/molab-itp/content-2023-Fa/assets/53731774/5481a581-3e54-4609-a7b5-fb37aeebd288)
+![IMG_9402](https://github.com/molab-itp/content-2023-Fa/assets/53731774/6b855cbe-d064-4bb5-bff4-e5f1a1f438f1)
+![IMG_9404](https://github.com/molab-itp/content-2023-Fa/assets/53731774/dac19053-3469-4800-a9b4-c647d3aaf03a)
 
 
-![IMG_9400](https://github.com/molab-itp/content-2023-Fa/assets/53731774/a5269d9c-a9a6-48c9-a078-b4cfe5973d42)
-![IMG_9403](https://github.com/mol
-![IMG_9402](https://github.com/molab-itp/content-2023-Fa/assets/53731774/cae8dc9d-0a31-4fbb-b7b9-f0ada8c47bcb)
-ab-itp/content-2023-Fa/assets/53731774/6ade1082-c021-4319-9f08-da2ed9748087)
-![IMG_9404](https://github.com/molab-itp/content-2023-Fa/assets/53731774/7f6115db-f457-42e3-b9b9-58501e098a87)
 
 
