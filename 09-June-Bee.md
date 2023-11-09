@@ -1,5 +1,15 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
+# 09 Homework
+## 9.1 Google Firebase & Video Background
+This week I went to Professor's office hour to setup my firebase database app and also wrote a little pipeline to set a video in the background.
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/mushroom.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/particle.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/flower.gif" width="30%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week09/source/avatar.gif" width="30%">
+
+## Sharing App Setup 
+
 # 08 Homework
 ## 8.1 Accessing data in AR Space & Problems with updating.
 This week I finally was able to access the image texture node in AR space and pass the ui image as image data into that space. I watched this [YouTube tutorial](https://youtu.be/xVG1FdBT-5k?si=eMp4VuE0LhYg0PPD) to find a work around. However, I couldn't find a better way to update the AR sphere texture other than updating (reconstructing) the entire AR view. Another problem was that I couldn't update the second image generation and make the prompt input box be as wide as the screen. <br>
