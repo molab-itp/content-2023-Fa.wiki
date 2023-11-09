@@ -7,7 +7,7 @@
 
 **Week 10 Homework Links**
 
-- Your Name/pseudonym -- [Title of homework](Link to your homework folder week09)
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week10)
 
 - options ...
 - [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/09_multi.md#homework-week09)
