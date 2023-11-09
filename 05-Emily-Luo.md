@@ -28,5 +28,5 @@ I worked through days 11-14 of the SwiftUI tutorial. I'm feeling a bit lost, but
 For Week 4 I created a multi-screen SwiftUI app that shows you different clocks from time zones across the world. I need to work on the styling to make the app a bit more aesthetically pleasing, but this definitely gets the point across.
 
 # Week 5
-[Week 5 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift)
+[Week 5 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift) <br>
 This week I edited the world clock app I created previously to look more aesthetically pleasing.
