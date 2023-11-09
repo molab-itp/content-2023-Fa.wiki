@@ -1,6 +1,13 @@
 # Welcome to the Mobile App Development Lab 2023 Fall wiki!
 
-## Week 09 Homework
+## Week 10 Homework
+
+- options ...
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/10_multi.md#homework-week10)
+
+**Week 10 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework folder week09)
 
 - options ...
 - [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/09_multi.md#homework-week09)
@@ -8,7 +15,7 @@
 **Week 09 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week09)
-- Emily S --[Week 09](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on)/Study%20App)
+- Emily S --[Week 09](<https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on)/Study%20App>)
 - Victoria -- [Week 09](https://github.com/vliuv/molab-2023-victoria/tree/main/week09)
 - Kathryn -- [Week 09](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-09)
 - Nora -- [Week 09](https://github.com/Norahoo/molab-2023/tree/main/week%209)
@@ -34,7 +41,6 @@
 - Kaitlyn --[Week 08](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week08/Week08Data)
 - Emily --[Week 08](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
 - Adam --[Week 08](https://docs.google.com/presentation/d/1owfq8MCbBp3fODWKjfsLRZzDHFgY9UqyaXINLEBpuJo/edit#slide=id.g27c61f050af_4_0)
-
 
 ## Week 07 Homework
 
