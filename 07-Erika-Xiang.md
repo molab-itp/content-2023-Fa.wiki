@@ -53,4 +53,25 @@ For my final project, I am thinking of building an app for my product line that 
 
 # **Week 08 - Filters and Camera**
 I attempted to concentrate on capturing pictures within the app and showcasing them in a frame using UIImagePickerController, but unfortunately, I encountered difficulties with handling the captures. I'm determined to resolve this issue by next week. Additionally, I experimented with incorporating filter options using CIImage, but it seems there's an issue with the arrays I arranged. I was attempting a different approach than the demo, which caused the filters not to transition smoothly from one to another.
+Update: Fixed the filter functions.
 <img width="1014" alt="Screenshot 2023-11-02 at 8 57 39 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/cc1681e2-0346-40a2-80cb-901748dd2d13">
+
+# **Week 09 - Firebase Chat App**
+This week I built a real-time chat app based on the firebase tutorial. I added some more functions such as changing the chat background, select photo from the library using imagepicker, deleting the chat channel, and sending stickers. 
+My final ideas:
+- Building a gallery app showing my 3D printed products for my brand.
+  a. Use AR to display 3D items in a real-world camera (this may be challenging).
+  b. Displaying product photos in a slide show gallery.
+  c. As users, they could leave comments on the posts in real time.
+  d. Users could select background music and customize products' colors.
+  e. Including Home, Gallery, Product Details, and About Page.
+  f. More ideas...
+
+
+![IMG_9400](https://github.com/molab-itp/content-2023-Fa/assets/53731774/a5269d9c-a9a6-48c9-a078-b4cfe5973d42)
+![IMG_9403](https://github.com/mol
+![IMG_9402](https://github.com/molab-itp/content-2023-Fa/assets/53731774/cae8dc9d-0a31-4fbb-b7b9-f0ada8c47bcb)
+ab-itp/content-2023-Fa/assets/53731774/6ade1082-c021-4319-9f08-da2ed9748087)
+![IMG_9404](https://github.com/molab-itp/content-2023-Fa/assets/53731774/7f6115db-f457-42e3-b9b9-58501e098a87)
+
+
