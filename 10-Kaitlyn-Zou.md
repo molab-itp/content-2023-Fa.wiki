@@ -34,3 +34,6 @@ This week I continued my project from last week with reading json. I was able to
 [Week 08](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week08/Week08Data)
 This week I mostly focused on reading up on documentation and watching tutorials about color. I had a lot of trouble getting simple color picker sketches to work and color in general. I've been running into the error "type Color has no member" and cannot seem to figure out the argument. Many of the resources are a little outdated(using versions of Xcode before 14.3), so I'm thinking this may be part of the issue? I'm hoping to continue working through this and different color objects---UIColor, CGColor, Color, etc.
 
+[Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
+
+
