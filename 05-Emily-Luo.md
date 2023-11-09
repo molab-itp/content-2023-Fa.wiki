@@ -30,3 +30,5 @@ For Week 4 I created a multi-screen SwiftUI app that shows you different clocks 
 # Week 5
 [Week 5 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift) <br>
 This week I edited the world clock app I created previously to look more aesthetically pleasing.
+
+# Week 6
