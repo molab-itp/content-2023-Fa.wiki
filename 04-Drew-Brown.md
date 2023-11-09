@@ -2,14 +2,14 @@
 ## 9.1 100 Days of SwiftUI
 This week, I made it up to Day 44 in 100 Days. I worked on a Challenge I missed earlier in the program that was building a Rock, Paper, Scissors game from scratch.
 
-<img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0fe7aeb5-7960-4402-99be-4639a3eba9ea">
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0fe7aeb5-7960-4402-99be-4639a3eba9ea">
 
  
 
 I also followed videos to build a project called Moonshot. This uses `json` files to list Apollo missions and information about them.
 
-<img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f783ecbb-34b9-4140-8d20-adb07697acab">
-<img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04ee4dcd-8c91-4d4c-b2dc-0afa7a040c87">
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f783ecbb-34b9-4140-8d20-adb07697acab">
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04ee4dcd-8c91-4d4c-b2dc-0afa7a040c87">
 
 
 ## 9.2 Homework
@@ -17,7 +17,7 @@ I followed the Firebase Getting Started tutorial. This ended up being very outda
 
 For my final project, I followed a YouTube tutorial for building a basic chat app using Firebase. It is only one way so is not really usable. I could see it being transformed into a simple twitter clone potentially.
 
-<img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/2295714a-5614-4537-8bae-21945c5078b9">
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/2295714a-5614-4537-8bae-21945c5078b9">
 
 
 
