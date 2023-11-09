@@ -11,6 +11,7 @@
 - Emily S --[Week 09](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on)/Study%20App)
 - Victoria -- [Week 09](https://github.com/vliuv/molab-2023-victoria/tree/main/week09)
 - Kathryn -- [Week 09](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-09)
+- Nora -- [Week 09](https://github.com/Norahoo/molab-2023/tree/main/week%209)
 
 ## Week 08 Homework
 
