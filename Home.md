@@ -12,6 +12,7 @@
 - Victoria -- [Week 09](https://github.com/vliuv/molab-2023-victoria/tree/main/week09)
 - Kathryn -- [Week 09](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-09)
 - Nora -- [Week 09](https://github.com/Norahoo/molab-2023/tree/main/week%209)
+- Erika -- [Week 09](https://github.com/erikaen/molab-2023/tree/main/Week%2009%20Firebase)
 
 ## Week 08 Homework
 
