@@ -109,7 +109,7 @@
 - Evelyn -- [Week 05](https://github.com/Minlync/molab-2023-evelyn/tree/main/week5)
 - Clarissa -- [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
 - Merabella -- [Week 04/5](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%205)
-- Emily L -- [Week 5](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/TimeApp.swift)
+- Emily L -- [Week 5](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift)
 
 ## Week 04 Homework
 
