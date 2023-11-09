@@ -34,3 +34,6 @@ I got the random color picking code working in my playground which was awesome a
 
 [Assignment 04 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 It wouldn't build. I didn't finish debugging because I got too frustrated🥲
+
+##Final Project Proposal
+I have two final project ideas. The first is the one I started this class with, which was to make an app that observes color values and allows users to create diaries based on the colors they store in the app. The other idea is to make an app that connects to Apple Music and plays some sort of visual based on the song you’re streaming.
