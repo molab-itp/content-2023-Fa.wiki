@@ -3,7 +3,7 @@ Hi! I am Nora, currently a sophomore at Gallatin, which means my major is undeci
 
 ## Week1
 ### 100 Days of Swift 1-5:
-I spent 15-30 minutes every day on learning one segment. Since it is the first week, the content is pretty simple and easy to understand. This is the first time I got in touch with Swift (Okay I didn't know that there is a programming language called Swift, bad for me). I found it is very like Python, maybe all the languages share common somehow. I love how it makes the meaning of orders easier to get.
+I spent 15-30 minutes every day learning one segment. Since it is the first week, the content is pretty simple and easy to understand. This is the first time I got in touch with Swift (Okay I didn't know that there is a programming language called Swift, bad for me). I found it is very similar to Python, maybe all the languages share common somehow. I love how it makes the meaning of orders easier to get.
 ### Text Art:
 I didn't really do the text art until the week2, because I was confused about what is text art. And then I know this is how to use for-loops to create images based on symbols
 
@@ -16,7 +16,7 @@ I started by looking into creating animals(or creatures), and this is a dragon. 
 <img width="494" alt="截屏2023-10-28 下午3 09 59" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/4557ac9a-8473-4f73-a03b-ad3d6c6f1c49">
 
 ### UI Rendered Image
-This task is to import UIKit and URL string to make images. It also includes the cropping and defining the size of the image. When I see the sample in class, which is how 4 images are integrated into one image. I was thinking about imitating the famous artwork by Andy Warhol to create a four-box-grid for Marilyn Monroe. This is a 1024*1024 image.
+This task is to import UIKit and URL string to make images. It also includes the cropping and defining the size of the image. When I see the sample in class, which is how 4 images are integrated into one image. I was thinking about imitating the famous artwork by Andy Warhol to create a four-box grid for Marilyn Monroe. This is a 1024*1024 image.
 
 ![mm](https://github.com/molab-itp/content-2023-Fa/assets/144298362/2c7c897d-ff5f-46d0-8d7d-5844d759f229)
 
@@ -34,9 +34,9 @@ I also learned about how to separate pages or multi-screen for the app. I think 
 ## Week 4
 This week, I tried to mimic Apple Music to design the audio project, and this is the resource I found! (https://github.com/eyhdev/SwiftUI-Play-Audio-With-AVAudio-Player)
 
-However, I was stuck by two problems, one is that the music can not be continuous when there are multi screens. For example, if I open another new page, the music will stop. I guess I need to utilize a stronger control order for the music. I found some problems like navigation and so forth. Another problem is that I have to figure out what I can do with the list of audio materials because it currently can only play one song.
+However, I was stuck by two problems, one is that the music can not be continuous when there are multi-screens. For example, if I open another new page, the music will stop. I guess I need to utilize a stronger control order for the music. I found some problems like navigation and so forth. Another problem is that I have to figure out what I can do with the list of audio materials because it currently can only play one song.
 
-For the visual design part, the structure is based on Apple Music, with the record cover in the middle of the page, and there is a timer to present the time. (The song is from one of my favourite movies-Fargo)
+For the visual design part, the structure is based on Apple Music, with the record cover in the middle of the page, and there is a timer to present the time. (The song is from one of my favorite movies-Fargo)
 ![3](https://github.com/molab-itp/content-2023-Fa/assets/144298362/fe190a06-e4b3-4131-87aa-31d0beb83066)
 
 Also, I used the navigation link in the ContentView for users to navigate through their destination.
@@ -56,4 +56,14 @@ The contents became more and more complicated. Inspired by FaceMesh and ins filt
 ![OIP vAlxPEFQVsMz3JmJlD0CjAHaEK](https://github.com/molab-itp/content-2023-Fa/assets/144298362/92985052-0bdc-48d1-a10c-8a81d2c64f35)
 
 My plan next week is to look into motion tracking to design some trivia filters on Instagram and interactive games.
+
+## week 9
+Learning using the Firebase
+following the tutorials to create the Fire Cards.
+Problems met: 
+1. At first, there was one failure like no consent here.-- fixed by updating the newest version of the Firestore  dependency package
+2. Can not operate still since it said there was no info-plist.-- fixed by changing the name of file (because I had accidentally changed the name before, so I was just changing it back.)
+<img width="320" alt="截屏2023-11-09 上午9 14 04" src="https://github.com/molab-itp/content-2023-Fa/assets/144298362/c3c02f26-4f45-4819-84d1-0c634f529bdf">
+
+
 
