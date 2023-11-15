@@ -35,5 +35,18 @@ This week I continued my project from last week with reading json. I was able to
 This week I mostly focused on reading up on documentation and watching tutorials about color. I had a lot of trouble getting simple color picker sketches to work and color in general. I've been running into the error "type Color has no member" and cannot seem to figure out the argument. Many of the resources are a little outdated(using versions of Xcode before 14.3), so I'm thinking this may be part of the issue? I'm hoping to continue working through this and different color objects---UIColor, CGColor, Color, etc.
 
 [Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
+This week I continued working on my color app. I found and imported another color json file with color names + hex values. I fixed my issue from last week(redeclaration of the built in Color function) and was able to successfully pull all the json data into a list with navigation links. I also started thinking ahead in terms of features I want to add for my final. 
+
+Week 10
+
+Final Project Proposal: Color Palette App
+
+A convenient app to keep track of 
+
+Features: 
+-Browse through different colors, learn about color origins, values, complements, etc.
+-Create color palettes and save them to your personal library
+-Browse through randomly generated color palettes(allow user to customize size of palette?). Implement a swipe left or right functionality to save to your personal library
+-Random color of the day: users will be able to learn all about a new color and its history every day
 
 
