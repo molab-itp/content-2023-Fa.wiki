@@ -9,7 +9,7 @@ For my final project, I want to make an app similar to an app called *muze*. Muz
 
 Users can position messages anywhere on the canvas and upload images, gifs, and draw to express themselves more freely.
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">you can pre-order this revolutionary new product with the link in our bio <a href="https://t.co/CDxWoaLNIs">pic.twitter.com/CDxWoaLNIs</a></p>&mdash; muze (@muzechat) <a href="https://twitter.com/muzechat/status/1429492485529735168?ref_src=twsrc%5Etfw">August 22, 2021</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+> The end result looks nothing like your standard messaging conversation, where back-and-forth chat bubbles are interspersed with the occasional photo, video or link. Instead, a chat in Muze looks like some sort of collaborative art project — a collage of ideas, a meme board or perhaps a sketchpad, depending on how you use the app.
 
 ## 09 Homework
 ### 9.1: 100 Days of SwiftUI
