@@ -32,9 +32,11 @@ This week I mostly worked through the [Hacking with Swift tutorial series](https
 This week I continued my project from last week with reading json. I was able to pull data from a colors json file and display it in a navigation stack. I had a bit of issues using fill() with custom colors. I also experimented with image slideshows using this [demo code](https://github.com/Mahdimm/Image-Slider-SwiftUI)
 
 [Week 08](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week08/Week08Data)
+
 This week I mostly focused on reading up on documentation and watching tutorials about color. I had a lot of trouble getting simple color picker sketches to work and color in general. I've been running into the error "type Color has no member" and cannot seem to figure out the argument. Many of the resources are a little outdated(using versions of Xcode before 14.3), so I'm thinking this may be part of the issue? I'm hoping to continue working through this and different color objects---UIColor, CGColor, Color, etc.
 
 [Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
+
 This week I continued working on my color app. I found and imported another color json file with color names + hex values. I fixed my issue from last week(redeclaration of the built in Color function) and was able to successfully pull all the json data into a list with navigation links. I also started thinking ahead in terms of features I want to add for my final. 
 
 Week 10
