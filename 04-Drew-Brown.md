@@ -9,7 +9,9 @@ For my final project, I want to make an app similar to an app called *muze*. Muz
 
 Users can position messages anywhere on the canvas and upload images, gifs, and draw to express themselves more freely.
 
-> The end result looks nothing like your standard messaging conversation, where back-and-forth chat bubbles are interspersed with the occasional photo, video or link. Instead, a chat in Muze looks like some sort of collaborative art project — a collage of ideas, a meme board or perhaps a sketchpad, depending on how you use the app.
+> "The end result looks nothing like your standard messaging conversation, where back-and-forth chat bubbles are interspersed with the occasional photo, video or link. Instead, a chat in Muze looks like some sort of collaborative art project — a collage of ideas, a meme board or perhaps a sketchpad, depending on how you use the app." [Source](https://techcrunch.com/2020/08/25/muze-redesigns-mobile-messaging-as-a-free-form-canvas-for-creativity/)
+
+I am not expecting to get nearly as close to the final Muze app as possible but would be happy with a project where users can collaborate on a canvas together by uploading images and being able to position them wherever they wish. I will need to dig more into Firebase to learn the specifics of how these functions work. 
 
 ## 09 Homework
 ### 9.1: 100 Days of SwiftUI
