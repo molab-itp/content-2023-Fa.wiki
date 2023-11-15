@@ -41,12 +41,16 @@ Week 10
 
 Final Project Proposal: Color Palette App
 
-A convenient app to keep track of 
+An app to keep track of your favorite colors + color palettes while also getting to learn about color origins and history!
 
 Features: 
+
 -Browse through different colors, learn about color origins, values, complements, etc.
+
 -Create color palettes and save them to your personal library
+
 -Browse through randomly generated color palettes(allow user to customize size of palette?). Implement a swipe left or right functionality to save to your personal library
+
 -Random color of the day: users will be able to learn all about a new color and its history every day
 
 
