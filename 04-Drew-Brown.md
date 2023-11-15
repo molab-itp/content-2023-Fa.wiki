@@ -1,5 +1,5 @@
-# 09 Homework
-## 9.1 100 Days of SwiftUI
+## 09 Homework
+9.1 100 Days of SwiftUI
 This week, I made it up to Day 44 in 100 Days. I worked on a Challenge I missed earlier in the program that was building a Rock, Paper, Scissors game from scratch.
 
 <img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0fe7aeb5-7960-4402-99be-4639a3eba9ea">
