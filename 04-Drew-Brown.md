@@ -1,5 +1,6 @@
 ## 09 Homework
-9.1 100 Days of SwiftUI
+### 9.1: 100 Days of SwiftUI
+
 This week, I made it up to Day 44 in 100 Days. I worked on a Challenge I missed earlier in the program that was building a Rock, Paper, Scissors game from scratch.
 
 <img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0fe7aeb5-7960-4402-99be-4639a3eba9ea">
@@ -9,10 +10,11 @@ This week, I made it up to Day 44 in 100 Days. I worked on a Challenge I missed 
 I also followed videos to build a project called Moonshot. This uses `json` files to list Apollo missions and information about them.
 
 <img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f783ecbb-34b9-4140-8d20-adb07697acab">
-<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04ee4dcd-8c91-4d4c-b2dc-0afa7a040c87">
+<img width="150" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04ee4dcd-8c91-4d4c-b2dc-0afa7a040c87"><br>
 
 
-## 9.2 Homework
+### 9.2: Class Homework
+
 I followed the Firebase Getting Started tutorial. This ended up being very outdated and took a lot of tinkering to get updated to the current version of Firebase. I got the Firecards app working eventually!
 
 For my final project, I followed a YouTube tutorial for building a basic chat app using Firebase. It is only one way so is not really usable. I could see it being transformed into a simple twitter clone potentially.
@@ -21,13 +23,13 @@ For my final project, I followed a YouTube tutorial for building a basic chat ap
 <img height="325" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/816d0b4f-559f-4615-b3b5-df184d99fb7f">
 
 
-# 08 Homework
-## 8.1 100 Days of SwiftUI
+## 08 Homework
+### 8.1: 100 Days of SwiftUI
 This week, I made it up to Day 37 in 100 Days, building a project called iExpense. This allows users to add items to a list from a sheet, have them stored locally on their phone, and delete items from a list.
 
 <img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/7d45e45c-a60a-4b0e-9527-3d374fcaa0e4">
 
-## 8.2 Object Detection
+### 8.2: Object Detection
 I followed two tutorials to make an object detection app using a prebuilt ML Vision Model from Apple. The tutorials were pretty technical and difficult to follow. I understand what each function does but not exactly how the code accomplishes that. 
 
 [Tutorial 1 - Camera Feed](https://www.neuralception.com/detection-app-tutorial-camera-feed/) <br>
@@ -36,23 +38,23 @@ I followed two tutorials to make an object detection app using a prebuilt ML Vis
 
 <img width="250" alt="iExpense" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/baf80cfe-0aaa-4d60-9202-ff256bd02db0">
 
-# 07 Homework
-## 7.1 100 Days of SwiftUI
+## 07 Homework
+### 7.1: 100 Days of SwiftUI
 This week I made it to up to Day 33 in 100 Days. I built an app called Word Scramble that loads a json file from the app bundle to randomly select a word to display. The user then has to create as many words as they can using the letters from that root word. We used a `UITextChecker` to implement spell check into the responses.
 
 [Word Scramble Repo](https://github.com/andrewicus2/molab-2023-drew/tree/main/week07/WordScramble)
 
-## 7.2 Homework
+### 7.2: Homework
 For the homework this week, I wanted to build an from HBO's Silicon Valley called SeeFood. The app was supposed to be "Shazam for Food" but only was able to detect either "Hot Dog" or "Not Hot Dog." More information [here](https://silicon-valley.fandom.com/wiki/SeeFood).
 
 I trained a CoreML Vision model using 200 images pulled from Google Images. It took a while to figure out how to integrate the Vision model into XCode. I tried a bunch of different tutorials only to find out that Vision ML models only run correctly on actual devices and not in the simulator. So, running it on my phone worked!
 
-### V1 - Identifying a pre-loaded image
+**V1 - Identifying a pre-loaded image**
+
 [Main Tutorial Used](https://www.youtube.com/watch?v=6_k0kXhRajo)
 
+
 Pre-Loaded Image:
-
-
 
 
 <img width="250" alt="HotDog1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/ec19397a-c84c-4334-b5c8-d155df7af016">
@@ -63,40 +65,42 @@ ML Running on device:
 
 <img width="250" alt="V1 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/633b8bb1-1c21-4ebe-9189-510516795970">
 
-### V2 - Identifying from an image randomly chosen from an array
+**V2 - Identifying from an image randomly chosen from an array**
+
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/da04f74e-c19b-4999-ae4b-82910e1a273b">
 
-### V3 - Allowing user to upload images
+**V3 - Allowing user to upload images**
+
 Built using code from [this tutorial](https://www.hackingwithswift.com/quick-start/swiftui/how-to-let-users-select-pictures-using-photospicker)
 
 
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0d6c1af2-8683-4658-b108-a3c7aa8d41be">
 
-### Final - UI Elements copied from show
+**Final - UI Elements replicated from show**
 
-**Show Screenshots** <br>
+Show Screenshots <br>
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/1cf96df5-219b-47a1-876c-e4f491afe49a">
 <img width="400" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/749073ba-be8b-40aa-b80a-a607cdb470dd">
 <img width="400" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/b681853d-16d4-44d0-a1c2-e05ea0dc1e2c">
 <br>
 
-**My Version** <br>
+My Version <br>
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/12ad6e23-d5f3-40e3-b2a2-82de8213887e">
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/04009ca2-c7dc-4b48-ae06-8b79a6549184">
 <img width="250" alt="V2 SeeFood" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/caaedc6d-d95a-44ab-b372-ebc04acdf279">
 
-### Next Steps
+**Next Steps**
 * Use user's camera to live capture photos
 * Add a processing animation [Like this](https://github.com/molab-itp/content-2023-Fa/assets/76884812/df986bca-4787-465c-bf95-9866f1df0d89)
 * Refine Vision model
 
-# 06 Homework
-## 6.1 100 Days of SwiftUI
+## 06 Homework
+# 6.1: 100 Days of SwiftUI
 This week I made it up to Day 29 in 100 Days. I built an app called "Better Rest" that uses Apple's Create ML to predict what time a user should go to bed based on desired wake up time, amount of sleep, and cups of coffee. The ML model was trained using a provided data set of 10,000 combinations. I was surprised at how easy it was to get this set up. I think it could be interesting to use it on a final project.
 
 [Better Rest Repo](https://github.com/andrewicus2/molab-2023-drew/tree/main/week06/BetterRest)
 
-## 6.2 Homework
+# 6.2: Homework
 For the homework this week, I went back to my Guess the Flag app. I added App Storage to store a high score, previous attempt score, and whether or not the user has played the game before. In the future, I want to use animations to animate the color of the score (based on whether you get the question right or wrong) and add json to store historical score information.
 
 [Guess the Flag](https://github.com/andrewicus2/molab-2023-drew/tree/main/week06/NewGuessTheFlag)
@@ -106,11 +110,11 @@ For the homework this week, I went back to my Guess the Flag app. I added App St
 <img width="250" alt="Screenshot 2023-10-19 at 9 04 21 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/dc85ad31-48dc-485d-8005-22510563a78c">
 
 
-# 05 Homework
-## 5.1 100 Days of SwiftUI
+## 05 Homework
+### 5.1: 100 Days of SwiftUI
 This week I made it up to Day 21 in 100 Days. I was planning to do more, but my MacBook broke down. The Genius Bar was unable to fix it and so it has been shipped off for repair! In the meantime, I tried using a Bobst Loaner (wouldn't let me install Xcode) and then a laptop from the ER (had an old version of Xcode - 11.7).
 
-## 5.2 Homework
+#### 5.2: Homework
 I did my best to create a multi-page app in the older version of Xcode. I found a lot of the syntax to be different and the error handling was much less helpful. Despite this, I was still able to put together a working, multi-page app. The app has three pages:
 1. About Me
 2. Projects list
@@ -132,8 +136,8 @@ My Goal was to allow users to edit the Device Name and have that change displaye
 
 
 
-# 04 Homework
-## 4.1 Swift Fundamentals
+## 04 Homework
+### 4.1: Swift Fundamentals
 This week I completed the LinkedIn Learning course. The last chapter covered enums, protocols, extensions, and error handling.
 
 
@@ -146,7 +150,7 @@ I also completed Days 16-19 of 100 days of SwiftUI, which I found very helpful. 
 <img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/22abb64b-a86d-407f-aa77-7d1cd1d92b19' width='200'>
 
 
-## 4.2 App Involving Time
+### 4.2: App Involving Time
 I followed [this tutorial](https://www.youtube.com/watch?v=NAsQCNpodPI&ab_channel=Indently) to try and understand more about how time works in SwiftUI. I was able to follow along but got stuck when it came to editing the code to work for my laundry timer app. I wanted two default timers that I can easily switch between for timing my laundry. I couldn't get it to work using the code form the tutorial but got a basic version working with the sample code from class.
 
 <img src='https://github.com/molab-itp/content-2023-Fa/assets/76884812/dca7751a-1e79-4288-9548-9e099b9f9903' width='200'>
@@ -154,11 +158,11 @@ I followed [this tutorial](https://www.youtube.com/watch?v=NAsQCNpodPI&ab_channe
 
 
 
-# 03 Homework
-## 3.1 Swift Fundamentals
+## 03 Homework
+### 3.1: Swift Fundamentals
 I am almost done with the LinkedIn Learning course on Swift fundamentals with one chapter left. I followed the [WWDC 2019 Introducing SwiftUI: Building Your First App](https://developer.apple.com/videos/play/wwdc2019/204/) for as long as I could and the [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) up until *Handling User Input*. I found the tutorials useful, but they got very confusing, very fast. Once MapKit was used and the json file was implemented, I got a little lost.
 
-## 3.2 Swift UI
+### 3.2: Swift UI
 For the assignment, this week, I tried to emulate the example code given to us in UIRender-Playgound. It took me a long time to figure out how to get the canvas working in SwiftUI. From what I could tell, it's a relatively new feature(?) I was able to get a little project working that uses random numbers and arrays. I played around with using `TabView` as well.
 
 I had some trouble with things not working how I expected in Swift. For example, in the `Broken Image` view in my project, I can't figure out why the image won't update. Does SwiftUI only draw the screen once? How do you update something or play animations?
@@ -170,11 +174,11 @@ I had some trouble with things not working how I expected in Swift. For example,
 
 
 
-# 02 Homework
-## 2.1 Swift Fundamentals
+## 02 Homework
+### 2.1: Swift Fundamentals
 This week, I continued with the LinkedIn learning course. I made it through Chapter 6, which was on classes, functions, and structs.
 
-## 2.2 UI Render
+### 2.2: UI Render
 I played around with various different UI Render playgrounds. These are my main questions:
 * How can you edit more font styling options?
 * How can you draw more complex shapes? (Like a rectangle with rounded corners)
@@ -183,8 +187,8 @@ I played around with various different UI Render playgrounds. These are my main 
 * How can you render gifs?
 
 
-# 01 Homework
-## 1.1 Swift Fundamentals
+## 01 Homework
+### 1.1: Swift Fundamentals
 I used the LinkedIn learning course titled "Swift 5 Essential Training." I have spent around 5 hours on the course and have progressed through 5 out of the 7 total topics. 
 
 Some topics the course covered:
@@ -196,7 +200,7 @@ Some topics the course covered:
 
 While I now have been exposed to all of these topics I need to start working on actual projects to figure out how they are practically used.
 
-## 1.2 Text Art Playground
+### 1.2: Text Art Playground
 * demonstrate use of variables, for-loops, and functions
 * store the playground in your classwork repo and update
 
@@ -231,7 +235,7 @@ Consists of 49 cells\
 ░░▓▓▒▒░░▒▒▓▓░░\
 ▓▓▒▒░░▓▓░░▒▒▓▓
 
-# 01 Class Post
+## 01 Class Post
 
 In this class, I am interested in learning Swift and exploring the relationship between design and development. 
 
