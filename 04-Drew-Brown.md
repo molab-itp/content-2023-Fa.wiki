@@ -17,7 +17,7 @@ I am not expecting to get nearly as close to the final Muze app as possible but 
 
 **Key Features**
 
-1. **Collaborative Canvas** - A canvas where users can get on the app and add images to a canvas together
+1. **Collaborative Canvas** - A canvas where users can authenticate and join a canvas
 2. **Uploading Images** - Users should be able to choose images from their camera roll to add to the canvas
 3. **Drawing** - Users should be able to use a pen tool to draw on the canvas
 4. **Messaging** - Users should be able to send messages to the canvas
