@@ -39,7 +39,7 @@ This week I mostly focused on reading up on documentation and watching tutorials
 
 This week I continued working on my color app. I found and imported another color json file with color names + hex values. I fixed my issue from last week(redeclaration of the built in Color function) and was able to successfully pull all the json data into a list with navigation links. I also started thinking ahead in terms of features I want to add for my final. 
 
-Week 10
+[Week 10](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
 
 Final Project Proposal: Color Palette App
 
@@ -50,6 +50,8 @@ Features:
 -Browse through different colors, learn about color origins, values, complements, etc.
 
 -Create color palettes and save them to your personal library
+
+-Insert a photo to extract a 5 color color palette
 
 -Browse through randomly generated color palettes(allow user to customize size of palette?). Implement a swipe left or right functionality to save to your personal library
 
