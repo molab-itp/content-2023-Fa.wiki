@@ -151,11 +151,7 @@ For adding the icons in the Menu page, i added a function
  
 <img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9714b500-6ba0-47b0-8d9f-394f81b5d177">
 
-The provided code snippet is a Swift function named imageForRestriction, which is designed to return an Image
 
-
-
-<img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/05d74243-7a22-41e0-8a61-5fb0282193ec">
 
 And for fix the navigation bar and navigation problem, I used the tabview function to create a  new main view and link each page.
 import
