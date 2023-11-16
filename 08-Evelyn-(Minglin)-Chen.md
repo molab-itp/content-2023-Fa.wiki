@@ -147,13 +147,38 @@ Added and modified the JSON database for my menu page.
 
 <img width="882" alt="Screenshot 2023-11-15 at 9 32 11 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/dac6d2a8-d093-4ea7-a803-3c6f6eac7872"> 
 and set different strings in each category in the for loop function. Added icons and thumbnails for each item.
+For adding the icons in the Menu page, i added a function 
+{
+ private func imageForRestriction(_ restriction: String) -> Image {
+        switch restriction {
+        case "H":
+            return Image("halalIcon")
+        case "G":
+            return Image("glutenFreeIcon")
+        case "V":
+            return Image("vegan")
+        case "S":
+            return Image("hot")
+        case"C":
+            return Image("cold")
+        default:
+            return Image(systemName: "questionmark.circle") // Placeholder for unknown restrictions
+        }
+    }
+}
+} 
+<img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9714b500-6ba0-47b0-8d9f-394f81b5d177">
+
+The provided code snippet is a Swift function named imageForRestriction, which is designed to return an Image
 
 
 
 <img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/05d74243-7a22-41e0-8a61-5fb0282193ec">
 
 And for fix the navigation bar and navigation problem, I used the tabview function to create a  new main view and link each page.
-import SwiftUI
+import
+<img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9a9bea12-003d-41d0-86ca-2cef9036af63">
+ SwiftUI
 
 struct MainView: View {
     var body: some View {
@@ -178,4 +203,7 @@ struct MainView: View {
     }
 
 <img width="558" alt="Screenshot 2023-11-15 at 9 40 02 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/a47429df-8741-4883-8560-25ce45adcb70">
+New Problems need to fix. Every time when i add OrderView into MainView, it always crashed
+<img width="963" alt="Screenshot 2023-11-15 at 9 42 57 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/413e1a36-2ce9-456e-84a0-acae10765049">
+
 
