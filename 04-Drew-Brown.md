@@ -1,3 +1,9 @@
+## 10 In Class
+### Final Project Proposal Feedback
+- Excited to use app
+- Seems like a lot, will be interesting to see how far I get
+
+
 ## 10 Homework
 ### 10.1: 100 Days of SwiftUI
 This week, I made it up to Day 49 in 100 Days. I worked through Navigation tutorials that demonstrated how to use `.navigationDestination` for more efficient navigation presentation. This is also walked through how to customize items in the toolbar and `NavigationPath`. This also involved updating the iExpense app to use some of the new features. I missed some of the milestone challenges throughout the course so will go back this coming week and finish those up.
