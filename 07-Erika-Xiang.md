@@ -124,6 +124,10 @@ The objective of this project is to create a visually stunning and interactive g
    - Implement a clean and intuitive user interface using SwiftUI or UIKit.
    - Regularly test the app on various iOS devices to ensure compatibility.
 
+![prokectxd](https://github.com/molab-itp/content-2023-Fa/assets/53731774/77b8e319-1274-4791-aa0e-6dca820c6ece)
+![IMG_9708](https://github.com/molab-itp/content-2023-Fa/assets/53731774/9bd8f3b3-71a1-4d04-bb2a-0c81d74e77bb)
+
+
 **Feedback:** Have to cut down the workload and make sure the features are working. Finish the UIKit and Firebase parts first, and see if have time for the ARKit.
 
 
