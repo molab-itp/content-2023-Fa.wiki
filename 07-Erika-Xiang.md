@@ -73,6 +73,57 @@ My final ideas:
 ![IMG_9402](https://github.com/molab-itp/content-2023-Fa/assets/53731774/6b855cbe-d064-4bb5-bff4-e5f1a1f438f1)
 ![IMG_9404](https://github.com/molab-itp/content-2023-Fa/assets/53731774/dac19053-3469-4800-a9b4-c647d3aaf03a)
 
+# **Week 10 - Final Project Proposal**
+
+P.S. Probably not going to finish all of the features but I will continue develop throughout my career period.
+
+**Project Proposal: 3D Printed Products Gallery App**
+
+**Objective:**
+The objective of this project is to create a visually stunning and interactive gallery app to showcase my brand's 3D printed products. The app will leverage Swift code to implement features such as augmented reality (AR) display, a slide show gallery, real-time comments, and customization options.
+
+**Key Features:**
+1. **AR Display (Challenging Feature):**
+   - Utilize ARKit in Swift to implement augmented reality features.
+   - Allow users to view 3D printed products in real-world environments through the device's camera.
+   - Implement realistic scaling, rotation, and placement of 3D models in the AR space.
+
+2. **Slide Show Gallery:**
+   - Create a visually appealing gallery section to display product photos.
+   - Implement swipe gestures for easy navigation between images.
+   - Optimize image loading and caching for a smooth user experience.
+
+3. **Real-Time Comments:**
+   - Enable users to leave comments on product posts in real-time.
+   - Implement a user-friendly comment section with features like user avatars, timestamps, and comment moderation.
+
+4. **Customization Options:**
+   - Allow users to customize product colors within the app.
+   - Implement a color picker interface for selecting and previewing different color options.
+   - Ensure that customizations are visually reflected in both the AR display and gallery images.
+
+5. **Background Music Selection:**
+   - Integrate a music player feature that lets users choose background music.
+   - Include a selection of pre-installed tracks and the option for users to upload their own music.
+   - Implement volume controls and the ability to play/pause music.
+
+6. **App Pages:**
+   - **Home Page:** Introduction to the brand and app overview.
+   - **Gallery Page:** Displaying 3D printed products in both AR and a slide show.
+   - **Product Details Page:** Providing detailed information about each product.
+   - **About Page:** Offering information about the brand, its values, and the 3D printing process.
+
+7. **Additional Ideas:**
+   - Implement a search functionality for users to easily find specific products.
+   - Include social media sharing options to increase brand visibility.
+   - Integrate analytics to track user engagement and popular products.
+
+**Development Approach:**
+   - Utilize Swift and Xcode for iOS app development.
+   - Leverage ARKit for augmented reality features.
+   - Implement a clean and intuitive user interface using SwiftUI or UIKit.
+   - Regularly test the app on various iOS devices to ensure compatibility.
+
 
 
 
