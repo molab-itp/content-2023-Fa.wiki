@@ -61,3 +61,8 @@ Week 9 Notes:
 This week, I explored the Firebase tutorials, like this one from [Kodeco to create a chat app](https://www.kodeco.com/22067733-firebase-tutorial-real-time-chat). However, I was running into issues with the app building and running on my phone, but only a black screen when I open the app. Despite the issues testing the Firebase app, I was able to familiarize myself with the Firebase console. I also made a branch to MoLobby app to customize the app experience and see how Firebase works in a functional app.
 
 In regards to my final project proposal, I would like to work on an app related to food, maybe compiling a personal collection of favorite foods and/or restaurants.
+
+[Week 10 Final Project Proposal + Core Data Practice](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Week-10)
+
+[Figma Mockup](https://www.figma.com/file/gvD24OCpvqQCS5vGyDJxn5/earthquake-shakedown-framework?type=design&mode=design&t=Noc3nk4BQKx4G6xr-1)
+For my final project, I will be working on creating an app based on a mockup I developed in UX Design last semester. Earthquake Shakedown is an app aimed at creating a solution for more effective earthquake preparedness education in schools across the nation, university students could be better equipped to react to a potential natural disaster. By educating students with resources about earthquake safety, individuals may feel more confident in reacting to a crisis. The app, built on Swift, would allow users to log in and out of an account, customize their profile, learn about earthquake safety, and track recent earthquakes. 
