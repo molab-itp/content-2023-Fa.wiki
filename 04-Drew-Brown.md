@@ -16,6 +16,8 @@ For my final project, I want to make an app similar to an app called *muze*. Muz
 
 <img width="80%" alt="Muze Chat Images" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f905a6cf-802b-4dc7-a484-98e447dbf51c">
 
+[TikTok Link](https://www.tiktok.com/@getmuze)
+
 Users can position messages anywhere on the canvas and upload images, gifs, and draw to express themselves more freely.
 
 > "The end result looks nothing like your standard messaging conversation, where back-and-forth chat bubbles are interspersed with the occasional photo, video or link. Instead, a chat in Muze looks like some sort of collaborative art project — a collage of ideas, a meme board or perhaps a sketchpad, depending on how you use the app." [Source](https://techcrunch.com/2020/08/25/muze-redesigns-mobile-messaging-as-a-free-form-canvas-for-creativity/)
