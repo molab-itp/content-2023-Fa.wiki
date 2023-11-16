@@ -35,5 +35,8 @@ I got the random color picking code working in my playground which was awesome a
 [Assignment 04 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 It wouldn't build. I didn't finish debugging because I got too frustrated🥲
 
+[Assignment 10 Final Project Proposal:]()
+I want to make an app that take the Apple Music MusicKit API and allows users to see their streaming habits over a certain period of time. I kind of want to make something like Reciptify or Airbuds for apple music. I'm tired of Spotify people having all of the fun LOL. I want to use the ChipsJSON sample app to build my project, mainly the ability to store the user info in JSON so that they can refer to it. I think incorporating the Firebase Certification and storage functionality makes the most sense. Ideally, the user would open my app, get some sort of information about their streaming habits, save the image to their photo gallery, and then exit the app. If I can, I want to add functionality that links the app to social media apps like Instagram or Twitter so that it makes the step of sharing their results that much easier. Currently, I'm having issues with creating an Authenticated Token with my Developer account. This is the first step into getting the Apple Music MusicKit setup going. Once that is figured out, I will be able to make more progress with my app. 
+
 ## Final Project Proposal
 I have two final project ideas. The first is the one I started this class with, which was to make an app that observes color values and allows users to create diaries based on the colors they store in the app. The other idea is to make an app that connects to Apple Music and plays some sort of visual based on the song you’re streaming.
