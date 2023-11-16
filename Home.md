@@ -26,6 +26,7 @@
 - Drew -- [Week 10](https://github.com/andrewicus2/molab-2023-drew/tree/main/week10)
 - Clarissa -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/03-Clarissa-Pace)
 - Kaitlyn -- [Week 10](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
+- Kennon -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/12-Kennon-Cummings#week-10), [Week 10 part 2](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2010%20WeSplit)
 
 
 ## Week 09 Homework
