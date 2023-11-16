@@ -147,17 +147,22 @@ Added and modified the JSON database for my menu page.
 
 <img width="882" alt="Screenshot 2023-11-15 at 9 32 11 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/dac6d2a8-d093-4ea7-a803-3c6f6eac7872"> 
 and set different strings in each category in the for loop function. Added icons and thumbnails for each item.
-For adding the icons in the Menu page, i added a function 
- 
-<img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9714b500-6ba0-47b0-8d9f-394f81b5d177">
+For adding the icons to the Menu page, I added a   code of 
+[private func imageForRestriction(_ restriction: String) -> Image { function.]
+
+<img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/abb50a01-4fb1-4a9c-aa92-8d16094ce7b3">.So according to the Json data, so, it can separated into different case, each case indicate different value of different items and return in correctly Image's name.
+<img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/6185a860-1ab4-4305-a788-6706b6a85272">
+
+To fix the navigation bar and navigation problem, I used the tabview function to create a  new main view and link each page.
+
+New Problems need to be fixed. Every time when I add OrderView into MainView, it always crashed
 
 
+<img width="963" alt="Screenshot 2023-11-15 at 9 42 57 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/60af49e7-d6c5-470f-87fb-88c6e2d3b9a6">
 
-And for fix the navigation bar and navigation problem, I used the tabview function to create a  new main view and link each page.
-import
-<img width="636" alt="Screenshot 2023-11-15 at 9 56 15 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9a9bea12-003d-41d0-86ca-2cef9036af63">
-<img width="558" alt="Screenshot 2023-11-15 at 9 40 02 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/a47429df-8741-4883-8560-25ce45adcb70">
-New Problems need to fix. Every time when i add OrderView into MainView, it always crashed
-<img width="963" alt="Screenshot 2023-11-15 at 9 42 57 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/413e1a36-2ce9-456e-84a0-acae10765049">
+ALso, i added a new banner for the random food function.
 
+<img width="416" alt="Screenshot 2023-11-15 at 10 04 49 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/d15731be-745c-42ad-8b7e-00e3342c45c8">
+
+![Screen Recording 2023-11-15 at 10 11 10 PM](https://github.com/molab-itp/content-2023-Fa/assets/93282772/d1f2d1fb-200b-4664-96fc-b89418e2c4f4)
 
