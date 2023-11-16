@@ -15,6 +15,14 @@ Users can position messages anywhere on the canvas and upload images, gifs, and 
 
 I am not expecting to get nearly as close to the final Muze app as possible but would be happy with a project where users can collaborate on a canvas together by uploading images and being able to position them wherever they wish. I will need to dig more into Firebase to learn the specifics of how these functions work. 
 
+**Key Features**
+
+1. **Collaborative Canvas** - A canvas where users can get on the app and add images to a canvas together
+2. **Uploading Images** - Users should be able to choose images from their camera roll to add to the canvas
+3. **Drawing** - Users should be able to use a pen tool to draw on the canvas
+4. **Messaging** - Users should be able to send messages to the canvas
+5. **Editing** - Users should be able to drag and pinch images / drawings / messages to whatever size they wish
+
 ## 09 Homework
 ### 9.1: 100 Days of SwiftUI
 
