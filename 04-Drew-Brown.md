@@ -13,8 +13,6 @@ Users can position messages anywhere on the canvas and upload images, gifs, and 
 
 > "The end result looks nothing like your standard messaging conversation, where back-and-forth chat bubbles are interspersed with the occasional photo, video or link. Instead, a chat in Muze looks like some sort of collaborative art project — a collage of ideas, a meme board or perhaps a sketchpad, depending on how you use the app." [Source](https://techcrunch.com/2020/08/25/muze-redesigns-mobile-messaging-as-a-free-form-canvas-for-creativity/)
 
-I am not expecting to get nearly as close to the final Muze app as possible but would be happy with a project where users can collaborate on a canvas together by uploading images and being able to position them wherever they wish. I will need to dig more into Firebase to learn the specifics of how these functions work. 
-
 **Key Features**
 
 1. **Collaborative Canvas** - A canvas where users can authenticate and join a canvas
@@ -22,6 +20,9 @@ I am not expecting to get nearly as close to the final Muze app as possible but 
 3. **Drawing** - Users should be able to use a pen tool to draw on the canvas
 4. **Messaging** - Users should be able to send messages to the canvas
 5. **Editing** - Users should be able to drag and pinch images / drawings / messages to whatever size they wish
+
+I am not expecting to get nearly as close to the final Muze app as possible but would be happy with a project where users can collaborate on a canvas together by uploading images and being able to position them wherever they wish. I will need to dig more into Firebase to learn the specifics of how these functions work. 
+
 
 ## 09 Homework
 ### 9.1: 100 Days of SwiftUI
