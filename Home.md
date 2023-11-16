@@ -9,9 +9,11 @@
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework folder week10)
 - options ...
-- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/09_multi.md#homework-week09)
+- [details](https://github.com/molab-itp/content-2023-Fa/blob/main/weeks/10_multi.md#homework-week10)
 
 - Victoria -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/16-Victoria-Liu)
+
+## Week 09 Homework
 
 **Week 09 Homework Links**
 
@@ -27,7 +29,6 @@
 - Drew -- [Week 09](https://github.com/andrewicus2/molab-2023-drew/tree/main/week09)
 - Kaitlyn -- [Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
 - Evelyn -- [Week 09](https://github.com/Minlync/molab-2023-evelyn/tree/main/week9/CHILI%20CHILL-APP)
-
 
 ## Week 08 Homework
 
