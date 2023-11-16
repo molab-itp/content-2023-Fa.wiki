@@ -25,6 +25,8 @@
 - Erika -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/07-Erika-Xiang)
 - Drew -- [Week 10](https://github.com/andrewicus2/molab-2023-drew/tree/main/week10)
 - Clarissa -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/03-Clarissa-Pace)
+- Kaitlyn -- [Week 10](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
+
 
 ## Week 09 Homework
 
