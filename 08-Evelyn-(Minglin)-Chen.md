@@ -149,7 +149,7 @@ Added and modified the JSON database for my menu page.
 and set different strings in each category in the for loop function. Added icons and thumbnails for each item.
 
 
-<img width="882" alt="Screenshot 2023-11-15 at 9 32 11 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/e00746d6-8529-44a4-9f76-6cc1bbbd2838">
+
 <img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/05d74243-7a22-41e0-8a61-5fb0282193ec">
-<img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/6fb89fae-d496-4e4a-8b30-e21da514a8a0">
+
 
