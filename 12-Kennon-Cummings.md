@@ -26,15 +26,15 @@ I think my little task went well!! I ended up changing the slideshow into an adj
 
 I do have an idea for my final project! I think I wanna make a personality test. I was initially inspired by the recent popularity of the Taiwan Design Expo's elemental personality test, but also by the fact that we've started to learn 'branching paths' by adding in links to other pages. 
 
-#Week 8
+# Week 8
 
 wip
 
-#Week 9
+# Week 9
 
 wip
 
-#Week 10
+# Week 10
 ## Project Proposal
 ![Taiwan personality test results of Fire and Feline](https://media.timeout.com/images/106050969/image.jpg)
 ##Homework
