@@ -15,7 +15,7 @@ This week, I made it up to Day 49 in 100 Days. I worked through Navigation tutor
 For my final project, I want to make an app similar to an app called *muze*. Muze redesigned messaging to be a freeform canvas, rather than the usual list of message bubbles. 
 
 <img width="80%" alt="Muze Chat Images" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f905a6cf-802b-4dc7-a484-98e447dbf51c">
-
+<br>
 [TikTok Link](https://www.tiktok.com/@getmuze) - Has a lot of great examples of how the app works
 
 Users can position messages anywhere on the canvas and upload images, gifs, and draw to express themselves more freely.
