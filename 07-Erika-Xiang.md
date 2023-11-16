@@ -124,6 +124,8 @@ The objective of this project is to create a visually stunning and interactive g
    - Implement a clean and intuitive user interface using SwiftUI or UIKit.
    - Regularly test the app on various iOS devices to ensure compatibility.
 
+**Feedback:** Have to cut down the workload and make sure the features are working. Finish the UIKit and Firebase parts first, and see if have time for the ARKit.
+
 
 
 
