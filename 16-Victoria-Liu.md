@@ -40,6 +40,7 @@ This week I followed one of the Kodeco Firebase tutorials to make a multi-user g
 
 For my final project, I’m thinking of doing something very similar to what I worked on for weeks 7 and 8 with the photo color average app. I want to expand on breaking that color into a grid and then also look into using emojis for color representation and further abstraction. I also started doing some research this week and I want to learn how to save and display the images as files rather than strings in the JSON as mentioned in my feedback from class.
 
-[Week 10]
+[Week 10]<br>
+[Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 
 For my final project I will be expanding on what I worked on in weeks 7 & 8. I am planning to make an app where you can pick a photo and the app will render a grid displaying the average colors of each square in the image (kind of like a pixelated version of the image), and then it will take that grid of average colors and convert them loosely into emojis and then return a grid of emojis representing that image. I’m thinking of exploring HSB color to convert the color values into emojis that somewhat represent the color hue at least. I also want the user to be able to save these images to their camera roll and/or upload them to a tab in the app that can store all of their previous uploads that they chose to save using JSON. The labels for the image will be stored as strings in the JSON, and I will look into saving, storing, and reading the processed images from files rather than converting them to strings in JSON. 
