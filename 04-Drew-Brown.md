@@ -2,6 +2,8 @@
 ### 10.1: 100 Days of SwiftUI
 This week, I made it up to Day xx in 100 Days. I worked through Navigation tutorials that demonstrated how to use `.navigationDestination` for more efficient navigation presentation. This is also walked through how to customize items in the toolbar and `NavigationPath`.
 
+[Repo Link](https://github.com/andrewicus2/molab-2023-drew/tree/main/week10)
+
 ### 10.2: Final Project Proposal
 For my final project, I want to make an app similar to an app called *muze*. Muze redesigned messaging to be a freeform canvas, rather than the usual list of message bubbles. 
 
