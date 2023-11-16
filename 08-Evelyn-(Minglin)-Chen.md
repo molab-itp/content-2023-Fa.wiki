@@ -152,4 +152,29 @@ and set different strings in each category in the for loop function. Added icons
 
 <img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/05d74243-7a22-41e0-8a61-5fb0282193ec">
 
+And for fix the navigation bar and navigation problem, I used the tabview function to create a  new main view and link each page.
+import SwiftUI
+
+struct MainView: View {
+    var body: some View {
+        TabView{
+            Combined()
+                .tabItem {
+                    Label("Menu",systemImage: "house")
+                }
+            NewlistView()
+                .tabItem {
+                    Label("Menu",systemImage: "list.dash")
+                }
+            ContentView()
+                .tabItem {
+                    Label("Order",systemImage: "square.and.pencil")
+                }
+        }
+        .navigationBarBackButtonHidden(true)
+                .accentColor(.red)
+        }
+    
+    }
+
 
