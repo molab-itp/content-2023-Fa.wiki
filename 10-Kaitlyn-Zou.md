@@ -57,7 +57,7 @@ Features:
 
 -Random color of the day: users will be able to learn all about a new color and its history every day
 
-Comments from June: I got some super valuable feedback from June on some new features including:
+11/16: I got some super valuable feedback from June on some new features including:
 1. Uploading a photo to extract a color palette
 2. Using a camera to scan different objects for color information.
 
