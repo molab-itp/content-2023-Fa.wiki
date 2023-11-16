@@ -139,3 +139,17 @@ Updated the item details page.
 4. need add a new banner in the home page and link it into my random function page (for fun)
 
 <img width="1161" alt="Screenshot 2023-11-01 at 11 38 05 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/e372bf5d-0be2-4272-9052-f9d3a3e96b68">
+
+Nov 15, Week9- week 10 Updated
+
+Added and modified the JSON database for my menu page.
+
+
+<img width="882" alt="Screenshot 2023-11-15 at 9 32 11 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/dac6d2a8-d093-4ea7-a803-3c6f6eac7872"> 
+and set different strings in each category in the for loop function. Added icons and thumbnails for each item.
+
+
+<img width="882" alt="Screenshot 2023-11-15 at 9 32 11 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/e00746d6-8529-44a4-9f76-6cc1bbbd2838">
+<img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/05d74243-7a22-41e0-8a61-5fb0282193ec">
+<img width="353" alt="Screenshot 2023-11-15 at 9 34 58 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/6fb89fae-d496-4e4a-8b30-e21da514a8a0">
+
