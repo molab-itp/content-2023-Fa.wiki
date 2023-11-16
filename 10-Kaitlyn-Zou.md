@@ -43,7 +43,7 @@ This week I continued working on my color app. I found and imported another colo
 
 Final Project Proposal: Color Palette App
 
-An app to keep track of your favorite colors + color palettes while also getting to learn about color origins and history!
+An app to keep track of your favorite colors + color palettes, get color recommendations, while also getting to learn about color origins and history!
 
 Features: 
 
