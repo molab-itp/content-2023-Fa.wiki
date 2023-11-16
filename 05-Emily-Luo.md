@@ -32,3 +32,6 @@ For Week 4 I created a multi-screen SwiftUI app that shows you different clocks 
 This week I edited the world clock app I created previously to look more aesthetically pleasing.
 
 # Week 6
+
+# Week 10
+For my final project, I would like to develop a Figma app prototype called "StyleBook" that I created for selecting outfits digitally. StyleBook enables users to document every article of clothing they own, as well as any that they may purchase, to create a digital closet. All they have to do is either scan the clothing item or look it up in the app’s comprehensive database. From there, clothing items are automatically divided into categories like tops, bottoms, shoes, accessories, etc. When the time comes to choose an outfit for the day, users can simply open the app and scroll through their options until they find the right combination. StyleBook makes it incredibly easy to visualize all of your outfits without having to try on fifty different combinations.
