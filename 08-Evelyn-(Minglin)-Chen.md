@@ -164,5 +164,6 @@ ALso, i added a new banner for the random food function.
 
 <img width="416" alt="Screenshot 2023-11-15 at 10 04 49 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/d15731be-745c-42ad-8b7e-00e3342c45c8">
 
-![Screen Recording 2023-11-15 at 10 11 10 PM](https://github.com/molab-itp/content-2023-Fa/assets/93282772/d1f2d1fb-200b-4664-96fc-b89418e2c4f4)
+
+![Screen Recording 2023-11-15 at 10 11 10 PM (2)](https://github.com/molab-itp/content-2023-Fa/assets/93282772/9a33ebc2-3606-4c3e-a8ff-0fecda3c7b06)
 
