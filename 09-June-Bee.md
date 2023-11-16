@@ -1,5 +1,12 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
+# 10 Homework
+## 10.1 Saving Models
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/81065927/4abe5a86-0031-4a80-a298-10edae0d7d14" width="30%">
+<img src="https://github.com/molab-itp/content-2023-Fa/assets/81065927/1c193396-6f99-4d98-9744-decfdef1eb16" width="30%">
+
+
+
 # 09 Homework
 ## 9.1 Google Firebase & Video Background
 This week I went to Professor's office hour to setup my firebase database app and also wrote a little pipeline to set a video in the background. However, I do receive an email saying that google api key is exposed on github. <br>
