@@ -72,3 +72,7 @@ I did the tutorial to get started with Cloud Firestore. The tutorial was pretty 
 [Week 09](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%209)
 
 
+
+### Final Proposal
+For my final project I am creating a sleep app that helps people get ready for bed. While it is better to not be on your devices right before going to bed, I want to create an app that motivates going to bed. My app will contain a home page and a few subpages that you can click into. The first page will probably be a storytelling page or play soft music without lyrics. Another page will have my counting sheep app I made a few weeks back for a different assignment. I want to add different interactions to that app possibly and see where I can take it. I also want to try and include a sleep journal where people can write whatever they want and saves content of what people might write within this page and logs the date. And finally if I have time, create a page that gives relaxation techniques and when a button is pushed, new sleep techniques will cycle through.
+
