@@ -2,6 +2,7 @@
 
 # 10 Homework
 ## 10.1 Saving Models
+Working on saving scanned model and view as a list
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/81065927/4abe5a86-0031-4a80-a298-10edae0d7d14" width="30%">
 <img src="https://github.com/molab-itp/content-2023-Fa/assets/81065927/1c193396-6f99-4d98-9744-decfdef1eb16" width="30%">
 
