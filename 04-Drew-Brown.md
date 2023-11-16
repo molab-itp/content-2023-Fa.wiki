@@ -9,16 +9,14 @@ Victoria
 ### 10.1: 100 Days of SwiftUI
 This week, I made it up to Day 49 in 100 Days. I worked through Navigation tutorials that demonstrated how to use `.navigationDestination` for more efficient navigation presentation. This is also walked through how to customize items in the toolbar and `NavigationPath`. This also involved updating the iExpense app to use some of the new features. I missed some of the milestone challenges throughout the course so will go back this coming week and finish those up.
 
-
-[Repo Link](https://github.com/andrewicus2/molab-2023-drew/tree/main/week10) - Has a lot of great examples of how the app works
-
+[Repo Link](https://github.com/andrewicus2/molab-2023-drew/tree/main/week10)
 
 ### 10.2: Final Project Proposal
 For my final project, I want to make an app similar to an app called *muze*. Muze redesigned messaging to be a freeform canvas, rather than the usual list of message bubbles. 
 
 <img width="80%" alt="Muze Chat Images" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/f905a6cf-802b-4dc7-a484-98e447dbf51c">
 
-[TikTok Link](https://www.tiktok.com/@getmuze)
+[TikTok Link](https://www.tiktok.com/@getmuze) - Has a lot of great examples of how the app works
 
 Users can position messages anywhere on the canvas and upload images, gifs, and draw to express themselves more freely.
 
