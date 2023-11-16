@@ -22,6 +22,7 @@
 
 - Victoria -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/16-Victoria-Liu)
 - Kathryn -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
+- Erika -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/07-Erika-Xiang)
 
 ## Week 09 Homework
 
