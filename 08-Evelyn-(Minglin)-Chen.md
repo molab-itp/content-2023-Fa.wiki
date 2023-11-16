@@ -177,4 +177,5 @@ struct MainView: View {
     
     }
 
+<img width="558" alt="Screenshot 2023-11-15 at 9 40 02 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/a47429df-8741-4883-8560-25ce45adcb70">
 
