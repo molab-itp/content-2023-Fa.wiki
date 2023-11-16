@@ -36,7 +36,9 @@ wip
 
 # Week 10
 ## Project Proposal
+
 For my final project, I'm going to be making a personality quiz! My main inspiration for this idea stems from the Taiwanese Expo elemental personality quiz that gained popularity sometime early last month-- the original quiz had around 15 results, but to keep things feasible for my final I wanna achieve around 3 or 4 distinct results! Much like the elemental quiz, I'm also aiming to give my quiz a specific theme of answers-- like figuring out which season you are, what your love language is, etc to give the quiz a comforting and cutesy feel to it!
+
 ![Taiwan personality test results of Fire and Feline](https://media.timeout.com/images/106050969/image.jpg)
 
 ##Homework
