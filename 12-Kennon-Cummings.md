@@ -41,4 +41,7 @@ For my final project, I'm going to be making a personality quiz! My main inspira
 
 ![Taiwan personality test results of Fire and Feline](https://media.timeout.com/images/106050969/image.jpg)
 
+* Keep options small at first to not overwork yourself 
+* seasons is cute - distinct palettes
+
 ##Homework
