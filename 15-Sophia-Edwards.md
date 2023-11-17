@@ -18,6 +18,7 @@ The issue is I sit down to do my homework last minute. I didn't accomplish the a
 * MusicKit: https://developer.apple.com/documentation/musickit
 * Using MusicKit and Apple Music API: https://developer.apple.com/videos/play/wwdc2022/10148/
 I'll return to the links above later this weekend.
+
 **Week 05:**
 I learned how create apps with basic navigation functionality using TabView and Navigation Links. I followed these tutorials and made very basic apps that I can refer to later when I build out larger projects:
 * [Hacking with Swift Navigation View Tutorial](https://youtu.be/nA6Jo6YnL9g?si=h0jneSuxjDJ0U8Mn)
