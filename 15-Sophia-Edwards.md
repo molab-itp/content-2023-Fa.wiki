@@ -23,6 +23,7 @@ I'll return to the links above later this weekend.
 I learned how create apps with basic navigation functionality using TabView and Navigation Links. I followed these tutorials and made very basic apps that I can refer to later when I build out larger projects:
 * [Hacking with Swift Navigation View Tutorial](https://youtu.be/nA6Jo6YnL9g?si=h0jneSuxjDJ0U8Mn)
 * [Hacking with Swift Tab View Tutorial](https://www.hackingwithswift.com/quick-start/swiftui/adding-tabview-and-tabitem)
+
 I also learned how to import custom fonts following this tutorial:
 * [https://www.youtube.com/watch?v=Us8KX8LLlM0](https://www.youtube.com/watch?v=Us8KX8LLlM0)
 
