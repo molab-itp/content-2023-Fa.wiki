@@ -44,7 +44,7 @@ I got the random color picking code working in my playground which was awesome a
 [Assignment 04 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 It wouldn't build. I didn't finish debugging because I got too frustrated🥲
 
-[Assignment 05 Test Apps & PickMeUp App:]()
+[Assignment 05 Test Apps & PickMeUp App:](https://github.com/sedwcreates/molab-2023/tree/64cc397a10d1716e0c522f3fb83e648aa9fb3b79/Week%2006)
 I made this app that gives random motivational or funny messages. Coding is hard and I need to laugh about it. I ended up making three simple apps. Two are for me to reference from following along with the tutorials I mentioned above. The last one called PickMeUp is an app that can show me three different types of things: funny messages, inspirational messages, or motivational messages. This app uses both TabView and Navigation Links as well as string arrays. I want to make it more aesthetically pleasing later, but I'm content with the progress I made with it so far. 
 
 [Assignment 10 Final Project Proposal:](https://github.com/sedwcreates/molab-2023/tree/64cc397a10d1716e0c522f3fb83e648aa9fb3b79/Week%2006)
