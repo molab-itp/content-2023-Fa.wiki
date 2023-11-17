@@ -20,12 +20,13 @@ The issue is I sit down to do my homework last minute. I didn't accomplish the a
 I'll return to the links above later this weekend.
 
 **Week 05:**
-I learned how create apps with basic navigation functionality using TabView and Navigation Links. I followed these tutorials and made very basic apps that I can refer to later when I build out larger projects:
+I learned how create apps with basic navigation functionality using TabView and Navigation Links. I followed these tutorials:
 * [Hacking with Swift Navigation View Tutorial](https://youtu.be/nA6Jo6YnL9g?si=h0jneSuxjDJ0U8Mn)
 * [Hacking with Swift Tab View Tutorial](https://www.hackingwithswift.com/quick-start/swiftui/adding-tabview-and-tabitem)
 
 I also learned how to import custom fonts following this tutorial:
 * [https://www.youtube.com/watch?v=Us8KX8LLlM0](https://www.youtube.com/watch?v=Us8KX8LLlM0)
+
 
 ## Assignment Errors
 [Assignment 01 Playground:](https://github.com/sedwcreates/molab-2023/blob/main/Week01/Assignment01.playground/Pages/AsciiArt.xcplaygroundpage/Contents.swift)
@@ -43,8 +44,8 @@ I got the random color picking code working in my playground which was awesome a
 [Assignment 04 Playground & App:](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 It wouldn't build. I didn't finish debugging because I got too frustrated🥲
 
-[Assignment 05 App:]()
-I made this app that gives random motivational or funny messages. Coding is hard and I need to laugh about it. 
+[Assignment 05 Test Apps & PickMeUp App:]()
+I made this app that gives random motivational or funny messages. Coding is hard and I need to laugh about it. I ended up making three simple apps. Two are for me to reference from following along with the tutorials I mentioned above. The last one called PickMeUp is an app that can show me three different types of things: funny messages, inspirational messages, or motivational messages. This app uses both TabView and Navigation Links as well as string arrays. I want to make it more aesthetically pleasing later, but I'm content with the progress I made with it so far. 
 
 [Assignment 10 Final Project Proposal:]()
 I want to make an app that take the Apple Music MusicKit API and allows users to see their streaming habits over a certain period of time. I kind of want to make something like Reciptify or Airbuds for apple music. I'm tired of Spotify people having all of the fun LOL. I want to use the ChipsJSON sample app to build my project, mainly the ability to store the user info in JSON so that they can refer to it. I think incorporating the Firebase Certification and storage functionality makes the most sense. Ideally, the user would open my app, get some sort of information about their streaming habits, save the image to their photo gallery, and then exit the app. If I can, I want to add functionality that links the app to social media apps like Instagram or Twitter so that it makes the step of sharing their results that much easier. Currently, I'm having issues with creating an Authenticated Token with my Developer account. This is the first step into getting the Apple Music MusicKit setup going. Once that is figured out, I will be able to make more progress with my app. 
