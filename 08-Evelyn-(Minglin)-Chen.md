@@ -185,10 +185,10 @@ And also used navigation link let these functions navigate into itemdetail page 
 So, the jaso data would crossing entire App function and when user place the order it can go to order page to caculate the total price and giving the tip.
       
 <img width="653" alt="Screenshot 2023-11-23 at 8 46 32 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/eb8fcee7-2125-439b-ae43-165efa6c9d2e">
-<img width="389" alt="Screenshot 2023-11-23 at 8 52 47 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9fc9c95b-2c20-45dd-a485-85c61a80906f">
-<img width="320" alt="Screenshot 2023-11-23 at 8 52 42 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/b572e8e6-d344-4e85-ae03-f3875dd99b6d">
-<img width="367" alt="Screenshot 2023-11-23 at 8 52 39 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/eaeb953c-f315-4fd4-bc61-2ada47e3ffe3">
-<img width="402" alt="Screenshot 2023-11-23 at 8 52 59 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/78baa8f6-ca0c-4b59-9b5f-c4bf12aad568">
-<img width="329" alt="Screenshot 2023-11-23 at 8 52 52 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/50ca1743-c709-4e1e-9dc6-d52182df6906">
+<img width="367" alt="Screenshot 2023-11-23 at 8 52 39 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/22f09450-30ba-40b5-903e-05de4025310a">
+<img width="320" alt="Screenshot 2023-11-23 at 8 52 42 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/451e0f25-c8d4-473b-b260-f7664af25c6c">
 
+<img width="389" alt="Screenshot 2023-11-23 at 8 52 47 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/ee5ed81f-2b66-4e74-a035-f20c1b8a479b">
+<img width="329" alt="Screenshot 2023-11-23 at 8 52 52 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/aa516d4f-fe3a-4d24-a6fa-ae3840b59298">
 
+<img width="402" alt="Screenshot 2023-11-23 at 8 52 59 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/98beaa73-7328-4767-ac2c-5bfdd7c23886">
