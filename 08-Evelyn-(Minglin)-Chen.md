@@ -167,3 +167,28 @@ ALso, i added a new banner for the random food function.
 
 ![Screen Recording 2023-11-15 at 10 11 10 PM (2)](https://github.com/molab-itp/content-2023-Fa/assets/93282772/9a33ebc2-3606-4c3e-a8ff-0fecda3c7b06)
 
+week11 -week12 updated
+
+To solve the problem of crashing, I noticed there was a lack of a .environmentObject(Order()) in the struct.
+So, I added it to my main view page and some certain pages that i need to interact with.
+<img width="492" alt="Screenshot 2023-11-23 at 8 42 06 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/f2ed973f-4c6f-40c6-b969-ed5b704b91b2">
+SO, now the order function works well.
+
+<img width="1138" alt="Screenshot 2023-11-23 at 8 43 49 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/916c4aac-5e87-4805-b2b7-a8167f6379a1">
+
+In last week, after i added json data into my menu list, i noticed i can't collaborated these data and connect into my order function.
+So, i used the exsiting json data and redesign the home page in for loop function and added two new strings for these two different section.
+I re-design these sections from a vertical way to a horizontal way, and write two individual functions  Itemforhome(item: item) and ForEach(menu[1].items) { item in
+                                    NavigationLink(value: item) {
+                                        Item2forhome(item: item) my section bars.
+And also used navigation link let these functions navigate into itemdetail page base on the json page.
+So, the jaso data would crossing entire App function and when user place the order it can go to order page to caculate the total price and giving the tip.
+      
+<img width="653" alt="Screenshot 2023-11-23 at 8 46 32 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/eb8fcee7-2125-439b-ae43-165efa6c9d2e">
+<img width="389" alt="Screenshot 2023-11-23 at 8 52 47 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/9fc9c95b-2c20-45dd-a485-85c61a80906f">
+<img width="320" alt="Screenshot 2023-11-23 at 8 52 42 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/b572e8e6-d344-4e85-ae03-f3875dd99b6d">
+<img width="367" alt="Screenshot 2023-11-23 at 8 52 39 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/eaeb953c-f315-4fd4-bc61-2ada47e3ffe3">
+<img width="402" alt="Screenshot 2023-11-23 at 8 52 59 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/78baa8f6-ca0c-4b59-9b5f-c4bf12aad568">
+<img width="329" alt="Screenshot 2023-11-23 at 8 52 52 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/50ca1743-c709-4e1e-9dc6-d52182df6906">
+
+
