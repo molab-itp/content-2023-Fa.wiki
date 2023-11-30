@@ -48,5 +48,6 @@ For my final project I will be expanding on what I worked on in weeks 7 & 8. I a
 Feedback/comments: image processing is slow.
 
 [Week 11]<be>
+[Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 
 This week I worked on converting the average colors to emojis to create the abstracted emoji image version of the uploaded image. I also added a loading screen for when the image is processing so it is clear that there is something happening in the app and that it didn't just crash/lag/stop working. My next step will be to refine some of the button actions and think about the user experience as well as update the UI and maybe do a simple animation or at least a static visual on the loading screen.
