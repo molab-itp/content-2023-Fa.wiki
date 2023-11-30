@@ -3,5 +3,6 @@
 
 For my final project, I'd like to create an app where you can upload content via prompt input. I am envisioning it to be the future of social media as research reporting anonymity becoming the undertone of gen alpha's approach to online social activities. Although I think the core of this idea comes down to a powerful enough program that can support consistent generative AI activities from many users at once, which is viable because there's midjourney, what I want to do at the moment is to get the basic interface interactivity nailed down and demo that in my final. 
 
+
 # Week 10
 ## HEHE
