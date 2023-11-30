@@ -68,3 +68,11 @@ In regards to my final project proposal, I would like to work on an app related 
 For my final project, I will be working on creating an app based on a mockup I developed in UX Design last semester. Earthquake Shakedown is an app aimed at creating a solution for more effective earthquake preparedness education in schools across the nation, university students could be better equipped to react to a potential natural disaster. By educating students with resources about earthquake safety, individuals may feel more confident in reacting to a crisis. The app, built on Swift, would allow users to log in and out of an account, customize their profile, learn about earthquake safety, and track recent earthquakes. 
 
 Feedback: it may be a big project to tackle, so it would be good to get what I can done and just look at the bigger picture or focus in on a specific feature of the app.
+
+[Week 11 Final Project Work](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Final-Project)
+
+[Figma Mockup](https://www.figma.com/file/gvD24OCpvqQCS5vGyDJxn5/earthquake-shakedown-framework?type=design&mode=design&t=Noc3nk4BQKx4G6xr-1)
+
+This week, I continued working on my final project, my Earthquake preparedness app. I will track my progress through my [Final-Project](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Final-Project) folder uploaded on Github, where all assets and work will be uploaded. 
+
+I spent a lot of time on my Figma prototype, changing the functionalities of the app. Using the Figma to Code plugin from Figma, I was able to use the generated code to frame the base of my different screens. Next, I worked on adding the functionality and being able to switch between different screens/views, which I struggled with implementing.
