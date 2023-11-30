@@ -191,4 +191,12 @@ So, the jaso data would crossing entire App function and when user place the ord
 <img width="389" alt="Screenshot 2023-11-23 at 8 52 47 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/ee5ed81f-2b66-4e74-a035-f20c1b8a479b">
 <img width="329" alt="Screenshot 2023-11-23 at 8 52 52 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/aa516d4f-fe3a-4d24-a6fa-ae3840b59298">
 
-<img width="402" alt="Screenshot 2023-11-23 at 8 52 59 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/98beaa73-7328-4767-ac2c-5bfdd7c23886">
+<img width="402" alt="Screenshot 2023-11-23 at 8 52 59 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/98beaa73-73
+
+Nov, 29
+Tried to integrated the json into random function page but always error   
+<img width="645" alt="Screenshot 2023-11-29 at 10 45 22 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/be2f50db-2751-46d2-b850-2fa536d08bc3">
+28-4767-ac2c-5bfdd7c23886">
+
+
+
