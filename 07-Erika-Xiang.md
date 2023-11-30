@@ -165,6 +165,7 @@ The objective of this project is to create a visually stunning and interactive g
 
 This concept creates a straightforward exploration game with an element of risk management. The player relies on luck (dice rolls) and memory (marking mines) to explore the map without encountering mines twice. It's a casual and strategic game suitable for quick gameplay sessions.
 
+This week I developed a dice rolling feature with CoreMotion Accelerometer and SceneKit. I will continue on building the mine map in the following days!
 ![IMG_0821](https://github.com/molab-itp/content-2023-Fa/assets/53731774/54a9a51e-2470-46a4-82d2-94fd3b723db7)
 
 
