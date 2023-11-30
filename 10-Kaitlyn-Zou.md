@@ -63,7 +63,7 @@ Features:
 
 [Week 11](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
 
-This week I continued developing my color app final project. I mainly worked on color details--users click on a color and will get information on color complement, shade palettes, tint palettes, etc. Given any RGB value, I implemented mathematical formulas and logic to calculate the information. My json color data is a mix of hex and rgb, so it was a challenge to convert from one format to the other based on the formulas.
+This week I continued developing my color app final project. I mainly worked on color details--users click on a color and will get information on color complement, shade palettes, tint palettes, etc. Given any RGB value, I implemented mathematical formulas and logic to calculate the information. My json color data is a mix of hex and rgb, so it was a challenge to convert between formats based on the formulas.
 
 I also typed up a json file of colors + fun history facts. A new color at random will be displayed on the explore page every day. I took inspiration and quotes from Kassia St. Clair's ["Secret Lives of Color"](https://99percentinvisible.org/episode/the-secret-lives-of-color/). 
 
