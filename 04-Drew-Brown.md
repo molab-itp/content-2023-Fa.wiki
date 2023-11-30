@@ -5,9 +5,9 @@ For the past two weeks, I have been playing around with various ways to make a c
 <img width="150" alt="DruzeV1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0bd38de6-ca96-4678-9a29-8f1418b4210b">
 
 
-I luckily found [this tutorial](https://www.youtube.com/watch?v=zvdHmnp8sLA) to establish the baseline functionality for the app. To this code, I added the ability to "select" objects and add views that are not just images. Selecting a view allows you to delete it or change its hierarchy in the layer stack.
+I, however, realized that this drawing uses `Canvas` which doesn't work well with images. I luckily found [this tutorial](https://www.youtube.com/watch?v=zvdHmnp8sLA) to establish the baseline functionality for the app. To this code, I added the ability to "select" objects and add views that are not just images. Selecting a view allows you to delete it or change its hierarchy in the layer stack.
 
-Going forward, I want to add text blocks and drawing. I played around with drawing a bit, but it used `Canvas`, which doesn't allow for the use of images. I need to figure out how to make a drawing and capture it into a view that can be resized and manipulated in the same way other views can be. 
+Going forward, I want to add text blocks and drawing. I need to figure out how to make a drawing and capture it into a view that can be resized and manipulated in the same way other views can be. 
 
 <img width="150" alt="DruzeV1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/452212e7-19a3-4307-982d-24d6825464f5">
 <img width="150" alt="DruzeV1" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/4e6a9ede-4476-4f83-94f6-c3a837ab54c8">
