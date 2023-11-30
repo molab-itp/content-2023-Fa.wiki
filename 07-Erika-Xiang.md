@@ -166,4 +166,5 @@ The objective of this project is to create a visually stunning and interactive g
 This concept creates a straightforward exploration game with an element of risk management. The player relies on luck (dice rolls) and memory (marking mines) to explore the map without encountering mines twice. It's a casual and strategic game suitable for quick gameplay sessions.
 
 
+![IMG_0821](https://github.com/molab-itp/content-2023-Fa/assets/53731774/2e4791a9-4849-4b3c-a79c-3a1b9fca896e)
 
