@@ -11,6 +11,7 @@
 - Drew - [Week 11](https://github.com/andrewicus2/molab-2023-drew/tree/main/week11/Druze)
 - Kennon - [Week 11](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%209%20FINALPROJ/WEEK%209%20FINALPROJ)
 - Kaitlyn - [Week 11](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp/ColorApp.xcodeproj) 
+- Erika - [Week 11](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 
 ## Week 10 Homework
 
