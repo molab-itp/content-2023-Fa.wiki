@@ -46,3 +46,7 @@ For my final project, I’m thinking of doing something very similar to what I w
 For my final project I will be expanding on what I worked on in weeks 7 & 8. I am planning to make an app where you can pick a photo and the app will render a grid displaying the average colors of each square in the image (kind of like a pixelated version of the image), and then it will take that grid of average colors and convert them loosely into emojis and then return a grid of emojis representing that image. I’m thinking of exploring HSB color to convert the color values into emojis that somewhat represent the color hue at least. I also want the user to be able to save these images to their camera roll and/or upload them to a tab in the app that can store all of their previous uploads that they chose to save using JSON. The labels for the image will be stored as strings in the JSON, and I will look into saving, storing, and reading the processed images from files rather than converting them to strings in JSON. 
 
 Feedback/comments: image processing is slow.
+
+[Week 11]<be>
+
+This week I worked on converting the average colors to emojis to create the abstracted emoji image version of the uploaded image. I also added a loading screen for when the image is processing so it is clear that there is something happening in the app and that it didn't just crash/lag/stop working. My next step will be to refine some of the button actions and think about the user experience as well as update the UI and maybe do a simple animation or at least a static visual on the loading screen.
