@@ -1,3 +1,11 @@
+## 11 Homework
+### Progress on "Druze"
+For the past two weeks, I have been playing around with various ways to make a canvas / photo collage app. The basic functionality I wanted was being able to upload images and manipulate them (drag, resize, rotate) around the canvas. I tried accomplishing this by myself but ended up getting stuck figuring out the best way to structure everything. I luckily found [this tutorial](https://www.youtube.com/watch?v=zvdHmnp8sLA) to establish the baseline functionality for the app.
+
+I then added the ability to "select" objects and add views that are not just images. Selecting a view allows you to delete it or change its hierarchy in the layer stack.
+
+Going forward, I want to add text blocks and drawing. I played around with drawing a bit, but it used `Canvas`, which doesn't allow for the use of images. I need to figure out how to make a drawing and capture it into a view that can be resized and manipulated in the same way other views can be. 
+
 ## 10 In Class
 ### Final Project Proposal Feedback
 Victoria
