@@ -61,4 +61,16 @@ Features:
 1. Uploading a photo to extract a color palette
 2. Using a camera to scan different objects for color information.
 
+[Week 11](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
+
+This week I continued developing my color app final project. I mainly worked on color details--users click on a color and will get information on color complement, shade palettes, tint palettes, etc. Given any RGB value, I implemented mathematical formulas and logic to calculate the information. My json color data is a mix of hex and rgb, so it was a challenge to convert from one format to the other based on the formulas.
+
+I also typed up a json file of colors + fun history facts. A new color at random will be displayed on the explore page every day. I took inspiration and quotes from Kassia St. Clair's ["Secret Lives of Color"](https://99percentinvisible.org/episode/the-secret-lives-of-color/). 
+
+Next, I'm hoping to work on features that allow users to save a color to their personal library.
+<img width="265" alt="Screenshot 2023-11-30 at 12 42 58 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/aac5120c-ab42-4dff-8986-9a26c5adff6c">
+<img width="287" alt="Screenshot 2023-11-30 at 12 42 30 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/ab5765aa-2eea-4538-8c39-aedade713e17">
+
+
+
 
