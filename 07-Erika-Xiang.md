@@ -127,5 +127,43 @@ The objective of this project is to create a visually stunning and interactive g
 **Feedback:** Have to cut down the workload and make sure the features are working. Finish the UIKit and Firebase parts first, and see if have time for the ARKit.
 
 
+# **Week 11 - Final Project Proposal Update**
+**Game Title: Dice Explorer**
+
+**Game Concept:**
+- The player is an explorer on a blind map represented by a grid.
+- Each turn, roll a virtual dice to determine the number of steps to take.
+- Uncover tiles on the grid, and if the player lands on a mine twice, the game ends.
+
+**Game Mechanics:**
+- The game grid consists of hidden tiles and mines.
+- Roll a virtual dice to determine the number of steps to move (e.g., 1 to 6).
+- Uncover tiles equal to the dice roll.
+- If a mine is uncovered, mark it, and the player can't step on that tile again.
+- The goal is to uncover as much of the map as possible without stepping on a mine twice.
+
+**Features:**
+- Simple dice-rolling mechanic.
+- Marked mines to avoid.
+- Basic grid-based exploration.
+- Game ends if the player steps on a mine twice.
+
+**Gameplay Flow:**
+1. **Starting the Game:** The player starts on a random tile on the grid.
+2. **Rolling the Dice:** Roll the virtual dice to determine the number of steps.
+3. **Uncovering Tiles:** Move and uncover tiles based on the dice roll.
+4. **Avoiding Mines:** If a mine is uncovered, mark it. Stepping on a marked mine ends the game.
+5. **Marking Mines:** Keep track of mines to avoid them in future rolls.
+6. **Exploration:** Continue exploring and marking mines until the player steps on a mine twice.
+7. **Game Over:** The game ends when the player steps on a mine for the second time.
+8. **Score:** The score is based on the number of tiles uncovered before the game ends.
+
+**Visual Style:**
+- Simple grid-based map with hidden tiles.
+- Mines represented by a distinct symbol.
+- Basic UI elements for dice rolling and mine marking.
+
+This concept creates a straightforward exploration game with an element of risk management. The player relies on luck (dice rolls) and memory (marking mines) to explore the map without encountering mines twice. It's a casual and strategic game suitable for quick gameplay sessions.
+
 
 
