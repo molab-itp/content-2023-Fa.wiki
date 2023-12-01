@@ -14,8 +14,9 @@
 - Victoria - [Week 11](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject) 
 - Clarissa - [Week 11](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Final%20Project) 
 - Kathryn -- [Week 11](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
-
 - Evelyn -- [Week 11](https://github.com/Minlync/molab-2023-evelyn/tree/main/week12/CHILI%20CHILL-APP-week12)
+- Erika - [Week 11](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
+
 ## Week 10 Homework
 
 - options ...
