@@ -199,4 +199,53 @@ Tried to integrated the json into random function page but always error
 28-4767-ac2c-5bfdd7c23886">
 
 
+Dec 16.
 
+Set a string in Menu page and it can cooperate across entire App, and re-weite random function set a state value under structure.
+
+"item = menu[0].items[Int.random(in: 0...3)]"
+The code is selecting the first subarray (menu[0]), then from that Json menu first section but from first item to fourth items, it's selecting a random element using Int.random(in: 0...3). This random element is then assigned to the variable item. 
+
+Alao by use this code below
+" var mainImage: String {
+        name.replacingOccurrences(of: " ", with: "-").lowercased()
+    }
+    var randomImage: String {
+        "\(mainImage)-random"
+    }
+    var thumbnailImage: String {
+        "\(mainImage)-thumb"
+    }
+    var section1Image: String {
+        "\(mainImage)-home"
+    }
+    var section2Image: String {
+        "\(mainImage)-home"
+    }"
+
+to identify the image base on the variable "name" to active  the random function
+<img width="529" alt="Screenshot 2023-12-06 at 9 48 33 PM" src="https://github.com/molab-itp/content-2023-Fa/assets
+<img width="571" alt="Screenshot 2023-12-06 at 9 48 38 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/4301d110-b96d-4963-86a9-7d8863ddfdd7">
+to make the json readable in this random function, i need to add a line of this code above.
+ let menu = Bundle.main.decode([MenuSection].self, from: "menu.json")
+This code essentially loads the menu data from the "menu.json" file into a Swift array of MenuSection objects, making it usable within your application.
+<img width="442" alt="Screenshot 2023-12-06 at 9 39 32 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/f4672784-9732-488f-ae37-030da47466d9">
+
+
+
+/93282772/56861474-36d7-4b31-bc6d-ca0d993bdf82">
+<img width="436" alt="Screenshot 2023-12-06 at 9 39 42 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/c25dbf7a-8d02-4d45-a187-67fd6d733c25">
+
+<img width="426" alt="Screenshot 2023-12-06 at 9 39 36 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/68a805ae-40c2-4425-bb62-a50401236635">
+
+
+__________
+
+I've alao add a alert function, when user place the oder will have a pop up windows reminder user you have successfully placed your order!
+
+
+________________
+
+Also add contact TextField in the order view page
+
+<img width="961" alt="Screenshot 2023-12-06 at 9 52 44 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/93282772/a52f6f5e-18d5-4de0-94e0-437ab32e6ede">
