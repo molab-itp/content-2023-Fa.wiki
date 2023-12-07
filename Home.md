@@ -13,6 +13,7 @@
 - Drew - [Week 13](https://github.com/andrewicus2/druze)
 - Evelyn - [Week 13](https://github.com/Minlync/molab-2023-evelyn/tree/main/week12/CHILI%20CHILL-APP-week12)
 - Nora - [Week 13](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project/Facemesh)
+- Kennon [Weel 13](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%209%20FINALPROJ/WEEK%209%20FINALPROJ)
 
 
 
