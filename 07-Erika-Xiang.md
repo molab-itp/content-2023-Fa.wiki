@@ -170,7 +170,8 @@ This week I developed a dice rolling feature with CoreMotion Accelerometer and S
 
 # **Week 12 - Final Project Proposal Update 2**
 This week I worked on the mine map. And a little add-up for the dice rolling. Now the player could get number result from the dice rolling and gain steps to move in the mine map. But there is something wrong with the counter in the mine map I have to fix up. 
-![IMG_1052](https://github.com/molab-itp/content-2023-Fa/assets/53731774/34f2a614-29dc-4c37-bb16-e6bc585a1bc2)
+
+![IMG_1052](https://github.com/molab-itp/content-2023-Fa/assets/53731774/95651226-4a98-45a1-b278-234e05930dc0)
 
 
 
