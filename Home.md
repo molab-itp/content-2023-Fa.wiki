@@ -2,7 +2,7 @@
 
 ## Week 13 Homework
 
-**Week 13 Work in progress linke**
+**Week 13 Work in progress links**
 
 - Emily S - [Week 13](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on))
 - Kathryn - [Week 13](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
