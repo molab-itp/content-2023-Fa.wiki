@@ -76,3 +76,9 @@ Feedback: it may be a big project to tackle, so it would be good to get what I c
 This week, I continued working on my final project, my Earthquake preparedness app. I will track my progress through my [Final-Project](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Final-Project) folder uploaded on Github, where all assets and work will be uploaded. 
 
 I spent a lot of time on my Figma prototype, changing the functionalities of the app. Using the Figma to Code plugin from Figma, I was able to use the generated code to frame the base of my different screens. Next, I worked on adding the functionality and being able to switch between different screens/views, which I struggled with implementing.
+
+[Week 13 Final Project Work](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Final-Project)
+
+[Figma Mockup](https://www.figma.com/file/gvD24OCpvqQCS5vGyDJxn5/earthquake-shakedown-framework?type=design&mode=design&t=Noc3nk4BQKx4G6xr-1)
+
+This week, I was able to make more progress on my final app and learned how to implement a navigational view to link different views to each other. I loaded assets into my homepage and adjusted the generated code from Figma to more accurately fit Xcode. My next steps are to fix the layout of the additional pages and make the app functional through an entire walkthrough.
