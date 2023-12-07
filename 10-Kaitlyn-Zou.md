@@ -71,6 +71,13 @@ Next, I'm hoping to work on features that allow users to save a color to their p
 <img width="265" alt="Screenshot 2023-11-30 at 12 42 58 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/aac5120c-ab42-4dff-8986-9a26c5adff6c">
 <img width="287" alt="Screenshot 2023-11-30 at 12 42 30 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/ab5765aa-2eea-4538-8c39-aedade713e17">
 
+[Week 12]
+
+This week I implemented a feature to allow users to save a color to their personal library. Each color has a "Add to My Colors" button that saves the color on their profile. I used the iDine tutorial as reference.
+<img width="269" alt="Screenshot 2023-12-06 at 11 19 08 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/4442e2ca-4820-498f-9ced-ee4f8afe87d2">
+<img width="270" alt="Screenshot 2023-12-06 at 11 19 53 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/1b7e2de6-c3bf-42d6-b4d3-5eb1ae03554b">
+
+
 
 
 
