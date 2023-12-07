@@ -86,3 +86,6 @@ Kennon feedback:
 This week I worked on my homepage and added animation effects to my Count Sheep Page. So far I only have one page mostly done on my app, and after this week, I am planning to add content the next two pages of my Sleep App.
 
 [Week 11](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Final%20Project)
+
+### Week 12
+I updated my homepage and completely redesigned it. I didn't have time to work on my other pages because I had a final due yesterday. I am sure i'll complete my app before next class!
