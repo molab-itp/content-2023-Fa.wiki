@@ -4,7 +4,7 @@
 
 **Week 13 Work in progress linke**
 
-- Emily - [Week 13](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on))
+- Emily S - [Week 13](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on))
 
 ## Week 11 Homework
 
