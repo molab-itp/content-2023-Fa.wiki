@@ -8,6 +8,8 @@
 - Kathryn - [Week 13](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
 - Erika - [Week 13](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 - Victoria - [Week 13](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
+- Kaitlyn - [Week 13](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
+
 
 ## Week 11 Homework
 
