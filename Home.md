@@ -4,7 +4,7 @@
 
 **Week 13 Work in progress linke**
 
-- Your Name/pseudonym -- [Title of homework](Link to your homework folder week13)
+- Your Name/pseudonym -- [Title of homework](Link to your Work in progress folder or repo for week13)
 
 ## Week 11 Homework
 
