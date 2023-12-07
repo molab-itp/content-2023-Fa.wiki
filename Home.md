@@ -7,6 +7,7 @@
 - Emily S - [Week 13](https://github.com/emikee/molab-2023-emily/tree/main/week%2009%20(and%20so%20on))
 - Kathryn - [Week 13](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
 - Erika - [Week 13](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
+- Victoria - [Week 13](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 
 ## Week 11 Homework
 
