@@ -127,7 +127,7 @@ The objective of this project is to create a visually stunning and interactive g
 **Feedback:** Have to cut down the workload and make sure the features are working. Finish the UIKit and Firebase parts first, and see if have time for the ARKit.
 
 
-# **Week 11 - Final Project Proposal Update**
+# **Week 11 - Final Project Proposal Update 1**
 **Game Title: Dice Explorer**
 
 **Game Concept:**
@@ -167,5 +167,10 @@ This concept creates a straightforward exploration game with an element of risk 
 
 This week I developed a dice rolling feature with CoreMotion Accelerometer and SceneKit. I will continue on building the mine map in the following days!
 ![IMG_0821](https://github.com/molab-itp/content-2023-Fa/assets/53731774/54a9a51e-2470-46a4-82d2-94fd3b723db7)
+
+# **Week 12 - Final Project Proposal Update 2**
+This week I worked on the mine map. And a little add-up for the dice rolling. Now the player could get number result from the dice rolling and gain steps to move in the mine map. But there is something wrong with the counter in the mine map I have to fix up. 
+![IMG_1052](https://github.com/molab-itp/content-2023-Fa/assets/53731774/34f2a614-29dc-4c37-bb16-e6bc585a1bc2)
+
 
 
