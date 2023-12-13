@@ -2,6 +2,8 @@
 All documentation for this week can be found on the Druze Repo and my Final Presentation:
 - [Druze Repo](https://github.com/andrewicus2/druze/tree/main)
 - [Final Presentation](https://www.figma.com/proto/FQBEy3bloUIJs9qN8vAxy5/MoLab?page-id=109%3A157&type=design&node-id=109-158&viewport=515%2C429%2C0.05&t=mhuJgjiGdKGh4NEF-1&scaling=contain&mode=design)
+<img width="70%" alt="DruzeV2" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/4ff7e72f-7dce-4fa8-bba3-610a9dec24ae">
+
 
 ## 12 Homework
 ### Progress on Druze
