@@ -89,3 +89,26 @@ This week I worked on my homepage and added animation effects to my Count Sheep 
 
 ### Week 12
 I updated my homepage and completely redesigned it. I didn't have time to work on my other pages because I had a final due yesterday. I am sure i'll complete my app before next class!
+
+
+### Final Project
+
+References: 
+- https://www.hackingwithswift.com/forums/swiftui/changing-text-when-button-is-pressed/17112
+- https://developer.apple.com/tutorials/swiftui/animating-views-and-transitions
+- https://www.hackingwithswift.com/quick-start/swiftui/how-to-present-a-new-view-using-sheets
+- https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-basic-animations#:~:text=SwiftUI%20has%20built%2Din%20support,when%20that%20specific%20value%20changes.
+- App Storage Demo, AVAudio Player Demo, BucketListDemo
+
+## Sleep App
+
+For my final project, I decided to create a sleep app, using both the knowledge gained from my class and extra research. The app consists of four distinct sections: Counting Sheep, Calming Mix, Sleeping Tips, and a Sleep Log. Each section is used to aid in promoting better sleep.
+
+One of the aspects of this project was learning how to use sheets in SwiftUI to present new views within a page. This approach made the development process useful, as it allowed me to incorporate additional information without the need to create separate files for each new element. 
+
+Storing the sleeping log data was challenging but in the end was useful for my project. I decided to use JSON for data storage, drawing inspiration from clones created in previous assignments. One significant challenge I faced was the deletion of data from the logs. I spent a considerable amount of time troubleshooting, but I didn't have time to fully implement it in my project.
+
+Reflecting on the project, I am happy with the outcome. However, if I had more time, I would focus on achieving a more uniform design across the entire app. I am particularly interested in exploring the integration of external fonts to give the app a unique and personalized feel. This project has been a significant learning experience, and I look forward to applying these insights to future developments.
+
+
+![App Icon](https://github.com/molab-itp/content-2023-Fa/assets/98909098/7e3a0b18-e7cf-41d6-a56a-26da9b7df983)
