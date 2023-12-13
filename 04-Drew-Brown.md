@@ -1,3 +1,15 @@
+## 13 Homework
+All documentation for this week can be found on the Druze Repo and my Final Presentation:
+- [Druze Repo](https://github.com/andrewicus2/druze/tree/main)
+- [Final Presentation](https://www.figma.com/proto/FQBEy3bloUIJs9qN8vAxy5/MoLab?page-id=109%3A157&type=design&node-id=109-158&viewport=515%2C429%2C0.05&t=mhuJgjiGdKGh4NEF-1&scaling=contain&mode=design)
+
+## 12 Homework
+### Progress on Druze
+Big progress was made on Druze this week. I built out the collage creation feature and wrapped it all with a very simple user interface. I have gotten json working and saving the canvas but am having trouble getting that to run efficiently. I need to figure out how to not convert the Data to a UIImage every frame because that is very resource intensive.
+
+<img width="150" alt="DruzeV2" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/0b5c9f30-b977-4a1b-8e26-4e7f14cf7542">
+<img width="150" alt="DruzeV2" src="https://github.com/molab-itp/content-2023-Fa/assets/76884812/ed3936d6-f7b7-4eac-bb5f-cc5f3d930cd9">
+
 ## 11 Homework
 ### Progress on "Druze"
 For the past two weeks, I have been playing around with various ways to make a canvas / photo collage app. The basic functionality I wanted was being able to upload images and manipulate them (drag, resize, rotate) around the canvas. I tried accomplishing this by myself but ended up getting stuck figuring out the best way to structure everything. I played around with [this drawing tutorial](https://www.youtube.com/watch?v=qoL6pBwdANY). 
