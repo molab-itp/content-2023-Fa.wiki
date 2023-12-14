@@ -56,3 +56,9 @@ This week I worked on converting the average colors to emojis to create the abst
 [Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 
 This week I mainly worked on figuring out the UI design and doing some styling for my app. I've found that custom styling in Swift is often challenging since everything has the built-in style already, so I tried my best. I also added a clear image button so that that function can be separate from uploading because at one point I had it clear the image after you added it to your collection, but then I realized that someone might also want to download the image after so I separated those actions. I also started an about page which I will be working on finishing next. This page will explain how the image and color processing works and have an interactive color picker that demonstrates the emoji conversion. 
+
+[Week 13/14 FINAL]<br>
+[Final Project Repo](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)<br>
+[Final Project Presentation](https://docs.google.com/presentation/d/1JzWyJjTxO0zepknAZ-h7kwJJzyyF3HMnjZ_JWlDPsa0/edit?usp=sharing)
+
+This week I finished my app by working on the about page. The about page has the interactive color picker that changes the color of a rectangle. The app takes this input color and converts it to an emoji and displays that over the center of the rectangle. I also added a bit of writing explaining how the app works to process your image. 
