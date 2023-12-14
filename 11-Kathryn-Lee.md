@@ -82,3 +82,9 @@ I spent a lot of time on my Figma prototype, changing the functionalities of the
 [Figma Mockup](https://www.figma.com/file/gvD24OCpvqQCS5vGyDJxn5/earthquake-shakedown-framework?type=design&mode=design&t=Noc3nk4BQKx4G6xr-1)
 
 This week, I was able to make more progress on my final app and learned how to implement a navigational view to link different views to each other. I loaded assets into my homepage and adjusted the generated code from Figma to more accurately fit Xcode. My next steps are to fix the layout of the additional pages and make the app functional through an entire walkthrough.
+
+[Week 14 Final Project](https://github.com/kathrynannelee/molab-2023-kathryn/tree/main/Final-Project)
+
+[Presentation](https://docs.google.com/presentation/d/1wWi1n4hLW7oxSdz8ROO4WAU2MWGB6fSQo4R3DFhNO2s/edit?usp=sharing)
+
+Finished version of Earthquake Shakedown, built on Xcode with SwiftUI.
