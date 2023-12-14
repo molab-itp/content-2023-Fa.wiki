@@ -48,6 +48,7 @@ For my final project, I'm going to be making a personality quiz! My main inspira
 
 <img width="346" alt="Screenshot 2023-12-14 at 2 17 55 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/113394583/be23a83e-04ce-4ef8-a715-ffbb7433850f">
 <img width="346" alt="Screenshot 2023-12-14 at 2 17 40 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/113394583/255ffa86-6e87-412d-8a37-09e6967bad15">
+
 <img width="346" alt="Screenshot 2023-12-14 at 2 17 29 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/113394583/55ed8974-edb6-4192-b22c-889b4c98f650">
 
 
