@@ -78,9 +78,10 @@ This week I implemented a feature to allow users to save a color to their person
 <img width="270" alt="Screenshot 2023-12-06 at 11 19 53 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/1b7e2de6-c3bf-42d6-b4d3-5eb1ae03554b">
 
 [Final Project]
-Project: An app to keep track of your favorite colors, get color recommendations, and learn about color origins and history
 
-What works:
+**Project:** An app to keep track of your favorite colors, get color recommendations, and learn about color origins and history
+
+**What works:**
 1. All Colors Page: Displays a list of colors pulled in from a JSON file(includes color name + HEX value). When users click on a color, they are taken to a secondary page where color information is presented. This includes the RGB value, HEX value, color complement(computed mathematically), and shade and tint gradients(computed mathematically)
 
 
@@ -92,13 +93,15 @@ Users are also able to click the "Generate" button to display a random color fac
 3. Profile Page: On each secondary color information page, there is an "Add to my Colors" button which sends the color to the profile page to save and display. Users are also able to customize basic profile information. Using the "Edit" button in the top right corner, users can modify their name and title.
 
 
-What does not work:
+**What does not work:**
+
 -On basic colors page, I was unsure how to make the entire view scrollable. Currently, the color fact generator maintains a fixed position, covering half of the screen and basic color information
 
 -On the user's profile, saved colors are displayed(name + color) but cannot be clicked into for more information
 
 
-Any plans for further work on project:
+**Any plans for further work on project:**
+
 -Add feature to create different palettes and save + group colors to select palettes
 
 -Add color picker for users to create + save their custom colors
@@ -108,7 +111,8 @@ Any plans for further work on project:
 -Browse through randomly generated color palettes. Implement a swipe left or right model to dismiss/save options.
 
 
-What you learned, major points:
+**What you learned, major points:**
+
 -Swift basics
 
 -JSON: decoding a JSON file, using in views
