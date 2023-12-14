@@ -173,10 +173,16 @@ This week I worked on the mine map. And a little add-up for the dice rolling. No
 
 ![IMG_1052](https://github.com/molab-itp/content-2023-Fa/assets/53731774/95651226-4a98-45a1-b278-234e05930dc0)
 
-# **Week 14 - Final Project**
-[Presentation] (https://www.canva.com/design/DAF28wH9AhM/TGZvh4Aiqk1j7fC5n8uZhw/edit?utm_content=DAF28wH9AhM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+# **Week 13 - Final Project Update 3**
+Got stucked on trying to pass the dice rolling result to the mine map in my storyboard-based project.
+<img width="552" alt="Screenshot 2023-12-14 at 6 28 43 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/42dad9f2-5de3-4d0d-a75c-e71a6a495460">
+<img width="561" alt="Screenshot 2023-12-14 at 6 29 04 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/53731774/a3772243-2ecc-45ba-a585-934709b2cb4e">
+Fixed with changing it to environmentobject. 
 
-[Final Project Code] (https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
+# **Week 14 - Final Project**
+[Presentation](https://www.canva.com/design/DAF28wH9AhM/TGZvh4Aiqk1j7fC5n8uZhw/edit?utm_content=DAF28wH9AhM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+[Final Project Code](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 
 
 
