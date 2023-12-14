@@ -9,7 +9,7 @@
 - Kathryn - [Final Project](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
 - Drew - [Druze](https://github.com/andrewicus2/druze/)
 - Emily S- [Focus & Study App](https://github.com/emikee/molab-2023-emily/tree/main/Final%20Study%20App/Study%20App)
-- Emily S- [CHILI CHILL](https://github.com/Minlync/app-CHILI-CHILL)
+- Evelyn Chen- [CHILI CHILL](https://github.com/Minlync/app-CHILI-CHILL)
 - Your Name/pseudonym -- [Title of homework](Link to your final project)
 
 
