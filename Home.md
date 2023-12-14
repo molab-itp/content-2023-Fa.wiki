@@ -5,7 +5,7 @@
 **Week 14 Final Project Work in progress links**
 
 - Clarissa -- [Final Project](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Final%20Project)
-- Victoria - [Week 14-Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
+- Victoria - [Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 - Kathryn - [Final Project](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
 - Drew - [Druze](https://github.com/andrewicus2/druze/)
 - Emily S- [Focus & Study App](https://github.com/emikee/molab-2023-emily/tree/main/Final%20Study%20App/Study%20App)
