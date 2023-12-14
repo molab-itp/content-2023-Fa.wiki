@@ -7,6 +7,7 @@
 - Clarissa -- [Final Project](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Final%20Project)
 - Victoria - [Week 14-Final Project](https://github.com/vliuv/molab-2023-victoria/tree/main/FinalProject)
 - Kathryn - [Final Project](https://github.com/molab-itp/content-2023-Fa/wiki/11-Kathryn-Lee)
+- Drew - [Druze](https://github.com/andrewicus2/druze/)
 - Your Name/pseudonym -- [Title of homework](Link to your final project)
 
 ## Week 13 Homework
