@@ -1,5 +1,10 @@
 **🛑 some of the demo GIFs take some time to load, please be patient, thank you!🛑**
 
+# Final Project
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week11/Sources/MU_Outdoor.jpg" width="100%">
+<img src="https://github.com/junebee66/molab-2023/blob/main/Week11/Sources/GEO3_Feature_noLogo.png" width="100%">
+Please Visit this [Repo](https://github.com/junebee66/GEO3-App) for all documentation
+
 # 10 Homework
 ## 10.1 Saving Models
 Working on saving scanned model and view as a list <br>
