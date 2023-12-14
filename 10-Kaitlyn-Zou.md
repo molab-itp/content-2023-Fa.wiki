@@ -77,7 +77,7 @@ This week I implemented a feature to allow users to save a color to their person
 <img width="269" alt="Screenshot 2023-12-06 at 11 19 08 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/4442e2ca-4820-498f-9ced-ee4f8afe87d2">
 <img width="270" alt="Screenshot 2023-12-06 at 11 19 53 PM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/1b7e2de6-c3bf-42d6-b4d3-5eb1ae03554b">
 
-[Final Project]
+[Final Project](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
 
 **Project:** An app to keep track of your favorite colors, get color recommendations, and learn about color origins and history
 
