@@ -104,6 +104,7 @@ What you learned, major points:
 -JSON: decoding a JSON file, using in views
 -Sending information across views(environmentObject, observableObject)
 -Styling/SwiftUI
+
 <img width="271" alt="Screenshot 2023-12-14 at 12 23 14 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/ceca5cfb-f0f2-4b8f-8643-ea4fed0cc84b">
 <img width="268" alt="Screenshot 2023-12-14 at 12 23 34 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/3c289a82-46dd-4fcf-89d1-21d01dba859b">
 <img width="259" alt="Screenshot 2023-12-14 at 12 24 02 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/0791e9e9-c2cb-4a0e-924e-71630ddb66c5">
