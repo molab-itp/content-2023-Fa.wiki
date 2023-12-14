@@ -16,7 +16,7 @@
 - Kennon [Weel 13](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%209%20FINALPROJ/WEEK%209%20FINALPROJ)
 - June -- [Week 13](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
 - Emily L -- [Week 13](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
-
+- Sophia -- [Week 13](https://github.com/sedwcreates/molab-2023/tree/main/Week%2013)
 
 
 ## Week 11 Homework
