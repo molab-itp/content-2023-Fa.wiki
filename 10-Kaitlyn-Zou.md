@@ -83,27 +83,40 @@ Project: An app to keep track of your favorite colors, get color recommendations
 What works:
 1. All Colors Page: Displays a list of colors pulled in from a JSON file(includes color name + HEX value). When users click on a color, they are taken to a secondary page where color information is presented. This includes the RGB value, HEX value, color complement(computed mathematically), and shade and tint gradients(computed mathematically)
 
+
 2. Basic Colors Page: Displays a list of basic colors pulled in from a JSON file(includes name, category, type, rgba, and hex information). When users click on a color, they are taken to a secondary page where the color information is presented, alongside shade and tint gradients. 
 
 Users are also able to click the "Generate" button to display a random color fact along with its name, hex code, and a related fact. This information is stored in a predefined list. When the "Generate" button is clicked, a random element is chosen from the list and displayed. 
 
+
 3. Profile Page: On each secondary color information page, there is an "Add to my Colors" button which sends the color to the profile page to save and display. Users are also able to customize basic profile information. Using the "Edit" button in the top right corner, users can modify their name and title.
+
 
 What does not work:
 -On basic colors page, I was unsure how to make the entire view scrollable. Currently, the color fact generator maintains a fixed position, covering half of the screen and basic color information
+
 -On the user's profile, saved colors are displayed(name + color) but cannot be clicked into for more information
+
 
 Any plans for further work on project:
 -Add feature to create different palettes and save + group colors to select palettes
+
 -Add color picker for users to create + save their custom colors
+
 -Insert a photo to extract a 5 color color palette
+
 -Browse through randomly generated color palettes. Implement a swipe left or right model to dismiss/save options.
+
 
 What you learned, major points:
 -Swift basics
+
 -JSON: decoding a JSON file, using in views
+
 -Sending information across views(environmentObject, observableObject)
+
 -Styling/SwiftUI
+
 
 <img width="271" alt="Screenshot 2023-12-14 at 12 23 14 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/ceca5cfb-f0f2-4b8f-8643-ea4fed0cc84b">
 <img width="268" alt="Screenshot 2023-12-14 at 12 23 34 AM" src="https://github.com/molab-itp/content-2023-Fa/assets/121917589/3c289a82-46dd-4fcf-89d1-21d01dba859b">
