@@ -15,7 +15,7 @@
 - Nora - [Week 13](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project/Facemesh)
 - Kennon [Weel 13](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/WEEK%209%20FINALPROJ/WEEK%209%20FINALPROJ)
 - June -- [Week 13](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
-- Emily -- [Week 13](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
+- Emily L -- [Week 13](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 
 
 
