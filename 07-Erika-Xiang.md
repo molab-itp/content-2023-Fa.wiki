@@ -173,5 +173,10 @@ This week I worked on the mine map. And a little add-up for the dice rolling. No
 
 ![IMG_1052](https://github.com/molab-itp/content-2023-Fa/assets/53731774/95651226-4a98-45a1-b278-234e05930dc0)
 
+# **Week 14 - Final Project**
+[Presentation] (https://www.canva.com/design/DAF28wH9AhM/TGZvh4Aiqk1j7fC5n8uZhw/edit?utm_content=DAF28wH9AhM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+[Final Project Code] (https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
+
 
 
