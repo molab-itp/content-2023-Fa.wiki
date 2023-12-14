@@ -37,3 +37,9 @@ This week I edited the world clock app I created previously to look more aesthet
 For my final project, I would like to develop a Figma app prototype called "StyleBook" that I created for selecting outfits digitally. StyleBook enables users to document every article of clothing they own, as well as any that they may purchase, to create a digital closet. All they have to do is either scan the clothing item or look it up in the app’s comprehensive database. From there, clothing items are automatically divided into categories like tops, bottoms, shoes, accessories, etc. When the time comes to choose an outfit for the day, users can simply open the app and scroll through their options until they find the right combination. StyleBook makes it incredibly easy to visualize all of your outfits without having to try on fifty different combinations. <br>
 <br>
 Link to the prototype I created: https://www.figma.com/proto/zCSxqcxNQhZj1ZBWRhiC0G/StyleBook-Prototype?type=design&t=02L92TdKneJa6wPg-1&scaling=scale-down&page-id=0%3A1&node-id=1-273&starting-point-node-id=1%3A273&mode=design
+
+# Week 11
+Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously.
+
+# Week 13
+![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/BitezApp.png)
