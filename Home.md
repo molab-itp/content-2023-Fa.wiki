@@ -51,7 +51,7 @@
 - Evelyn -- [Week 11](https://github.com/Minlync/molab-2023-evelyn/tree/main/week12/CHILI%20CHILL-APP-week12)
 - Erika - [Week 11](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 - June -- [Week 11](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
-- Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
+- Nora-- [Week 11](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 
 ## Week 10 Homework
 
@@ -74,7 +74,7 @@
 
 - Kennon -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/12-Kennon-Cummings#week-10), [Week 10 part 2](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2010%20WeSplit)
   -Evelyn -- [Week 10](https://github.com/Minlync/molab-2023-evelyn/tree/main/week10/CHILI%20CHILL-APP)
-- Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
+- Nora-- [Week 10](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 
 ## Week 09 Homework
 
