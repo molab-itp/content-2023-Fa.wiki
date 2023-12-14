@@ -11,6 +11,7 @@
 - Emily S- [Focus & Study App](https://github.com/emikee/molab-2023-emily/tree/main/Final%20Study%20App/Study%20App)
 - Evelyn Chen- [CHILI CHILL](https://github.com/Minlync/app-CHILI-CHILL)
 - Kaitlyn Zou - [Color App](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
+- Emily Luo - [Bitez](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 - Your Name/pseudonym -- [Title of homework](Link to your final project)
 
 
