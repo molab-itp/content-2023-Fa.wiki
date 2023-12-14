@@ -42,3 +42,6 @@ For this week, I worked on data models, which helped me with saving data and for
 
 Brainstorm:
 I have a secondary option for my final idea, which also involves location. I wanted to create an app which focused on community fridges around the city and allowing people to access their storage and contents via a application.
+
+Week 11:
+
