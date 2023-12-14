@@ -86,7 +86,6 @@ This week I implemented a feature to allow users to save a color to their person
 
 
 2. Basic Colors Page: Displays a list of basic colors pulled in from a JSON file(includes name, category, type, rgba, and hex information). When users click on a color, they are taken to a secondary page where the color information is presented, alongside shade and tint gradients. 
-
 Users are also able to click the "Generate" button to display a random color fact along with its name, hex code, and a related fact. This information is stored in a predefined list. When the "Generate" button is clicked, a random element is chosen from the list and displayed. 
 
 
