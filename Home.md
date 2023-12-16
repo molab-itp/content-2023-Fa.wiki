@@ -13,6 +13,7 @@
 - Kaitlyn Zou - [Color App](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09/ColorApp)
 - Emily Luo - [Bitez](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 - Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
+- Kennon -- [What Season are You?](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2014%20Final)
 
 
 ## Week 13 Homework
