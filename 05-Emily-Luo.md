@@ -12,7 +12,7 @@ I created this Xcode playground that generates text art of Hello Kitty using onl
 I'm also currently working through Days 1-14 of 100 Days of SwiftUI. I got through the first four weeks. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
 
 # Week 2
-[Week 2 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%202/Image/Image.playground/Contents.swift) <br>
+[Week 2 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%202/Image/Image.playground) <br>
 This week I created an Xcode playground that makes an 1024x1024 image by playing around with the arrangement of different space-related emojis. I chose a galaxy emoji for the background, and implemented the rocket ship, astronaut, shooting star, and Saturn emojis to be randomly placed across the canvas. I'm pretty satisfied with the result, but I do think it needs a bit of troubleshooting since it takes so long to actually generate the image. <br>
 <br>
 I also continued to work through days 5-10 of 100 Days of SwiftUI. The content I learned about this week was a bit confusing than the previous days, but it was helpful nonetheless. I do feel like I need a bit more practice before proceeding to days 11-14.
