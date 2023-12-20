@@ -65,4 +65,5 @@ https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_
 https://developer.apple.com/tutorials/swiftui/creating-and-combining-views <br>
 https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-and-compose-custom-views <br>
 https://developer.apple.com/documentation/swiftui/building-layouts-with-stack-views <br>
+I created a logo for the app and developed the cart feature of the app. If I were to develop this further, I'd like to make all of the tabs actually functional, such as the snacks of each individual country and the payment step. I'd like to figure out how to incorporate Apple pay into my app. I'd also like to make it a bit more cohesive with the styling and get rid of any unnecessary UI. Here's the final result: <br>
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez.png)
