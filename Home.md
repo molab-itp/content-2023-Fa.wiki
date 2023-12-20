@@ -136,6 +136,7 @@
 - Emily -- [week 7](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
 - Evelyn -- [Week 07](https://github.com/Minlync/molab-2023-evelyn/tree/main/week7)
 - Clarissa -- [Week 07](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%207)
+- Emily L -- [Week 7](https://github.com/emilyqluo/molab-2023/tree/main/Week%207/Calmaria%20Demo/Calmaria%20Demo)
 
 ## Week 06 Homework
 
