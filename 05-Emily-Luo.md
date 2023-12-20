@@ -48,7 +48,7 @@ For my final project, I would like to develop a Figma app prototype called "Styl
 Link to the prototype I created previously: https://www.figma.com/proto/zCSxqcxNQhZj1ZBWRhiC0G/StyleBook-Prototype?type=design&t=02L92TdKneJa6wPg-1&scaling=scale-down&page-id=0%3A1&node-id=1-273&starting-point-node-id=1%3A273&mode=design
 
 # Week 11
-Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously. <br>
+Changed concept for final project to a snack app where the user can order snacks from around the world. Original concept was a bit too ambitious and would involve setting up a social media aspect. This new idea is based on a Figma prototype I created previously. I wanted to create this app because not everyone has the privilege of having multiple ethnic grocery stores in their area, so "Bitez" will make it easy for users to access snacks from various countries. I'm not sure if I'll have the time to fully develop a view for each country's snacks, but I'll see what I can do given the circumstances. <br>
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez_figma.png)
 
 # Week 12
