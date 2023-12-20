@@ -66,9 +66,9 @@ https://medium.com/@rizal_hilman/building-a-simple-todo-list-app-with-swiftui-c6
 # Week 9
 [Week 9 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Task%20Manager) <br>
 I continued to develop my Week 8 Demo by adding the task management feature. Previously, I just worked on the scrolling calendar, but now users are able to add specific tasks and events which they can schedule within their calendar. <br>
-<img width="300" alt="task 1" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task1.png">
-<img width="300" alt="task 2" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task3.png">
-<img width="300" alt="task 3" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task2.png">
+<img width="250" alt="task 1" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task1.png">
+<img width="250" alt="task 2" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task3.png">
+<img width="250" alt="task 3" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/task2.png">
 
 # Week 10
 Expanding on Week 6 Demo~ <br>
