@@ -54,4 +54,10 @@ Changed concept for final project to a snack app where the user can order snacks
 Figuring out how to translate the styling of the Figma prototype I created, using different plugins to get different results. Experimenting with the layout, trying to stay true to the guidelines I set for myself. Used various Youtube tutorials and other online tools to see what I can accomplish.
 
 # Week 13
+Resources: <br>
+https://www.youtube.com/watch?v=fwG1pDgytDc <br>
+https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app <br>
+https://developer.apple.com/tutorials/swiftui/creating-and-combining-views <br>
+https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-and-compose-custom-views <br>
+https://developer.apple.com/documentation/swiftui/building-layouts-with-stack-views <br>
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez.png)
