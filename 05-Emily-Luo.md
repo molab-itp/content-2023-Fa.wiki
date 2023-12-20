@@ -49,5 +49,8 @@ Link to the prototype I created: https://www.figma.com/proto/zCSxqcxNQhZj1ZBWRhi
 Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously. <br>
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez_figma.png)
 
+# Week 12
+Figuring out how to translate the styling of the Figma prototype I created, using different plugins to get different results. Experimenting with the layout, trying to stay true to the guidelines I set for myself. Used various Youtube tutorials and other online tools to see what I can accomplish.
+
 # Week 13
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez.png)
