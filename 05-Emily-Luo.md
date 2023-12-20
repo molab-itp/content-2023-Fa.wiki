@@ -43,6 +43,8 @@ Created a digital closet app where the user can upload pictures of pieces within
 
 # Week 7 
 [Week 7 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%207/Calmaria%20Demo/Calmaria%20Demo) <br>
+<img width="300" alt="calmaria 1" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria1.png">
+<img width="300" alt="calmaria 2" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria2.png">
 
 # Week 10
 Expanding on Week 6 Demo~ <br>
