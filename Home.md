@@ -155,7 +155,7 @@
 - Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
 - Kennon [Week 06](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%206)
 - Evelyn [Week 06](https://github.com/Minlync/molab-2023-evelyn/tree/main/week6/project2-flag)
-- Emily [Week 06](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
+- Emily L -- [Week 06](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
 
 ## Week 05 Homework
 
