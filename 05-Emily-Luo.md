@@ -38,7 +38,7 @@ This week I edited the world clock app I created previously to be more organized
 
 # Week 6
 [Week 6 Demo](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App) <br>
-Created a digital closet app where the user can upload pictures of pieces within their closet and categorize everything to their liking.
+Created a digital closet app where the user can upload pictures of pieces within their closet and categorize everything to their liking. <br>
 <img width="300" alt="StyleBook" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/StyleBook%20copy.png"> <br>
 
 # Week 10
