@@ -153,7 +153,7 @@
 - Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
 - Kennon [Week 06](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%206)
 - Evelyn [Week 06](https://github.com/Minlync/molab-2023-evelyn/tree/main/week6/project2-flag)
-- Emily [Week 06](https://github.com/emikee/molab-2023-emily/tree/main/week%2005)
+- Emily [Week 06](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
 
 ## Week 05 Homework
 
@@ -175,7 +175,7 @@
 - Evelyn -- [Week 05](https://github.com/Minlync/molab-2023-evelyn/tree/main/week5)
 - Clarissa -- [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
 - Merabella -- [Week 04/5](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%205)
-- Emily L -- [Week 5](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift)
+- Emily L -- [Week 5](https://github.com/emilyqluo/molab-2023/tree/main/Week%205/Edited%20Time%20App/Time)
 
 ## Week 04 Homework
 
@@ -199,7 +199,7 @@
 - Emily --[Week 04](https://github.com/emikee/molab-2023/tree/main/week%2004/Audio%20App)
 - Drew --[Laundry Timer](https://github.com/andrewicus2/molab-2023/tree/main/week04)
 - Merabella - my repo would not update!
-- Emily L -- [Week 4](https://github.com/emilyqluo/molab-2023/blob/main/Week%204/Time/Time/TimeApp.swift)
+- Emily L -- [Week 4](https://github.com/emilyqluo/molab-2023/tree/main/Week%204/Time/Time)
 
 ## Week 03 Homework
 
@@ -224,7 +224,7 @@
 - Drew -- [Squiggles](https://github.com/andrewicus2/molab-2023/tree/43cb49693d6109e28f875eb9e884bdf35f98bacc/week03)
 - Sophia -- [Random Color Picker](https://github.com/sedwcreates/molab-2023/tree/main/Week%2003)
 - Merabella -- [Week 03](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%203)
-- Emily L -- [Week 3](https://github.com/emilyqluo/molab-2023/blob/main/Week%203/Random%20Elements%20App/ContentView.swift)
+- Emily L -- [Week 3](https://github.com/emilyqluo/molab-2023/tree/main/Week%203/Random/Random)
 
 ## Week 02 Homework
 
@@ -249,7 +249,7 @@
 - Evelyn CHen-- [Week 02](https://github.com/Minlync/molab-2023/tree/main/week2)
 - Merabella-- [Week 02](https://github.com/lala-mermer/molab-2023/tree/main/Week%202/Playground_2.playground)
 - Sophia-- [Week 02](https://github.com/sedwcreates/molab-2023/tree/main/Week%2002/Assignment02.playground/Pages)
-- Emily Luo -- [Week 2](https://github.com/emilyqluo/molab-2023/blob/main/Week%202/Image/Image.playground/Contents.swift)
+- Emily Luo -- [Week 2](https://github.com/emilyqluo/molab-2023/tree/main/Week%202/Image/Image.playground)
 
 ## Week 01 Homework
 
@@ -276,4 +276,4 @@
 - Merabella-- [Week 01 Demo](https://github.com/lala-mermer/molab-2023/tree/main/Week%201)
 - Evelyn Chen-- [Week 01 Demo](https://github.com/Minlync/molab-2023/tree/main/week1)
 - Emily Shen -- [Week 01 Demo](https://github.com/emikee/molab-2023/tree/main/week%2001/MyPlayground.playground)
-- Emily Luo -- [Week 1 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%201/Text%20Art/TextArt.playground/Contents.swift)
+- Emily Luo -- [Week 1 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%201/Text%20Art/TextArt.playground)
