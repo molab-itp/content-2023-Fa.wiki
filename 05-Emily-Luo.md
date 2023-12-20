@@ -47,7 +47,7 @@ I decided to challenge myself this week and create a clone of the app "Calmaria"
 https://developer.apple.com/documentation/swiftui/visualeffect <br> 
 https://developer.apple.com/videos/play/wwdc2023/10156/ <br>
 https://www.hackingwithswift.com/quick-start/swiftui/how-to-add-visual-effect-blurs <br>
-https://www.hackingwithswift.com/quick-start/swiftui/how-to-dynamically-adjust-the-appearance-of-a-view-based-on-its-size-and-location <br>  
+https://www.hackingwithswift.com/quick-start/swiftui/how-to-dynamically-adjust-the-appearance-of-a-view-based-on-its-size-and-location  
 https://swiftwithmajid.com/2023/11/07/visual-effects-in-swiftui/ <br> 
 <img width="300" alt="calmaria 1" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria1.png">
 <img width="300" alt="calmaria 2" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria2.png">
