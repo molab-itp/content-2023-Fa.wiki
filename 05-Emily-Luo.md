@@ -54,6 +54,10 @@ Changed concept for final project to a snack app where the user can order snacks
 Figuring out how to translate the styling of the Figma prototype I created, using different plugins to get different results. Experimenting with the layout, trying to stay true to the guidelines I set for myself. Used various Youtube tutorials and other online tools to see what I can accomplish.
 
 # Week 13
+<img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/Simulator%20Screenshot%20-%20iPhone%2015%20Pro%20-%202023-12-19%20at%2019.54.43.png">
+<img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/Simulator%20Screenshot%20-%20iPhone%2015%20Pro%20-%202023-12-19%20at%2019.54.57.png">
+
+# Week 14
 Resources: <br>
 https://www.youtube.com/watch?v=fwG1pDgytDc <br>
 https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app <br>
