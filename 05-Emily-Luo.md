@@ -21,7 +21,7 @@ I also continued to work through days 5-10 of 100 Days of SwiftUI. The content I
 
 # Week 3
 [Week 3 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%203/Random/Random) <br>
-![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/random_app.png) <br>
+<img width="300" alt="Random App" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/random_app.png"> <br>
 For the Week 3 assignment I created a single view SwiftUI app that produces an image that is composed of random shapes of various colors including red, green, blue, orange, purple, and yellow. This one took me a while to figure out, since the file configuration was a bit confusing but it eventually worked out. <br>
 <br>
 I worked through days 11-14 of the SwiftUI tutorial. I'm feeling a bit lost, but I think I just need to put my skills to use by writing some code. 
