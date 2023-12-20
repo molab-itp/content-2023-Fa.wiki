@@ -53,6 +53,7 @@
 - Erika - [Week 11](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 - June -- [Week 11](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
 - Nora-- [Week 11](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
+- Emily L -- [Week 11](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 
 ## Week 10 Homework
 
