@@ -49,4 +49,4 @@ Link to the prototype I created: https://www.figma.com/proto/zCSxqcxNQhZj1ZBWRhi
 Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously.
 
 # Week 13
-![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/BitezApp.png)
+![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez.png)
