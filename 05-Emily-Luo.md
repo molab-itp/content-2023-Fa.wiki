@@ -7,6 +7,7 @@ I love listening to music on the go, especially since it's nice to tune out the 
 
 ## 1.2 Homework
 [Week 1 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%201/Text%20Art/TextArt.playground) <br>
+![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/hello_kitty.png) <br>
 I created this Xcode playground that generates text art of Hello Kitty using only special characters. <br>
 <br>
 I'm also currently working through Days 1-14 of 100 Days of SwiftUI. I got through the first four weeks. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
@@ -24,11 +25,11 @@ For the Week 3 assignment I created a single view SwiftUI app that produces an i
 I worked through days 11-14 of the SwiftUI tutorial. I'm feeling a bit lost, but I think I just need to put my skills to use by writing some code. 
 
 # Week 4
-[Week 4 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%204/Time/Time/TimeApp.swift) <br>
+[Week 4 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%204/Time/Time) <br>
 For Week 4 I created a multi-screen SwiftUI app that shows you different clocks from time zones across the world. I need to work on the styling to make the app a bit more aesthetically pleasing, but this definitely gets the point across.
 
 # Week 5
-[Week 5 Demo](https://github.com/emilyqluo/molab-2023/blob/main/Week%205/Edited%20Time%20App/Time/ContentView.swift) <br>
+[Week 5 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%205/Edited%20Time%20App/Time) <br>
 This week I edited the world clock app I created previously to look more aesthetically pleasing.
 
 # Week 6
