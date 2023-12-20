@@ -54,7 +54,7 @@ Changed concept for final project to a snack app where the user can order snacks
 Figuring out how to translate the styling of the Figma prototype I created, using different plugins to get different results. Experimenting with the layout, trying to stay true to the guidelines I set for myself. Used various Youtube tutorials and other online tools to see what I can accomplish.
 
 # Week 13
-Developed the home page of the app with various online resources, namely using Hacking With Swift and Stack Overflow. I also created the page view with all of the snacks displayed in rows, rather than the sliding feature used in the homepage. I haven't quite figured out the cart feature, but I'll look into it and see if I can make it a popup at the bottom of the screen so users can easily see how many items they have in their cart.
+Developed the home page of the app with various online resources, namely using Hacking With Swift and Stack Overflow. I also created the page view with all of the snacks displayed in rows, rather than the sliding feature used in the homepage. I haven't quite figured out the cart feature, but I'll look into it and see if I can make it a popup at the bottom of the screen so users can easily see how many items they have in their cart. <br>
 <img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/Simulator%20Screenshot%20-%20iPhone%2015%20Pro%20-%202023-12-19%20at%2019.54.43.png">
 <img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/Simulator%20Screenshot%20-%20iPhone%2015%20Pro%20-%202023-12-19%20at%2019.54.57.png">
 
