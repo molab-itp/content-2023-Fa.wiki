@@ -95,6 +95,7 @@
 - Drew -- [Week 09](https://github.com/andrewicus2/molab-2023-drew/tree/main/week09)
 - Kaitlyn -- [Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
 - Evelyn -- [Week 09](https://github.com/Minlync/molab-2023-evelyn/tree/main/week9/CHILI%20CHILL-APP)
+- Emily L -- [Week 9](https://github.com/emilyqluo/molab-2023/tree/main/Task%20Manager)
 
 ## Week 08 Homework
 
