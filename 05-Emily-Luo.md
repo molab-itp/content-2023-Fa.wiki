@@ -7,34 +7,34 @@ I love listening to music on the go, especially since it's nice to tune out the 
 
 ## 1.2 Homework
 [Week 1 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%201/Text%20Art/TextArt.playground) <br>
-<img width="250" alt="Hello Kitty" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/hello_kitty.png"> <br>
 I created this Xcode playground that generates text art of Hello Kitty using only special characters. <br>
+<img width="250" alt="Hello Kitty" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/hello_kitty.png"> <br>
 <br>
 I'm also currently working through Days 1-14 of 100 Days of SwiftUI. I got through the first four weeks. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
 
 # Week 2
 [Week 2 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%202/Image/Image.playground) <br>
-<img width="250" alt="Emoji Image" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/image_generator.png"> <br>
 This week I created an Xcode playground that makes an 1024x1024 image by playing around with the arrangement of different space-related emojis. I chose a galaxy emoji for the background, and implemented the rocket ship, astronaut, shooting star, and Saturn emojis to be randomly placed across the canvas. I'm pretty satisfied with the result, but I do think it needs a bit of troubleshooting since it takes so long to actually generate the image. <br>
+<img width="250" alt="Emoji Image" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/image_generator.png"> <br>
 <br>
 I also continued to work through days 5-10 of 100 Days of SwiftUI. The content I learned about this week was a bit confusing than the previous days, but it was helpful nonetheless. I do feel like I need a bit more practice before proceeding to days 11-14.
 
 # Week 3
 [Week 3 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%203/Random/Random) <br>
-<img width="300" alt="Random App" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/random_app.png"> <br>
 For the Week 3 assignment I created a single view SwiftUI app that produces an image that is composed of random shapes of various colors including red, green, blue, orange, purple, and yellow. This one took me a while to figure out, since the file configuration was a bit confusing but it eventually worked out. <br>
+<img width="300" alt="Random App" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/random_app.png"> <br>
 <br>
 I worked through days 11-14 of the SwiftUI tutorial. I'm feeling a bit lost, but I think I just need to put my skills to use by writing some code. 
 
 # Week 4
 [Week 4 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%204/Time/Time) <br>
+For Week 4 I created a multi-screen SwiftUI app that shows you different clocks from time zones across the world. I need to work on the styling to make the app a bit more aesthetically pleasing, but this definitely gets the point across. <br>
 <img width="300" alt="World Clocks" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/world_clocks.png"> <br>
-For Week 4 I created a multi-screen SwiftUI app that shows you different clocks from time zones across the world. I need to work on the styling to make the app a bit more aesthetically pleasing, but this definitely gets the point across.
 
 # Week 5
 [Week 5 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%205/Edited%20Time%20App/Time) <br>
+This week I edited the world clock app I created previously to look more aesthetically pleasing. <br>
 <img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/world_clocks2.png"> <br>
-This week I edited the world clock app I created previously to look more aesthetically pleasing.
 
 # Week 6
 [Week 6 Demo](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App)
