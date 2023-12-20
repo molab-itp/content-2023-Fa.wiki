@@ -46,7 +46,8 @@ For my final project, I would like to develop a Figma app prototype called "Styl
 Link to the prototype I created: https://www.figma.com/proto/zCSxqcxNQhZj1ZBWRhiC0G/StyleBook-Prototype?type=design&t=02L92TdKneJa6wPg-1&scaling=scale-down&page-id=0%3A1&node-id=1-273&starting-point-node-id=1%3A273&mode=design
 
 # Week 11
-Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously.
+Changed concept for final project to a snack app where the user can order snacks from around the world. Based on a Figma prototype I created previously. <br>
+![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez_figma.png)
 
 # Week 13
 ![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/bitez.png)
