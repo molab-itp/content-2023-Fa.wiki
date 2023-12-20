@@ -7,7 +7,7 @@ I love listening to music on the go, especially since it's nice to tune out the 
 
 ## 1.2 Homework
 [Week 1 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%201/Text%20Art/TextArt.playground) <br>
-![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/hello_kitty.png) <br>
+![](https://github.com/emilyqluo/molab-2023/blob/main/Documentation/hello_kitty.png | width=100) <br>
 I created this Xcode playground that generates text art of Hello Kitty using only special characters. <br>
 <br>
 I'm also currently working through Days 1-14 of 100 Days of SwiftUI. I got through the first four weeks. I haven't had too much trouble so far, everything I've learned has been pretty self-explanatory. I'm excited to put everything to use in mobile app development.
