@@ -60,6 +60,8 @@ Developed the home page of the app with various online resources, namely using H
 <img width="300" alt="World Clocks Edited" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/Simulator%20Screenshot%20-%20iPhone%2015%20Pro%20-%202023-12-19%20at%2019.54.57.png">
 
 # Week 14
+[Bitez App](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App/Snacks%20App) <br>
+<br>
 Resources: <br>
 https://www.youtube.com/watch?v=fwG1pDgytDc <br>
 https://developer.apple.com/documentation/swiftui/food_truck_building_a_swiftui_multiplatform_app <br>
