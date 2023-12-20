@@ -43,6 +43,12 @@ Created a digital closet app where the user can upload pictures of pieces within
 
 # Week 7 
 [Week 7 Demo](https://github.com/emilyqluo/molab-2023/tree/main/Week%207/Calmaria%20Demo/Calmaria%20Demo) <br>
+I decided to challenge myself this week and create a clone of the app "Calmaria" that is currently offered in the App Store. The app is modeled to guide users through breathing techniques and exercises that are designed to bring your body to a deep relaxation state. The main technique exemplified in the app is the 4-7-8 method which is simply inhaling for 4 seconds, holding your breath for 7 seconds and exhaling for 8 seconds. I recreated the UI of the app by researching and using visual effects, specifically animation. In order to start the breathing exercise, the user taps the circle in the middle which will inflate like a balloon to mimic breathing patterns. I've linked the resources I utilized below. <br>
+https://developer.apple.com/documentation/swiftui/visualeffect <br> 
+https://developer.apple.com/videos/play/wwdc2023/10156/ <br>
+https://www.hackingwithswift.com/quick-start/swiftui/how-to-add-visual-effect-blurs <br>
+https://www.hackingwithswift.com/quick-start/swiftui/how-to-dynamically-adjust-the-appearance-of-a-view-based-on-its-size-and-location <br>  
+https://swiftwithmajid.com/2023/11/07/visual-effects-in-swiftui/ <br> 
 <img width="300" alt="calmaria 1" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria1.png">
 <img width="300" alt="calmaria 2" src="https://github.com/emilyqluo/molab-2023/blob/main/Documentation/calmaria2.png">
 
