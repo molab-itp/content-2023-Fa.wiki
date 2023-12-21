@@ -89,5 +89,7 @@ I added structs and classes to my project to categorize the various elements of 
 Week 14:
 I utilized the sample objects between views and also displaying information about said item when clicking on the information button in the view. The donation screen allows the user to create an item and add it to the shelf. The shelf is currently not being altered due to the absence of being able to save files, but with added work on the JSON mechanics, I can implement that into the code. I got some nice views with color assets and images, however the different sizes got the best of me, as the scale code affected each one differently, so I would probably have to find a way to make each image size the same, or manually adjust each one to be a specific size so that they are all affected differently.
 
+Presentation: [Local Share Presentation](https://www.canva.com/design/DAF3maDvjZQ/9GW_SIBZTIrSAIPXfpAOEg/edit?utm_content=DAF3maDvjZQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 
 
