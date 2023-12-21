@@ -69,3 +69,25 @@ Week 12: Create a UX experience via Figma to figure out the user flow
 Week 13: Create models for the app to create items that are storable within eachother (ig. item -> shelf -> fridge)
 Week 14: Clean up app with UI elements and add colors and images to include some visual language.
 
+Week 12:
+
+Created a figma prototype that details the user flow. Really liked the idea of the menu headers showing up within the map and also there being an oppurtunity for people to log when they take items. Not sure if I want to keep that feature in, but doesn't hurt to mock up for now. Also wanted to use very whimsical clip art-like designs to visually make it feel soft. 
+[Fridge Prototype](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+
+Tutorials i found to reference throughout the project:
+* https://www.youtube.com/watch?v=v62IOA-eLsE
+* https://www.youtube.com/watch?v=wZinqpiAEiA
+* https://www.youtube.com/watch?v=ffyJXfZCd4c
+* https://www.youtube.com/watch?v=tkOnXG-sNks
+* https://www.youtube.com/watch?v=O0FSDNOXCl0
+* https://www.youtube.com/watch?v=fnHxRvryVMM
+
+
+Week 13:
+I added structs and classes to my project to categorize the various elements of the app. I also created some view models to sort the list of the objects. I tried using core data for saving information, but that did not work out and I couldn't figure out how to call and recall objects. I also tried using JSON but trying to port the code kind of broke the project and I am currently trying to figure out how to create this proof of concept with the JSON data, or maybe just using predetermined sample objects for the sake of scope and time. Using the sample objects, I found a way to change the values of the item presented in donation view to then add to a shelf.
+
+Week 14:
+I utilized the sample objects between views and also displaying information about said item when clicking on the information button in the view. The donation screen allows the user to create an item and add it to the shelf. The shelf is currently not being altered due to the absence of being able to save files, but with added work on the JSON mechanics, I can implement that into the code. I got some nice views with color assets and images, however the different sizes got the best of me, as the scale code affected each one differently, so I would probably have to find a way to make each image size the same, or manually adjust each one to be a specific size so that they are all affected differently.
+
+
+
