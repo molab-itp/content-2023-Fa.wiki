@@ -15,7 +15,7 @@
 - Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Kennon -- [What Season are You?](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2014%20Final)
 
--Ahmed DB - [wk 14](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+* Ahmed DB - [wk 14](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0), [Final Presentation](https://www.canva.com/design/DAF3maDvjZQ/9GW_SIBZTIrSAIPXfpAOEg/edit?utm_content=DAF3maDvjZQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## Week 13 Homework
 
@@ -57,7 +57,7 @@
 - June -- [Week 11](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
 - Nora-- [Week 11](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Emily L -- [Week 11](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
--Ahmed DB - [wk 11](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+* Ahmed DB - [wk 11](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
 
 
 ## Week 10 Homework
