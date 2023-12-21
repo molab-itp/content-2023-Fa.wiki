@@ -15,9 +15,7 @@
 - Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Kennon -- [What Season are You?](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2014%20Final)
 
--Ahmed DB --[Week 14]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
-(https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+-Ahmed DB - [wk 14](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
 
 ## Week 13 Homework
 
@@ -37,13 +35,8 @@
 - Emily L -- [Week 13](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 - Sophia -- [Week 13](https://github.com/sedwcreates/molab-2023/tree/main/Week%2013)
 
--Ahmed DB --[Week 12]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
-(https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+-Ahmed DB - [wk 13](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
 
--Ahmed DB --[Week 13]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
-(https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
 
 ## Week 11 Homework
 
@@ -64,9 +57,8 @@
 - June -- [Week 11](https://github.com/junebee66/molab-2023/tree/main/Week11/ThreeTubes)
 - Nora-- [Week 11](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Emily L -- [Week 11](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
--Ahmed DB - [Week 11]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
-- (https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+-Ahmed DB - [wk 11](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0)
+
 
 ## Week 10 Homework
 
@@ -91,8 +83,8 @@
   -Evelyn -- [Week 10](https://github.com/Minlync/molab-2023-evelyn/tree/main/week10/CHILI%20CHILL-APP)
 - Nora-- [Week 10](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Emily L -- [Week 10](https://github.com/molab-itp/content-2023-Fa/wiki/05-Emily-Luo#week-10)
--Ahmed DB - [Week 10]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
+-Ahmed DB - [wk 10](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets)
+
 
 ## Week 09 Homework
 
@@ -111,8 +103,8 @@
 - Kaitlyn -- [Week 09](https://github.com/zoukaitlyn/molab-2023-kaitlyn/tree/main/Week09)
 - Evelyn -- [Week 09](https://github.com/Minlync/molab-2023-evelyn/tree/main/week9/CHILI%20CHILL-APP)
 - Emily L -- [Week 9](https://github.com/emilyqluo/molab-2023/tree/main/Task%20Manager)
--Ahmed Db - [Week 9]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/DateAndTime/DateAndTime)
+-Ahmed Db - [wk 9](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/DateAndTime/DateAndTime)
+
 
 ## Week 08 Homework
 
@@ -136,8 +128,8 @@
 - Adam --[Week 08](https://docs.google.com/presentation/d/1owfq8MCbBp3fODWKjfsLRZzDHFgY9UqyaXINLEBpuJo/edit#slide=id.g27c61f050af_4_0)
 - Emily L -- [Week 8](https://github.com/emilyqluo/molab-2023/tree/main/Task%20Manager)
 
--- Ahmed DB -- [Week 8]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/DateAndTime/DateAndTime)
+-- Ahmed DB -- [wk 8](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/DateAndTime/DateAndTime)
+
 
 ## Week 07 Homework
 
@@ -160,8 +152,8 @@
 - Clarissa -- [Week 07](https://github.com/cp3636/molab-2023-Clarissa/tree/main/Week%207)
 - Emily L -- [Week 7](https://github.com/emilyqluo/molab-2023/tree/main/Week%207/Calmaria%20Demo/Calmaria%20Demo)
 
--- Ahmed DB - [Week 7]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/Ahmed_Dadabai_Tutorial1)
+-- Ahmed DB - [wk 7](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk9/Ahmed_Dadabai_Tutorial1)
+
 
 ## Week 06 Homework
 
@@ -181,10 +173,9 @@
 - Erika -- [Week 06](https://github.com/erikaen/molab-2023/tree/main/Week%2006%20Data%20and%20App)
 - Kennon [Week 06](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%206)
 - Evelyn [Week 06](https://github.com/Minlync/molab-2023-evelyn/tree/main/week6/project2-flag)
-- Emily L -- [Week 06](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
+- Emily L -- [wk 6](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
 
-- Ahmed DB -- [Week 6]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk8/UserLocation)
+- Ahmed DB -- [wk6](https://github.com/emilyqluo/molab-2023/tree/main/StyleBook%20App/StyleBook/StyleBook)
 
 ## Week 05 Homework
 
@@ -206,10 +197,9 @@
 - Evelyn -- [Week 05](https://github.com/Minlync/molab-2023-evelyn/tree/main/week5)
 - Clarissa -- [Week 04/5](https://github.com/cp3636/molab-2023/tree/main/Week%204/Homework4)
 - Merabella -- [Week 04/5](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%205)
-- Emily L -- [Week 5](https://github.com/emilyqluo/molab-2023/tree/main/Week%205/Edited%20Time%20App/Time)
+- Emily L -- [wk 5](https://github.com/emilyqluo/molab-2023/tree/main/Week%205/Edited%20Time%20App/Time)
 
-- Ahmed DB -- [Week5]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk8/UserLocation)
+- Ahmed DB -- [wk 5](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk8/UserLocation)
 
 ## Week 04 Homework
 
@@ -234,8 +224,7 @@
 - Drew --[Laundry Timer](https://github.com/andrewicus2/molab-2023/tree/main/week04)
 - Merabella - my repo would not update!
 - Emily L -- [Week 4](https://github.com/emilyqluo/molab-2023/tree/main/Week%204/Time/Time)
-- Ahmed DB -- [Week 4]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk4/DateTimeTester)
+- Ahmed DB -- [week 4](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/wk4/DateTimeTester)
 
 ## Week 03 Homework
 
@@ -262,8 +251,7 @@
 - Merabella -- [Week 03](https://github.com/lala-mermer/molab-2023-merabella/tree/main/Week%203)
 - Emily L -- [Week 3](https://github.com/emilyqluo/molab-2023/tree/main/Week%203/Random/Random)
 
--Ahmed Db -- [Week 3]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/WK3)
+-Ahmed Db -- [wk3](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/WK3)
 
 ## Week 02 Homework
 
@@ -290,8 +278,8 @@
 - Sophia-- [Week 02](https://github.com/sedwcreates/molab-2023/tree/main/Week%2002/Assignment02.playground/Pages)
 - Emily Luo -- [Week 2](https://github.com/emilyqluo/molab-2023/tree/main/Week%202/Image/Image.playground)
 
-- Ahmed Db -- [Week 2]
-(https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Wk1)
+- Ahmed Db -- [[Week 2]((https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Wk1))]
+
 
 ## Week 01 Homework
 
