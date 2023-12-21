@@ -33,7 +33,8 @@ I tried to work on my date and time picker some more, adding a function to retur
 Week 9:
 For this week I wanted to sharpen my basics again, so I played around with struts and classes based on a few tutorials:
 
-[insert tutorials here]
+[(https://www.youtube.com/watch?v=v62IOA-eLsE)]
+[https://www.youtube.com/watch?v=tkOnXG-sNks]
 
 Overall this was a great way for me to understand where to implement either one and is super useful because of my code style as an object oriented programmer
 
@@ -44,4 +45,27 @@ Brainstorm:
 I have a secondary option for my final idea, which also involves location. I wanted to create an app which focused on community fridges around the city and allowing people to access their storage and contents via a application.
 
 Week 11:
+
+Project Proposal:
+
+Pitch: An app designed to help the community access and share resources with each-other using the already existing community fridges.
+
+Features:
+* Donate various food items, sorted according to shelf.
+* Fridges with customized tags that allow users to donate different items based on fridge settings
+* View Fridges on a map that displays information about the fridge
+* View alerts about the fridge including expired food and functional issues
+* Verified users can update the contents of the fridge in-app and edit certain values or create alerts
+
+Goal: 
+To stay within scope of the project, I will create the view of a single fridge to demonstrate the user flow, and create a blueprint of systems and models that can be implemented within a larger framework/network.
+
+Stretch Goal:
+Create a way of saving items via JSON, and implement a map view that displays fridges and their information tags in the mapView.
+
+Timeline:
+
+Week 12: Create a UX experience via Figma to figure out the user flow
+Week 13: Create models for the app to create items that are storable within eachother (ig. item -> shelf -> fridge)
+Week 14: Clean up app with UI elements and add colors and images to include some visual language.
 
