@@ -22,7 +22,7 @@ I got an idea to create an app where you can review and sort coffee shops based 
 Week 6
 I did another tutorial for MapView and focused on fetching user location in addition to showing alerts that ask for permissions of their location 
 
-[image]
+
 
 Week 7:
 I did a tutorial on list views as well as mutatable lists that can be dynamically altered. 
