@@ -31,6 +31,20 @@ I also learned how to import custom fonts following this tutorial:
 [Assignment 05 Test Apps & PickMeUp App:](https://github.com/sedwcreates/molab-2023/tree/64cc397a10d1716e0c522f3fb83e648aa9fb3b79/Week%2006)
 I made this app that gives random motivational or funny messages. Coding is hard and I need to laugh about it. I ended up making three simple apps. Two are for me to reference from following along with the tutorials I mentioned above. The last one called PickMeUp is an app that can show me three different types of things: funny messages, inspirational messages, or motivational messages. This app uses both TabView and Navigation Links as well as string arrays. I want to make it more aesthetically pleasing later, but I'm content with the progress I made with it so far. 
 
+**Week 06:**
+I added in 3 new quotes to each section of my PickMeUp app. Then, I added a gradient background to my PickMeUp App by following these tutorials and documentation. The documentation helped me debug the issue I was having where the color wasn't extending to the full space of the background in the NavigationView:
+* [Setting Background Color when using NavigationView](https://developer.apple.com/forums/thread/715323)
+* [SwiftUI Color Documentation](https://developer.apple.com/documentation/swiftui/color)
+* [Advanced Color Gradients in Swift](https://medium.com/swlh/how-to-create-a-custom-gradient-in-swift-with-cagradientlayer-ios-swift-guide-190941cb3db2)
+
+
+**Week 07:**
+
+**Week 08:**
+I explored creating app mockups in Figma to see if that might save me time coding in XCode. I wanted to look into the export to Swift code option once the wireframes have been completely mocked up. 
+* [Figma Mockup Examples](https://www.figma.com/community/file/1206781579274187678/free-mobile-app-mockups)
+* [Wireframe Youtube Tutorial](https://youtu.be/D4NyQ5iOMF0?si=kjJglpIOJwswzuyh)
+
 **Week 09:**
 I researched Firebase and watched a couple of tutorials on how to set it up. This was mainly to get a better understanding of how it worked and to maybe try it out on a sample app. I quickly realized how much goes into getting Firebase set up and I abandoned ship, but it was a good learning experience while I was attempting to figure it out. These are the links I used:
 * [Firebase Starter Tutorial](https://firebase.google.com/docs/auth/where-to-start)
