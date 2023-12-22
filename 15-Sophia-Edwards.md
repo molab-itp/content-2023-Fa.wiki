@@ -40,6 +40,11 @@ I researched Firebase and watched a couple of tutorials on how to set it up. Thi
 I want to make an app that take the Apple Music MusicKit API and allows users to see their streaming habits over a certain period of time. I kind of want to make something like Reciptify or Airbuds for apple music. I'm tired of Spotify people having all of the fun LOL. I want to use the ChipsJSON sample app to build my project, mainly the ability to store the user info in JSON so that they can refer to it. I think incorporating the Firebase Certification and storage functionality makes the most sense. Ideally, the user would open my app, get some sort of information about their streaming habits, save the image to their photo gallery, and then exit the app. If I can, I want to add functionality that links the app to social media apps like Instagram or Twitter so that it makes the step of sharing their results that much easier. Currently, I'm having issues with creating an Authenticated Token with my Developer account. This is the first step into getting the Apple Music MusicKit setup going. Once that is figured out, I will be able to make more progress with my app. 
 
 **Week 11:**
+I continued researching documentation for integrating the Apple Music API into a swift project using SwiftUI's MusicKit.
+Links:
+* [Apple Developer MusicKit Documentation](https://developer.apple.com/musickit/)
+* [Apple Developer Generating Developer Tokens](https://developer.apple.com/documentation/applemusicapi/generating_developer_tokens)
+* [MusicKit AUthentication Youtube Tutorial](https://www.youtube.com/watch?v=JIzw8fz_M1o)
 
 **Week 12:**
 I found a tutorial and sample app that visualized music from a music player using the Swift UI Graphs. I spent this week looking at the code and understanding how the application was built. And it gave me some ideas for what I's like to do with my Apple Music API app for the final. This is the tutorial:
