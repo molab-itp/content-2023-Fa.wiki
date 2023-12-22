@@ -43,7 +43,8 @@ I want to make an app that take the Apple Music MusicKit API and allows users to
 
 **Week 12:**
 I found a tutorial and sample app that visualized music from a music player using the Swift UI Graphs. I spent this week looking at the code and understanding how the application was built. And it gave me some ideas for what I's like to do with my Apple Music API app for the final. This is the tutorial:
-* []()
+* [SwiftChartsAudioVisualizer Github Repo](https://github.com/vNakamura/SwiftChartsAudioVisualizer)
+* [SwiftChartsAudioVisualizer Youtube Tutorial](https://www.youtube.com/watch?v=8kX1CX-ujlA)
 
 **Week 13:**
 I decided to make the app I've been working on to catch up on past week's assignments with my final project. Mainly for time reasons because I was running into a lot more issues trying to generate a developer token to access the Apple Music API than I expected. The main two issues being that I'm using the NYU ITP Developer Organization account and that my apple music account is linked to my personal apple id that isn't associated with the ITP developer account.
