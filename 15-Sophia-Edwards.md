@@ -33,7 +33,11 @@ I made this app that gives random motivational or funny messages. Coding is hard
 
 **Week 09:**
 I researched Firebase and watched a couple of tutorials on how to set it up. This was mainly to get a better understanding of how it worked and to maybe try it out on a sample app. I quickly realized how much goes into getting Firebase set up and I abandoned ship, but it was a good learning experience while I was attempting to figure it out. These are the links I used:
-* []()
+* [Firebase Starter Tutorial](https://firebase.google.com/docs/auth/where-to-start)
+* [Sign-in with Firebase](https://firebase.google.com/docs/auth/ios/firebaseui)
+* [How to Find Bundle IDs](https://www.google.com/search?q=how+to+find+bundle+id+xcode&sca_esv=580810206&ei=FcxMZcX2HIafptQPlpuIwA8&ved=0ahUKEwiF1cqo8baCAxWGj4kEHZYNAvgQ4dUDCBA&uact=5&oq=how+to+find+bundle+id+xcode&gs_lp=Egxnd3Mtd2l6LXNlcnAiG2hvdyB0byBmaW5kIGJ1bmRsZSBpZCB4Y29kZTIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIIEAAYigUYhgMyCBAAGIoFGIYDMggQABiKBRiGA0iCLFC_A1jiJnADeAGQAQCYAWOgAckEqgEBOLgBA8gBAPgBAcICChAAGEcY1gQYsAPCAggQABiKBRiRAsICBRAAGIAEwgIHEAAYigUYQ8ICBxAhGKABGArCAggQIRgWGB4YHeIDBBgAIEGIBgGQBgg&sclient=gws-wiz-serp)
+* [Authenticating on iOS](https://firebase.google.com/docs/auth/ios/start)
+* [Youtube Tutorial](https://www.youtube.com/watch?v=6jGNSFdHHXc)
 
 **Week 10:**
 [Assignment 10 Final Project Proposal:](https://github.com/sedwcreates/molab-2023/tree/64cc397a10d1716e0c522f3fb83e648aa9fb3b79/Week%2006)
