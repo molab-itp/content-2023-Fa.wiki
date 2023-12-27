@@ -14,6 +14,7 @@
 - Emily Luo - [Bitez](https://github.com/emilyqluo/molab-2023/tree/main/Snacks%20App)
 - Nora-- [FaceFilter](https://github.com/Norahoo/molab-2023/tree/main/Final%20Project)
 - Kennon -- [What Season are You?](https://github.com/kgcummings/kennon-c-molab-2023/tree/main/Week%2014%20Final)
+- Erika -- [Mine Map Explorer](https://www.canva.com/design/DAF28wH9AhM/TGZvh4Aiqk1j7fC5n8uZhw/edit?utm_content=DAF28wH9AhM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), [Final Project](https://github.com/erikaen/molab-2023/tree/main/Final%20Project_MoLab)
 
 * Ahmed DB - [wk 14](https://github.com/Ahmed54123/Ahmed_molab-2023/tree/main/Final%20Assets), [figma mockup](https://www.figma.com/file/pD43XutC2079OJenlvmMP1/Fridge?type=design&node-id=0-1&mode=design&t=GmVAiVgbJBCplJ14-0), [Final Presentation](https://www.canva.com/design/DAF3maDvjZQ/9GW_SIBZTIrSAIPXfpAOEg/edit?utm_content=DAF3maDvjZQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
