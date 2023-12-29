@@ -17,7 +17,8 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 3
 # Week 2
 # Week 1
-### 
+
+I'm taking the Swift 5 essential training on LinkedIn
 
 # 01 Class Post
 
