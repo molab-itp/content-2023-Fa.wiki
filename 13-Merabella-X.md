@@ -17,3 +17,4 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 3
 # Week 2
 # Week 1
+## Hi, I'm Merabella and I'm taking this course because I'd like to learn the fundamentals of iOS app dev for my own project development.
