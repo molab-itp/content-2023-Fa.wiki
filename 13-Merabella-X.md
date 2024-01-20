@@ -24,4 +24,6 @@ let and var
 
 # 01 Class Post
 
-Hi, I'm Merabella and I'm taking this course because I'd like to learn the fundamentals of iOS app dev for my own project development.
+Hi, I'm Merabella and I'm taking this course because I'd like to explore the possibility of what I can do with my own startup idea in terms of iOS app dev!
+
+My current favorite mobile app is favs, it allows me to save tiktok videos on their cloud so I can still access them when they're deleted. 
