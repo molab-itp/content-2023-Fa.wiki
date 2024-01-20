@@ -22,6 +22,7 @@ For my final project, I'd like to create an app where you can upload content via
 
 ### Part 1
 I am taking the LinkedIn Swift 5 essential training. 
+
 I completed the first 6 modules of the course this week. 
 ### Part 2 
 
