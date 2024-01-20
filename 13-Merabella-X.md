@@ -20,9 +20,8 @@ For my final project, I'd like to create an app where you can upload content via
 
 ## Week 1 HW 
 
-I'm taking the Swift 5 essential training on LinkedIn. 
-
-let and var
+I am taking the LinkedIn Swift 5 essential training. 
+I completed the first 6 modules of the course this week. 
 
 ## 01 Class Post
 
