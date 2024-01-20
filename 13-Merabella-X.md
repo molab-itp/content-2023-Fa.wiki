@@ -23,7 +23,7 @@ For my final project, I'd like to create an app where you can upload content via
 ### Part 1
 I am taking the LinkedIn Swift 5 essential training. 
 
-I completed the first 6 modules of the course this week. 
+I completed the first 5 modules of the course this week. Covered topics: types of variables, conversion, arrays, tuples, loops, dictionaries, switches, guards, functions
 ### Part 2 
 
 
