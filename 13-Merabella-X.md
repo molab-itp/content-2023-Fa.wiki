@@ -16,6 +16,7 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 4
 # Week 3
 # Week 2
+## Week 2 HW
 # Week 1
 
 ## Week 1 HW 
