@@ -26,9 +26,13 @@ I am taking the LinkedIn Swift 5 essential training.
 I completed the first 5 modules of the course this week. Covered topics: types of variables, conversion, arrays, tuples, loops, dictionaries, switches, guards, functions
 ### Part 2 
 Printing text art: 
+
 ───▄▀▀▀▄▄▄▄▄▄▄▀▀▀▄───
+
 ───█▒▒░░░░░░░░░▒▒█───
+
 ────█░░█░░░░░█░░█────
+
 ─▄▄──█░░░▀█▀░░░█──▄▄─
 
 
