@@ -17,21 +17,20 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 3
 # Week 2
 ## Week 2 HW
+
 # Week 1
-
 ## Week 1 HW 
-
 ### Part 1
 I am taking the LinkedIn Swift 5 essential training. 
 
 I completed the first 5 modules of the course this week. Covered topics: types of variables, conversion, arrays, tuples, loops, dictionaries, switches, guards, functions
 ### Part 2 
 Printing text art: 
+
 ───▄▀▀▀▄▄▄▄▄▄▄▀▀▀▄───\
 ───█▒▒░░░░░░░░░▒▒█───\
 ─-──█░░█░░░░░█░░█───\
 ─▄▄──█░░░▀█▀░░░█──▄▄─
-
 ## 01 Class Post
 
 Hi, I'm Merabella and I'm taking this course because I'd like to explore the possibility of what I can do with my own startup idea in terms of iOS app dev!
