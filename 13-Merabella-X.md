@@ -18,6 +18,8 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 2
 ## Week 2 HW
 
+I added text on this local image with UIImage.
+
 <img width="566" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/2cc452ba-15c2-4e2f-adda-29cafa0bb068">
 
 
