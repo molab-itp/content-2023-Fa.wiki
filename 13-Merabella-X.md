@@ -27,6 +27,7 @@ This week I continued with the linkedin swift training, completing tutorials on 
 I added text on this local image with UIImage.
 
 <img width="566" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/2cc452ba-15c2-4e2f-adda-29cafa0bb068">
+
 <img width="200" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/d8880b67-194d-4c59-9f19-2b44e64a93af">
 
 
