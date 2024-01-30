@@ -14,6 +14,9 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 5
 # Week 4
 # Week 3
+
+I was able to make my program generate random sized circles in random colors. 
+
 # Week 2
 
 This week I continued with the linkedin swift training, completing tutorials on structs and classes. 
