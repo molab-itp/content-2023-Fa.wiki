@@ -20,6 +20,7 @@ I was able to make my program generate random sized circles in random colors.
 <img width="191" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/d1133ac4-7ec6-4468-8760-d0c5bc2cdc16">
 
 <img width="200" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/d8880b67-194d-4c59-9f19-2b44e64a93af">
+
 # Week 2
 
 This week I continued with the linkedin swift training, completing tutorials on structs and classes. 
