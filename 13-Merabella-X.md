@@ -15,6 +15,9 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 4
 # Week 3
 # Week 2
+
+This week I continued with the linkedin swift training, completing tutorials on structs and classes. 
+
 ## Week 2 HW
 
 I added text on this local image with UIImage.
