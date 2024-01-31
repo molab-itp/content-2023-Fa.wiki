@@ -16,7 +16,7 @@ I don't know how to make the navigationBarTitle font bigger
 
 <img width="391" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/c954e995-02c6-40cd-b3f8-78a0f0b9a62a">
 
-Figured out hwo to left align text in different lines \n VStack(alignment:.leading)
+Figured out how to left align text in different lines, yay! \VStack(alignment:.leading)
 
 <img width="346" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/d7435263-d592-4e9f-b13b-5432a0d7fd52">
 
