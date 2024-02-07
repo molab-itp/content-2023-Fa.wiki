@@ -16,7 +16,7 @@ I don't know how to make the navigationBarTitle font bigger
 
 <img width="391" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/c954e995-02c6-40cd-b3f8-78a0f0b9a62a">
 
-Cannot use the "Edit" button when I add voice recorder to my app
+Cannot use the "Edit" button when I add voice recorder to my app?? Confused by ObservableObject, EnvironmentObject, StateObject 
 
 <img width="212" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/9015fe71-5153-4f65-946b-87155d0ef8fc">
 
