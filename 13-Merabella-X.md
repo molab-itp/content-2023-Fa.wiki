@@ -13,7 +13,8 @@ For my final project, I'd like to create an app where you can upload content via
 
 # Week 9
 
-Image entry for diary app. Text entry does not display for some reason. 
+Tested out text/image input and only image input gets displayed. Seems like there is some storage issue I have not addressed. I want text and image inputs under specific dates to be displayed correctly when navigating between different dates.
+
 
 <img width="426" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/2bc126c8-66f2-449c-85f5-ea5a3d8c6005">
 
