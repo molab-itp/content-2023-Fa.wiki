@@ -1,4 +1,10 @@
 # Week 11
+
+Created custom pastel color palette for the app
+
+
+<img width="272" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/f9c8f393-b0d7-4b5d-b3e5-39dc065ef22c">
+
 # Week 10
 ### Final proposal
 
