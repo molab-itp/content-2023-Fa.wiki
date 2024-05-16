@@ -10,6 +10,10 @@ For my final project, I'd like to create an app where you can upload content via
 # Week 8
 
 # Week 7
+
+<img width="343" alt="image" src="https://github.com/molab-itp/content-2023-Fa/assets/116294345/75941989-601f-4dfc-8f4e-d1bedfb9ce0f">
+
+
 # Week 6
 
 I don't know how to make the navigationBarTitle font bigger 
